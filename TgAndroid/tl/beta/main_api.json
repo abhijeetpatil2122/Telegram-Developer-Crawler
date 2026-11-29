@@ -19135,6 +19135,22 @@
       "type": "ProfileTab"
     },
     {
+      "id": -2027776014,
+      "kind": "constructor",
+      "name": "providers",
+      "params": [],
+      "source": "sources/org/telegram/tgnet/tl/TL_agent.java",
+      "type": "Providers"
+    },
+    {
+      "id": 1140283053,
+      "kind": "constructor",
+      "name": "providersNotModified",
+      "params": [],
+      "source": "sources/org/telegram/tgnet/tl/TL_agent.java",
+      "type": "Providers"
+    },
+    {
       "id": 32685898,
       "kind": "constructor",
       "name": "publicForwardMessage",
@@ -23652,6 +23668,19 @@
       "type": "True"
     },
     {
+      "id": -1164453001,
+      "kind": "constructor",
+      "name": "updateAgentSettings",
+      "params": [
+        {
+          "name": "settings",
+          "type": "settings"
+        }
+      ],
+      "source": "sources/org/telegram/tgnet/tl/TL_agent.java",
+      "type": "Update"
+    },
+    {
       "id": -1945136645,
       "kind": "constructor",
       "name": "updateAiComposeTones",
@@ -28056,9 +28085,9 @@
     }
   ],
   "counts": {
-    "constructors": 1871,
-    "methods": 1170,
-    "total": 3041
+    "constructors": 1874,
+    "methods": 1178,
+    "total": 3052
   },
   "layer": 235,
   "methods": [
@@ -32102,6 +32131,14 @@
       "source": "sources/org/telegram/tgnet/tl/TL_account.java"
     },
     {
+      "id": -14388756,
+      "kind": "method",
+      "name": "connect",
+      "params": [],
+      "result": "settings",
+      "source": "sources/org/telegram/tgnet/tl/TL_agent.java"
+    },
+    {
       "id": 2127901834,
       "kind": "method",
       "name": "connectStarRefBot",
@@ -32699,6 +32736,14 @@
       "source": "sources/org/telegram/tgnet/tl/TL_phone.java"
     },
     {
+      "id": -1698892007,
+      "kind": "method",
+      "name": "disconnect",
+      "params": [],
+      "result": "settings",
+      "source": "sources/org/telegram/tgnet/tl/TL_agent.java"
+    },
+    {
       "id": 1252389118,
       "kind": "method",
       "name": "displayStarGift",
@@ -33248,6 +33293,14 @@
       "source": "sources/org/telegram/tgnet/tl/TL_stats.java"
     },
     {
+      "id": -388683502,
+      "kind": "method",
+      "name": "getModels",
+      "params": [],
+      "result": "models",
+      "source": "sources/org/telegram/tgnet/tl/TL_agent.java"
+    },
+    {
       "id": -1944915036,
       "kind": "method",
       "name": "getNfts",
@@ -33384,6 +33437,14 @@
       "source": "sources/org/telegram/tgnet/tl/TL_wallet.java"
     },
     {
+      "id": -837913581,
+      "kind": "method",
+      "name": "getProviders",
+      "params": [],
+      "result": "Providers",
+      "source": "sources/org/telegram/tgnet/tl/TL_agent.java"
+    },
+    {
       "id": 115172684,
       "kind": "method",
       "name": "getReactionsNotifySettings",
@@ -33478,6 +33539,14 @@
       "params": [],
       "result": "payments.savedStarGifts",
       "source": "sources/org/telegram/tgnet/tl/TL_stars.java"
+    },
+    {
+      "id": -82864297,
+      "kind": "method",
+      "name": "getSettings",
+      "params": [],
+      "result": "settings",
+      "source": "sources/org/telegram/tgnet/tl/TL_agent.java"
     },
     {
       "id": -1487040261,
@@ -39881,6 +39950,14 @@
       "source": "sources/org/telegram/tgnet/tl/TL_account.java"
     },
     {
+      "id": -1129164408,
+      "kind": "method",
+      "name": "setActiveProvider",
+      "params": [],
+      "result": "settings",
+      "source": "sources/org/telegram/tgnet/tl/TL_agent.java"
+    },
+    {
       "id": -1081501024,
       "kind": "method",
       "name": "setAuthorizationTTL",
@@ -39953,12 +40030,28 @@
       "source": "sources/org/telegram/tgnet/tl/TL_bots.java"
     },
     {
+      "id": 2029114055,
+      "kind": "method",
+      "name": "setEffort",
+      "params": [],
+      "result": "settings",
+      "source": "sources/org/telegram/tgnet/tl/TL_agent.java"
+    },
+    {
       "id": 517647042,
       "kind": "method",
       "name": "setGlobalPrivacySettings",
       "params": [],
       "result": "GlobalPrivacySettings",
       "source": "sources/org/telegram/tgnet/tl/TL_account.java"
+    },
+    {
+      "id": 561927239,
+      "kind": "method",
+      "name": "setModel",
+      "params": [],
+      "result": "settings",
+      "source": "sources/org/telegram/tgnet/tl/TL_agent.java"
     },
     {
       "id": -906486552,
@@ -41529,14 +41622,14 @@
     "max_definition_removal_ratio": 0.1
   },
   "sha256": {
-    "tl": "1f921a78c8d07da1b5c7f0b60b2c78ab31916f3c2a75e87797b1792be6c5803f"
+    "tl": "1d9909cdbb6c314b258f2b8d057da9ce0e4e1dc1e932146b7d208910073f3adc"
   },
   "source": {
     "apk": "https://cdn4.telesco.pe/file/Telegram-Beta.apk",
-    "apk_sha256": "97e5c14c8ef73403434535144b4997d20f01d0b4d5e2df3dad3a2a2746138035",
+    "apk_sha256": "7a0e5119e7943066acdf7e17f098cf7eca4fa1794479ed0283d466793fe92a4e",
     "jadx": "https://github.com/skylot/jadx/releases/download/v1.5.6/jadx-1.5.6.zip",
     "package": "org.telegram.messenger.beta",
-    "version_code": 73729,
-    "version_name": "13.4.1"
+    "version_code": 73779,
+    "version_name": "13.4.0"
   }
 }
