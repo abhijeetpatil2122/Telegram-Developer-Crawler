@@ -2,29 +2,29 @@
   "channels": {
     "beta": {
       "counts": {
-        "constructors": 1874,
-        "methods": 1178,
-        "total": 3052
+        "constructors": 1871,
+        "methods": 1170,
+        "total": 3041
       },
       "e2e_json": "beta/e2e.json",
       "e2e_tl": "beta/e2e.tl",
       "layer": 235,
       "main_api_json": "beta/main_api.json",
       "main_api_tl": "beta/main_api.tl",
-      "sha256": "1d9909cdbb6c314b258f2b8d057da9ce0e4e1dc1e932146b7d208910073f3adc"
+      "sha256": "1f921a78c8d07da1b5c7f0b60b2c78ab31916f3c2a75e87797b1792be6c5803f"
     },
     "stable": {
       "counts": {
-        "constructors": 1855,
-        "methods": 1150,
-        "total": 3005
+        "constructors": 1871,
+        "methods": 1170,
+        "total": 3041
       },
       "e2e_json": "stable/e2e.json",
       "e2e_tl": "stable/e2e.tl",
-      "layer": 234,
+      "layer": 235,
       "main_api_json": "stable/main_api.json",
       "main_api_tl": "stable/main_api.tl",
-      "sha256": "d13902deef87478c76b5baa8fd155ae461122ff0a9f3886e99d8e69ec925af67"
+      "sha256": "729a4ee0af5364ccc5efd6d973361e0f857e1241de3052e0a3c06878bdfc11a9"
     }
   },
   "safety": {

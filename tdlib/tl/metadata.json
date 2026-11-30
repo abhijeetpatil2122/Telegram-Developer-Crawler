@@ -16,8 +16,8 @@
   "source_repository": "https://github.com/tdlib/td",
   "upstream": {
     "branch": "master",
-    "commit": "fb93d53452290a7d3baa471e0e527e2a81e3411d",
-    "commit_url": "https://github.com/tdlib/td/commit/fb93d53452290a7d3baa471e0e527e2a81e3411d",
-    "message": "Don't use files_ iterator after register_file_info in add_file_info."
+    "commit": "b29c8c09a51ca05c7e74b075be5a275c597a0e32",
+    "commit_url": "https://github.com/tdlib/td/commit/b29c8c09a51ca05c7e74b075be5a275c597a0e32",
+    "message": "Improve MessagesManager::get_next_local_message_id."
   }
 }
