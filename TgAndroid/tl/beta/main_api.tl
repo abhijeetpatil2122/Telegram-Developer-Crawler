@@ -1056,7 +1056,8 @@ messages.searchResultsCalendar#147ee23c flags:# inexact:flags.0?true count:int m
 messages.searchResultsPositions#53b22baf count:int positions:Vector<SearchResultsPosition> = messages.SearchResultsPositions;
 messages.sentEncryptedFile#9493ff32 file:EncryptedFile = messages.SentEncryptedMessage;
 messages.sentEncryptedMessage#560f8935 = messages.SentEncryptedMessage;
-messages.sponsoredMessages#ffda656d = messages.SponsoredMessages;
+messages.sponsoredMessages#9aa4ce9f = messages.SponsoredMessages;
+messages.sponsoredMessages#ffda656d flags:# posts_between:flags.0?int start_delay:flags.1?int between_delay:flags.2?int messages:Vector<SponsoredMessage> chats:Vector<Chat> users:Vector<User> = messages.SponsoredMessages;
 messages.sponsoredMessagesEmpty#1839490f = messages.SponsoredMessages;
 messages.stickerSet#6e153f16 set:StickerSet = messages.StickerSet;
 messages.stickerSetInstallResultArchive#35e410a8 = messages.StickerSetInstallResult;
@@ -2276,6 +2277,7 @@ feed.dislikePost#4d70175c = Bool;
 feed.getFeed#7e76d7d3 = FeedMessages;
 feed.getForYou#33b8e5eb = ForYouFeed;
 feed.getInterestCategories#ba7a1dba = InterestCategories;
+feed.getSponsoredMessages#87af16d4 = messages.SponsoredMessages;
 feed.likePost#1b4b627e = Bool;
 feed.readFeed#b436c1ff = Updates;
 feed.setInterestCategories#9f2958dc = Bool;
@@ -3053,4 +3055,4 @@ verifyEmail#032da4cf = EmailVerified;
 verifyPhone#4dd3a7f6 = Bool;
 withdrawStarGift#ec2030ae = Bool;
 
-// LAYER 235
+// LAYER 236

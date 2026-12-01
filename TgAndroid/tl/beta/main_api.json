@@ -15754,11 +15754,48 @@
       "type": "messages.SentEncryptedMessage"
     },
     {
-      "id": -2464403,
+      "id": -1700475233,
       "kind": "constructor",
       "name": "messages.sponsoredMessages",
       "params": [],
       "source": "sources/org/telegram/tgnet/TLRPC.java",
+      "type": "messages.SponsoredMessages"
+    },
+    {
+      "id": -2464403,
+      "kind": "constructor",
+      "name": "messages.sponsoredMessages",
+      "params": [
+        {
+          "name": "flags",
+          "type": "#"
+        },
+        {
+          "name": "posts_between",
+          "type": "flags.0?int"
+        },
+        {
+          "name": "start_delay",
+          "type": "flags.1?int"
+        },
+        {
+          "name": "between_delay",
+          "type": "flags.2?int"
+        },
+        {
+          "name": "messages",
+          "type": "Vector<SponsoredMessage>"
+        },
+        {
+          "name": "chats",
+          "type": "Vector<Chat>"
+        },
+        {
+          "name": "users",
+          "type": "Vector<User>"
+        }
+      ],
+      "source": "core.telegram.org/schema/json",
       "type": "messages.SponsoredMessages"
     },
     {
@@ -28056,11 +28093,11 @@
     }
   ],
   "counts": {
-    "constructors": 1871,
-    "methods": 1170,
-    "total": 3041
+    "constructors": 1872,
+    "methods": 1171,
+    "total": 3043
   },
-  "layer": 235,
+  "layer": 236,
   "methods": [
     {
       "id": -202552205,
@@ -32840,6 +32877,14 @@
       "name": "feed.getInterestCategories",
       "params": [],
       "result": "InterestCategories",
+      "source": "sources/org/telegram/tgnet/tl/TL_feed.java"
+    },
+    {
+      "id": -2018568492,
+      "kind": "method",
+      "name": "feed.getSponsoredMessages",
+      "params": [],
+      "result": "messages.SponsoredMessages",
       "source": "sources/org/telegram/tgnet/tl/TL_feed.java"
     },
     {
@@ -41529,14 +41574,14 @@
     "max_definition_removal_ratio": 0.1
   },
   "sha256": {
-    "tl": "1f921a78c8d07da1b5c7f0b60b2c78ab31916f3c2a75e87797b1792be6c5803f"
+    "tl": "ad30f3c6ea124d0a0c21be55eeee59d3cae556f44f534ef504fed2eeb1cbdec9"
   },
   "source": {
     "apk": "https://cdn4.telesco.pe/file/Telegram-Beta.apk",
-    "apk_sha256": "6d6caf13ab2e50bc88c53ecaed8e90a78d903c449d9e587232e978be505f5ef4",
+    "apk_sha256": "19705c00b994e8876fbf624237b79c785769c37c4fdb6e728501549aef38a0d2",
     "jadx": "https://github.com/skylot/jadx/releases/download/v1.5.6/jadx-1.5.6.zip",
     "package": "org.telegram.messenger.beta",
-    "version_code": 73799,
+    "version_code": 73829,
     "version_name": "13.4.1"
   }
 }

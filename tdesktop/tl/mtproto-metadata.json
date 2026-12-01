@@ -16,8 +16,8 @@
   "source_repository": "https://github.com/telegramdesktop/tdesktop",
   "upstream": {
     "branch": "dev",
-    "commit": "c73cc479c9fb6cb5ac2102933aebb97f5561af50",
-    "commit_url": "https://github.com/telegramdesktop/tdesktop/commit/c73cc479c9fb6cb5ac2102933aebb97f5561af50",
-    "message": "Ignore stale TTL updates on armed self-destruct media"
+    "commit": "fe59d02db2e887905de550eb8df3a013efc6db70",
+    "commit_url": "https://github.com/telegramdesktop/tdesktop/commit/fe59d02db2e887905de550eb8df3a013efc6db70",
+    "message": "[git-hook] Added multiline QString argument chain check."
   }
 }
