@@ -1,13 +1,13 @@
 {
   "android": {
     "package": "org.telegram.messenger.web",
-    "version_code": 73719,
-    "version_name": "13.4.0"
+    "version_code": 73949,
+    "version_name": "13.4.2"
   },
   "artifact": {
     "filename": "stable.apk",
-    "sha256": "87bfde0eba52c8b7b3dbd3f3b894778444f3d49e97a61649ba16f997ca70222e",
-    "size": 95223850
+    "sha256": "a24b0f3ff353204b5bd81c502a180567ee92664d88e5708e367eaf308b54056f",
+    "size": 97266331
   },
   "channel": "stable",
   "extractor": {
@@ -24,17 +24,17 @@
   "source_url": "https://telegram.org/dl/android/apk",
   "tl_extraction": {
     "counts": {
-      "constructors": 1871,
-      "methods": 1170,
-      "total": 3041
+      "constructors": 1872,
+      "methods": 1171,
+      "total": 3043
     },
     "e2e_json": "e2e.json",
     "e2e_tl": "e2e.tl",
     "jadx": "https://github.com/skylot/jadx/releases/download/v1.5.6/jadx-1.5.6.zip",
-    "layer": 235,
+    "layer": 236,
     "main_api_json": "main_api.json",
     "main_api_tl": "main_api.tl",
-    "sha256": "729a4ee0af5364ccc5efd6d973361e0f857e1241de3052e0a3c06878bdfc11a9",
+    "sha256": "ffb201719598d0141bdabf0bcb571a7aaabd951761fa5a8f43b96ece6ff657ce",
     "stage": "5B",
     "target_package": "org.telegram.tgnet"
   }

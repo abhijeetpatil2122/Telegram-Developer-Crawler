@@ -4,17 +4,17 @@
       "metadata": "beta/metadata.json",
       "package": "org.telegram.messenger.beta",
       "resources": "beta/resources/",
-      "sha256": "19705c00b994e8876fbf624237b79c785769c37c4fdb6e728501549aef38a0d2",
-      "version_code": 73829,
-      "version_name": "13.4.1"
+      "sha256": "f9ce5bc1346dea25abce05905f363d690322cccb32270a1c9ddd110b69653317",
+      "version_code": 73949,
+      "version_name": "13.4.2"
     },
     "stable": {
       "metadata": "stable/metadata.json",
       "package": "org.telegram.messenger.web",
       "resources": "stable/resources/",
-      "sha256": "87bfde0eba52c8b7b3dbd3f3b894778444f3d49e97a61649ba16f997ca70222e",
-      "version_code": 73719,
-      "version_name": "13.4.0"
+      "sha256": "a24b0f3ff353204b5bd81c502a180567ee92664d88e5708e367eaf308b54056f",
+      "version_code": 73949,
+      "version_name": "13.4.2"
     }
   },
   "sources": {
