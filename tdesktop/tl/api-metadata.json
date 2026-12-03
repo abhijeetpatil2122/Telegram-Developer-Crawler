@@ -16,8 +16,8 @@
   "source_repository": "https://github.com/telegramdesktop/tdesktop",
   "upstream": {
     "branch": "dev",
-    "commit": "1b35e2f82facfa8a0417921e186f63ea0452e13a",
-    "commit_url": "https://github.com/telegramdesktop/tdesktop/commit/1b35e2f82facfa8a0417921e186f63ea0452e13a",
-    "message": "Stop adding unread bars while scrolling the new chat view"
+    "commit": "41e6b6d632b206daf50cb6708b45b8728df8dc49",
+    "commit_url": "https://github.com/telegramdesktop/tdesktop/commit/41e6b6d632b206daf50cb6708b45b8728df8dc49",
+    "message": "Migrated popup menu callers to row widgets."
   }
 }
