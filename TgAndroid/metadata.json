@@ -12,9 +12,9 @@
       "metadata": "stable/metadata.json",
       "package": "org.telegram.messenger.web",
       "resources": "stable/resources/",
-      "sha256": "47b9e566892ce70e25002c64012400d80d088a8e857fb4a59f7e71e101a012e9",
-      "version_code": 74039,
-      "version_name": "13.4.3"
+      "sha256": "3c4639d6ab9b0d7ef77131b0a6a1541a3629ce33a9cc92701209a157cc99d7b9",
+      "version_code": 74079,
+      "version_name": "13.4.4"
     }
   },
   "sources": {
