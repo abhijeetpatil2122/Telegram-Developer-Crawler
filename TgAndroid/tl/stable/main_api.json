@@ -41551,10 +41551,10 @@
   },
   "source": {
     "apk": "https://cdn4.telesco.pe/file/Telegram.apk",
-    "apk_sha256": "a24b0f3ff353204b5bd81c502a180567ee92664d88e5708e367eaf308b54056f",
+    "apk_sha256": "47b9e566892ce70e25002c64012400d80d088a8e857fb4a59f7e71e101a012e9",
     "jadx": "https://github.com/skylot/jadx/releases/download/v1.5.6/jadx-1.5.6.zip",
     "package": "org.telegram.messenger.web",
-    "version_code": 73949,
-    "version_name": "13.4.2"
+    "version_code": 74039,
+    "version_name": "13.4.3"
   }
 }

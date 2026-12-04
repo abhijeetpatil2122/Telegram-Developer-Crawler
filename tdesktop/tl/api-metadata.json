@@ -1,23 +1,23 @@
 {
   "counts": {
-    "constructors": 1757,
-    "functions": 878,
-    "total": 2635
+    "constructors": 1780,
+    "functions": 899,
+    "total": 2679
   },
   "safety": {
     "max_definition_removal_ratio": 0.1
   },
   "sha256": {
-    "json": "eefb16474a4946ea5d0ac83db54e2ebf9ed9cc4c37ea3a488608e7d5f925c274",
-    "tl": "3c19b380acc5e255f90360d7528f058f90d5f133fecf6ba44e85b2ff867bc2f0"
+    "json": "cf06815ff5400079438fef8a43e78f4ed3e403254a1814af95b4e8eaa5619f78",
+    "tl": "da9ded65152ad0f4c63ea8b0318937358a25383571bab25b47894f0c51e6d97b"
   },
   "source": "https://raw.githubusercontent.com/telegramdesktop/tdesktop/dev/Telegram/SourceFiles/mtproto/scheme/api.tl",
   "source_path": "Telegram/SourceFiles/mtproto/scheme/api.tl",
   "source_repository": "https://github.com/telegramdesktop/tdesktop",
   "upstream": {
     "branch": "dev",
-    "commit": "41e6b6d632b206daf50cb6708b45b8728df8dc49",
-    "commit_url": "https://github.com/telegramdesktop/tdesktop/commit/41e6b6d632b206daf50cb6708b45b8728df8dc49",
-    "message": "Migrated popup menu callers to row widgets."
+    "commit": "d9e3a015e30b62e3af643e71d5198bc1c883a09a",
+    "commit_url": "https://github.com/telegramdesktop/tdesktop/commit/d9e3a015e30b62e3af643e71d5198bc1c883a09a",
+    "message": "Version 7.5."
   }
 }
