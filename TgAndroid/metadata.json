@@ -4,9 +4,9 @@
       "metadata": "beta/metadata.json",
       "package": "org.telegram.messenger.beta",
       "resources": "beta/resources/",
-      "sha256": "c673aa01b1a37ebe497ee1b410b3a71fb37491c8edbd9fffd74b7865f4f14655",
-      "version_code": 74079,
-      "version_name": "13.4.4"
+      "sha256": "ecc8aa992fbb4d95effb9dd2b598efe289cc26132d47a86d4754588090b427bd",
+      "version_code": 74159,
+      "version_name": "13.4.5"
     },
     "stable": {
       "metadata": "stable/metadata.json",

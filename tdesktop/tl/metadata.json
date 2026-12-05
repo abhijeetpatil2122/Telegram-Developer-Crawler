@@ -1,7 +1,7 @@
 {
   "branch": "dev",
-  "commit": "935876fa0723973bcccdc7a62bf710a1c7b71599",
-  "commit_url": "https://github.com/telegramdesktop/tdesktop/commit/935876fa0723973bcccdc7a62bf710a1c7b71599",
+  "commit": "df09f1467e99a53827426b713ea043210ee99800",
+  "commit_url": "https://github.com/telegramdesktop/tdesktop/commit/df09f1467e99a53827426b713ea043210ee99800",
   "schemas": {
     "api": {
       "json": "api.json",

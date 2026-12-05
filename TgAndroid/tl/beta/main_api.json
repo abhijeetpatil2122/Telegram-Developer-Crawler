@@ -6763,10 +6763,14 @@
       "type": "FeedItem"
     },
     {
-      "id": -587770695,
+      "id": -1250931436,
       "kind": "constructor",
       "name": "feedMessages",
       "params": [
+        {
+          "name": "settings",
+          "type": "FeedSettings"
+        },
         {
           "name": "max_position",
           "type": "FeedPosition"
@@ -6784,10 +6788,15 @@
       "type": "FeedMessages"
     },
     {
-      "id": -619039485,
+      "id": -945711390,
       "kind": "constructor",
       "name": "feedMessagesNotModified",
-      "params": [],
+      "params": [
+        {
+          "name": "settings",
+          "type": "FeedSettings"
+        }
+      ],
       "source": "sources/org/telegram/tgnet/tl/TL_feed.java",
       "type": "FeedMessages"
     },
@@ -8897,6 +8906,22 @@
       "params": [],
       "source": "sources/org/telegram/tgnet/TLRPC.java",
       "type": "InputEncryptedFile"
+    },
+    {
+      "id": -2046282663,
+      "kind": "constructor",
+      "name": "inputFeedPost",
+      "params": [],
+      "source": "sources/org/telegram/tgnet/tl/TL_feed.java",
+      "type": "InputFeedPost"
+    },
+    {
+      "id": -339947570,
+      "kind": "constructor",
+      "name": "inputFeedPostText",
+      "params": [],
+      "source": "sources/org/telegram/tgnet/tl/TL_feed.java",
+      "type": "InputFeedPost"
     },
     {
       "id": -181407105,
@@ -24924,6 +24949,19 @@
       "type": "Update"
     },
     {
+      "id": -1239997010,
+      "kind": "constructor",
+      "name": "updateForYouSettings",
+      "params": [
+        {
+          "name": "settings",
+          "type": "FeedSettings"
+        }
+      ],
+      "source": "sources/org/telegram/tgnet/tl/TL_update.java",
+      "type": "Update"
+    },
+    {
       "id": -2027964103,
       "kind": "constructor",
       "name": "updateGeoLiveViewed",
@@ -25919,6 +25957,19 @@
       ],
       "source": "sources/org/telegram/tgnet/TLRPC.java",
       "type": "Updates"
+    },
+    {
+      "id": -978470203,
+      "kind": "constructor",
+      "name": "updateSimBindState",
+      "params": [
+        {
+          "name": "state",
+          "type": "simBindState"
+        }
+      ],
+      "source": "sources/org/telegram/tgnet/tl/TL_account.java",
+      "type": "Update"
     },
     {
       "id": -245208620,
@@ -28093,11 +28144,11 @@
     }
   ],
   "counts": {
-    "constructors": 1872,
-    "methods": 1171,
-    "total": 3043
+    "constructors": 1876,
+    "methods": 1184,
+    "total": 3060
   },
-  "layer": 236,
+  "layer": 237,
   "methods": [
     {
       "id": -202552205,
@@ -32139,6 +32190,22 @@
       "source": "sources/org/telegram/tgnet/tl/TL_account.java"
     },
     {
+      "id": 1840987710,
+      "kind": "method",
+      "name": "confirmSimBind",
+      "params": [],
+      "result": "Updates",
+      "source": "sources/org/telegram/tgnet/tl/TL_account.java"
+    },
+    {
+      "id": -169499005,
+      "kind": "method",
+      "name": "confirmSimBindOutbound",
+      "params": [],
+      "result": "Updates",
+      "source": "sources/org/telegram/tgnet/tl/TL_account.java"
+    },
+    {
       "id": 2127901834,
       "kind": "method",
       "name": "connectStarRefBot",
@@ -32856,7 +32923,7 @@
       "source": "sources/org/telegram/tgnet/tl/TL_feed.java"
     },
     {
-      "id": 2121717715,
+      "id": -1679650959,
       "kind": "method",
       "name": "feed.getFeed",
       "params": [],
@@ -32872,11 +32939,27 @@
       "source": "sources/org/telegram/tgnet/tl/TL_feed.java"
     },
     {
+      "id": -310642645,
+      "kind": "method",
+      "name": "feed.getHiddenChannels",
+      "params": [],
+      "result": "HiddenChannels",
+      "source": "sources/org/telegram/tgnet/tl/TL_feed.java"
+    },
+    {
       "id": -1166402118,
       "kind": "method",
       "name": "feed.getInterestCategories",
       "params": [],
       "result": "InterestCategories",
+      "source": "sources/org/telegram/tgnet/tl/TL_feed.java"
+    },
+    {
+      "id": -935281209,
+      "kind": "method",
+      "name": "feed.getSettings",
+      "params": [],
+      "result": "FeedSettings",
       "source": "sources/org/telegram/tgnet/tl/TL_feed.java"
     },
     {
@@ -32904,11 +32987,43 @@
       "source": "sources/org/telegram/tgnet/tl/TL_feed.java"
     },
     {
+      "id": 513165041,
+      "kind": "method",
+      "name": "feed.setChannelHidden",
+      "params": [],
+      "result": "Bool",
+      "source": "sources/org/telegram/tgnet/tl/TL_feed.java"
+    },
+    {
+      "id": -567868313,
+      "kind": "method",
+      "name": "feed.setForYouSettings",
+      "params": [],
+      "result": "FeedSettings",
+      "source": "sources/org/telegram/tgnet/tl/TL_feed.java"
+    },
+    {
       "id": -1624680228,
       "kind": "method",
       "name": "feed.setInterestCategories",
       "params": [],
       "result": "Bool",
+      "source": "sources/org/telegram/tgnet/tl/TL_feed.java"
+    },
+    {
+      "id": -64824360,
+      "kind": "method",
+      "name": "feed.setSelectedTab",
+      "params": [],
+      "result": "FeedSettings",
+      "source": "sources/org/telegram/tgnet/tl/TL_feed.java"
+    },
+    {
+      "id": -422086306,
+      "kind": "method",
+      "name": "feed.translatePosts",
+      "params": [],
+      "result": "messages.translateResult",
       "source": "sources/org/telegram/tgnet/tl/TL_feed.java"
     },
     {
@@ -33523,6 +33638,14 @@
       "params": [],
       "result": "payments.savedStarGifts",
       "source": "sources/org/telegram/tgnet/tl/TL_stars.java"
+    },
+    {
+      "id": 1317694125,
+      "kind": "method",
+      "name": "getSimBindState",
+      "params": [],
+      "result": "Updates",
+      "source": "sources/org/telegram/tgnet/tl/TL_account.java"
     },
     {
       "id": -1487040261,
@@ -39654,12 +39777,44 @@
       "source": "sources/org/telegram/tgnet/tl/TL_account.java"
     },
     {
+      "id": 19231714,
+      "kind": "method",
+      "name": "reportSimBindDiagnostics",
+      "params": [],
+      "result": "Updates",
+      "source": "sources/org/telegram/tgnet/tl/TL_account.java"
+    },
+    {
+      "id": 65628344,
+      "kind": "method",
+      "name": "reportSimState",
+      "params": [],
+      "result": "Updates",
+      "source": "sources/org/telegram/tgnet/tl/TL_account.java"
+    },
+    {
       "id": 1124046573,
       "kind": "method",
       "name": "requestCall",
       "params": [],
       "result": "phone.phoneCall",
       "source": "sources/org/telegram/tgnet/tl/TL_phone.java"
+    },
+    {
+      "id": -1882636409,
+      "kind": "method",
+      "name": "requestSimBind",
+      "params": [],
+      "result": "auth.SentCode",
+      "source": "sources/org/telegram/tgnet/tl/TL_account.java"
+    },
+    {
+      "id": -456532258,
+      "kind": "method",
+      "name": "requestSimBindOutbound",
+      "params": [],
+      "result": "simBindChallenge",
+      "source": "sources/org/telegram/tgnet/tl/TL_account.java"
     },
     {
       "id": 2055154197,
@@ -41574,14 +41729,14 @@
     "max_definition_removal_ratio": 0.1
   },
   "sha256": {
-    "tl": "ad30f3c6ea124d0a0c21be55eeee59d3cae556f44f534ef504fed2eeb1cbdec9"
+    "tl": "98736c87e1badbdc7e3ad194b00c94bed974c9f35b1d7581df1e8c9d20e2e16f"
   },
   "source": {
     "apk": "https://cdn4.telesco.pe/file/Telegram-Beta.apk",
-    "apk_sha256": "c673aa01b1a37ebe497ee1b410b3a71fb37491c8edbd9fffd74b7865f4f14655",
+    "apk_sha256": "ecc8aa992fbb4d95effb9dd2b598efe289cc26132d47a86d4754588090b427bd",
     "jadx": "https://github.com/skylot/jadx/releases/download/v1.5.6/jadx-1.5.6.zip",
     "package": "org.telegram.messenger.beta",
-    "version_code": 74079,
-    "version_name": "13.4.4"
+    "version_code": 74159,
+    "version_name": "13.4.5"
   }
 }
