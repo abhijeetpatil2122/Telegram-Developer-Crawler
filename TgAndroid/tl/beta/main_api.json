@@ -41733,10 +41733,10 @@
   },
   "source": {
     "apk": "https://cdn4.telesco.pe/file/Telegram-Beta.apk",
-    "apk_sha256": "ecc8aa992fbb4d95effb9dd2b598efe289cc26132d47a86d4754588090b427bd",
+    "apk_sha256": "b6b787f9243a07b82bedc78574184789d3f7a39e591b70a8660728b4ec3d77f1",
     "jadx": "https://github.com/skylot/jadx/releases/download/v1.5.6/jadx-1.5.6.zip",
     "package": "org.telegram.messenger.beta",
-    "version_code": 74159,
-    "version_name": "13.4.5"
+    "version_code": 74219,
+    "version_name": "13.4.6"
   }
 }
