@@ -1,23 +1,23 @@
 {
   "counts": {
-    "constructors": 1780,
-    "functions": 899,
-    "total": 2679
+    "constructors": 1793,
+    "functions": 913,
+    "total": 2706
   },
   "safety": {
     "max_definition_removal_ratio": 0.1
   },
   "sha256": {
-    "json": "cf06815ff5400079438fef8a43e78f4ed3e403254a1814af95b4e8eaa5619f78",
-    "tl": "da9ded65152ad0f4c63ea8b0318937358a25383571bab25b47894f0c51e6d97b"
+    "json": "8b9065bacb94bef7588fd9e0d98f8b295b958e2488208b46fd90f86116d542b6",
+    "tl": "01f2341921350612fecfcab8d0b243b1095ee7d0446f623f68c757a80826e8e2"
   },
   "source": "https://raw.githubusercontent.com/telegramdesktop/tdesktop/dev/Telegram/SourceFiles/mtproto/scheme/api.tl",
   "source_path": "Telegram/SourceFiles/mtproto/scheme/api.tl",
   "source_repository": "https://github.com/telegramdesktop/tdesktop",
   "upstream": {
     "branch": "dev",
-    "commit": "b6595496ca487b5ab480243de8b7589d26d3769e",
-    "commit_url": "https://github.com/telegramdesktop/tdesktop/commit/b6595496ca487b5ab480243de8b7589d26d3769e",
-    "message": "Fix wrapped table cells overlapping the next row"
+    "commit": "0dd1acb97c8657891ac95eaf5ca5797c1aec4629",
+    "commit_url": "https://github.com/telegramdesktop/tdesktop/commit/0dd1acb97c8657891ac95eaf5ca5797c1aec4629",
+    "message": "[ai] Run dependency and code-health checks on private/alpha"
   }
 }

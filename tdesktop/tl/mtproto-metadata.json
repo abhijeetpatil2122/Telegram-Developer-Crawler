@@ -16,8 +16,8 @@
   "source_repository": "https://github.com/telegramdesktop/tdesktop",
   "upstream": {
     "branch": "dev",
-    "commit": "b6595496ca487b5ab480243de8b7589d26d3769e",
-    "commit_url": "https://github.com/telegramdesktop/tdesktop/commit/b6595496ca487b5ab480243de8b7589d26d3769e",
-    "message": "Fix wrapped table cells overlapping the next row"
+    "commit": "0dd1acb97c8657891ac95eaf5ca5797c1aec4629",
+    "commit_url": "https://github.com/telegramdesktop/tdesktop/commit/0dd1acb97c8657891ac95eaf5ca5797c1aec4629",
+    "message": "[ai] Run dependency and code-health checks on private/alpha"
   }
 }

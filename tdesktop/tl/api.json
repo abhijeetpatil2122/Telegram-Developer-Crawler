@@ -3641,6 +3641,22 @@
       "source": "updateReadFeed#74585fb1 flags:# filter_id:int max_position:FeedPosition unread_count:flags.0?int unread_muted_count:flags.0?int = Update;"
     },
     {
+      "id": "c5adbac5",
+      "kind": "constructors",
+      "name": "updateSimBindState",
+      "params": "state:account.SimBindState",
+      "result": "Update",
+      "source": "updateSimBindState#c5adbac5 state:account.SimBindState = Update;"
+    },
+    {
+      "id": "b61725ae",
+      "kind": "constructors",
+      "name": "updateForYouSettings",
+      "params": "settings:FeedSettings",
+      "result": "Update",
+      "source": "updateForYouSettings#b61725ae settings:FeedSettings = Update;"
+    },
+    {
       "id": "a56c2a3e",
       "kind": "constructors",
       "name": "updates.state",
@@ -4820,9 +4836,9 @@
       "id": "ad01d61d",
       "kind": "constructors",
       "name": "authorization",
-      "params": "flags:# current:flags.0?true official_app:flags.1?true password_pending:flags.2?true encrypted_requests_disabled:flags.3?true call_requests_disabled:flags.4?true unconfirmed:flags.5?true hash:long device_model:string platform:string system_version:string api_id:int app_name:string app_version:string date_created:int date_active:int ip:string country:string region:string",
+      "params": "flags:# current:flags.0?true official_app:flags.1?true password_pending:flags.2?true encrypted_requests_disabled:flags.3?true call_requests_disabled:flags.4?true unconfirmed:flags.5?true sim_bind_primary:flags.6?true hash:long device_model:string platform:string system_version:string api_id:int app_name:string app_version:string date_created:int date_active:int ip:string country:string region:string",
       "result": "Authorization",
-      "source": "authorization#ad01d61d flags:# current:flags.0?true official_app:flags.1?true password_pending:flags.2?true encrypted_requests_disabled:flags.3?true call_requests_disabled:flags.4?true unconfirmed:flags.5?true hash:long device_model:string platform:string system_version:string api_id:int app_name:string app_version:string date_created:int date_active:int ip:string country:string region:string = Authorization;"
+      "source": "authorization#ad01d61d flags:# current:flags.0?true official_app:flags.1?true password_pending:flags.2?true encrypted_requests_disabled:flags.3?true call_requests_disabled:flags.4?true unconfirmed:flags.5?true sim_bind_primary:flags.6?true hash:long device_model:string platform:string system_version:string api_id:int app_name:string app_version:string date_created:int date_active:int ip:string country:string region:string = Authorization;"
     },
     {
       "id": "4bff8ea0",
@@ -14113,20 +14129,20 @@
       "source": "feedPosition#5059dc73 date:int peer:Peer id:int = FeedPosition;"
     },
     {
-      "id": "db1a3503",
+      "id": "c7a196e2",
       "kind": "constructors",
       "name": "feed.feedMessagesNotModified",
-      "params": "",
+      "params": "settings:FeedSettings",
       "result": "feed.FeedMessages",
-      "source": "feed.feedMessagesNotModified#db1a3503 = feed.FeedMessages;"
+      "source": "feed.feedMessagesNotModified#c7a196e2 settings:FeedSettings = feed.FeedMessages;"
     },
     {
-      "id": "dcf754b9",
+      "id": "b5704d14",
       "kind": "constructors",
       "name": "feed.feedMessages",
-      "params": "flags:# max_position:flags.0?FeedPosition min_position:flags.1?FeedPosition read_max_position:flags.2?FeedPosition messages:Vector<Message> chats:Vector<Chat> users:Vector<User>",
+      "params": "flags:# settings:FeedSettings max_position:flags.0?FeedPosition min_position:flags.1?FeedPosition read_max_position:flags.2?FeedPosition messages:Vector<Message> chats:Vector<Chat> users:Vector<User>",
       "result": "feed.FeedMessages",
-      "source": "feed.feedMessages#dcf754b9 flags:# max_position:flags.0?FeedPosition min_position:flags.1?FeedPosition read_max_position:flags.2?FeedPosition messages:Vector<Message> chats:Vector<Chat> users:Vector<User> = feed.FeedMessages;"
+      "source": "feed.feedMessages#b5704d14 flags:# settings:FeedSettings max_position:flags.0?FeedPosition min_position:flags.1?FeedPosition read_max_position:flags.2?FeedPosition messages:Vector<Message> chats:Vector<Chat> users:Vector<User> = feed.FeedMessages;"
     },
     {
       "id": "7e73b3a5",
@@ -14239,6 +14255,94 @@
       "params": "",
       "result": "WalletStakingAction",
       "source": "walletStakingActionWithdrawPending#34e46ca8 = WalletStakingAction;"
+    },
+    {
+      "id": "aa73cfff",
+      "kind": "constructors",
+      "name": "inputSimInfo",
+      "params": "flags:# ambiguous:flags.1?true subscription_id:flags.0?int carrier:flags.2?string ios_token:flags.3?string",
+      "result": "InputSimInfo",
+      "source": "inputSimInfo#aa73cfff flags:# ambiguous:flags.1?true subscription_id:flags.0?int carrier:flags.2?string ios_token:flags.3?string = InputSimInfo;"
+    },
+    {
+      "id": "24ece61c",
+      "kind": "constructors",
+      "name": "inputSimBindDiagnosticSubscription",
+      "params": "flags:# subscription_id:int slot_index:flags.0?int sim_state:flags.1?int home_mcc_mnc:flags.2?string",
+      "result": "InputSimBindDiagnosticSubscription",
+      "source": "inputSimBindDiagnosticSubscription#24ece61c flags:# subscription_id:int slot_index:flags.0?int sim_state:flags.1?int home_mcc_mnc:flags.2?string = InputSimBindDiagnosticSubscription;"
+    },
+    {
+      "id": "ca57b6f6",
+      "kind": "constructors",
+      "name": "inputSimBindDiagnosticEvent",
+      "params": "flags:# sim_present:flags.11?true sim_changed:flags.12?true event_id:string correlation_id:flags.14?string trigger:string network:string client_date:int subscriptions:flags.0?Vector<InputSimBindDiagnosticSubscription> active_subscription_count:flags.1?int background_seconds:flags.2?int check_duration_ms:flags.3?int reason:flags.4?string ui_event:flags.5?string local_bound_subscription_id:flags.6?int code_entry:flags.7?string retriever_result:flags.8?string retriever_error:flags.15?string cached_state_age_seconds:flags.9?int last_server_outcome:flags.10?string sim:flags.13?InputSimInfo",
+      "result": "InputSimBindDiagnosticEvent",
+      "source": "inputSimBindDiagnosticEvent#ca57b6f6 flags:# sim_present:flags.11?true sim_changed:flags.12?true event_id:string correlation_id:flags.14?string trigger:string network:string client_date:int subscriptions:flags.0?Vector<InputSimBindDiagnosticSubscription> active_subscription_count:flags.1?int background_seconds:flags.2?int check_duration_ms:flags.3?int reason:flags.4?string ui_event:flags.5?string local_bound_subscription_id:flags.6?int code_entry:flags.7?string retriever_result:flags.8?string retriever_error:flags.15?string cached_state_age_seconds:flags.9?int last_server_outcome:flags.10?string sim:flags.13?InputSimInfo = InputSimBindDiagnosticEvent;"
+    },
+    {
+      "id": "ea80490",
+      "kind": "constructors",
+      "name": "account.simBindState",
+      "params": "flags:# bound:flags.0?true primary:flags.1?true weak:flags.2?true required:flags.4?true restricted:flags.5?true until_date:flags.3?int",
+      "result": "account.SimBindState",
+      "source": "account.simBindState#ea80490 flags:# bound:flags.0?true primary:flags.1?true weak:flags.2?true required:flags.4?true restricted:flags.5?true until_date:flags.3?int = account.SimBindState;"
+    },
+    {
+      "id": "7a0a14f5",
+      "kind": "constructors",
+      "name": "account.simBindChallenge",
+      "params": "token:string expires:int numbers:Vector<string>",
+      "result": "account.SimBindChallenge",
+      "source": "account.simBindChallenge#7a0a14f5 token:string expires:int numbers:Vector<string> = account.SimBindChallenge;"
+    },
+    {
+      "id": "13e71cbc",
+      "kind": "constructors",
+      "name": "feedSourcesSettings",
+      "params": "flags:# exclude_archive:flags.0?true filter_ids:flags.1?Vector<int>",
+      "result": "FeedSourcesSettings",
+      "source": "feedSourcesSettings#13e71cbc flags:# exclude_archive:flags.0?true filter_ids:flags.1?Vector<int> = FeedSourcesSettings;"
+    },
+    {
+      "id": "721251fe",
+      "kind": "constructors",
+      "name": "feedSettings",
+      "params": "flags:# exclude_archive:flags.0?true open_added:flags.1?true expanded_view:flags.4?true filter_ids:Vector<int> for_you_translate_to_lang:flags.2?string for_you_do_not_translate_langs:flags.3?Vector<string>",
+      "result": "FeedSettings",
+      "source": "feedSettings#721251fe flags:# exclude_archive:flags.0?true open_added:flags.1?true expanded_view:flags.4?true filter_ids:Vector<int> for_you_translate_to_lang:flags.2?string for_you_do_not_translate_langs:flags.3?Vector<string> = FeedSettings;"
+    },
+    {
+      "id": "86083459",
+      "kind": "constructors",
+      "name": "inputFeedPost",
+      "params": "peer:InputPeer msg_id:int",
+      "result": "InputFeedPost",
+      "source": "inputFeedPost#86083459 peer:InputPeer msg_id:int = InputFeedPost;"
+    },
+    {
+      "id": "ebbccfce",
+      "kind": "constructors",
+      "name": "inputFeedPostText",
+      "params": "text:TextWithEntities",
+      "result": "InputFeedPost",
+      "source": "inputFeedPostText#ebbccfce text:TextWithEntities = InputFeedPost;"
+    },
+    {
+      "id": "b1e5b0c4",
+      "kind": "constructors",
+      "name": "feed.hiddenChannel",
+      "params": "peer:Peer hidden_at:int",
+      "result": "feed.HiddenChannel",
+      "source": "feed.hiddenChannel#b1e5b0c4 peer:Peer hidden_at:int = feed.HiddenChannel;"
+    },
+    {
+      "id": "a5c48fa",
+      "kind": "constructors",
+      "name": "feed.hiddenChannels",
+      "params": "count:int items:Vector<feed.HiddenChannel> chats:Vector<Chat> users:Vector<User> next_offset:string",
+      "result": "feed.HiddenChannels",
+      "source": "feed.hiddenChannels#a5c48fa count:int items:Vector<feed.HiddenChannel> chats:Vector<Chat> users:Vector<User> next_offset:string = feed.HiddenChannels;"
     },
     {
       "id": "cb9f372d",
@@ -15591,6 +15695,62 @@
       "params": "",
       "result": "account.WebBrowserSettings",
       "source": "account.deleteWebBrowserSettingsExceptions#86a0765d = account.WebBrowserSettings;"
+    },
+    {
+      "id": "8fc93f87",
+      "kind": "functions",
+      "name": "account.requestSimBind",
+      "params": "settings:CodeSettings",
+      "result": "auth.SentCode",
+      "source": "account.requestSimBind#8fc93f87 settings:CodeSettings = auth.SentCode;"
+    },
+    {
+      "id": "6dbb3e3e",
+      "kind": "functions",
+      "name": "account.confirmSimBind",
+      "params": "flags:# phone_code_hash:string phone_code:string sim:flags.0?InputSimInfo",
+      "result": "Updates",
+      "source": "account.confirmSimBind#6dbb3e3e flags:# phone_code_hash:string phone_code:string sim:flags.0?InputSimInfo = Updates;"
+    },
+    {
+      "id": "e4c9dede",
+      "kind": "functions",
+      "name": "account.requestSimBindOutbound",
+      "params": "",
+      "result": "account.SimBindChallenge",
+      "source": "account.requestSimBindOutbound#e4c9dede = account.SimBindChallenge;"
+    },
+    {
+      "id": "f5e5a683",
+      "kind": "functions",
+      "name": "account.confirmSimBindOutbound",
+      "params": "token:string",
+      "result": "Updates",
+      "source": "account.confirmSimBindOutbound#f5e5a683 token:string = Updates;"
+    },
+    {
+      "id": "4e8a6aad",
+      "kind": "functions",
+      "name": "account.getSimBindState",
+      "params": "",
+      "result": "Updates",
+      "source": "account.getSimBindState#4e8a6aad = Updates;"
+    },
+    {
+      "id": "3e968b8",
+      "kind": "functions",
+      "name": "account.reportSimState",
+      "params": "flags:# sim_present:flags.0?true sim_changed:flags.1?true sim:flags.2?InputSimInfo",
+      "result": "Updates",
+      "source": "account.reportSimState#3e968b8 flags:# sim_present:flags.0?true sim_changed:flags.1?true sim:flags.2?InputSimInfo = Updates;"
+    },
+    {
+      "id": "12573e2",
+      "kind": "functions",
+      "name": "account.reportSimBindDiagnostics",
+      "params": "events:Vector<InputSimBindDiagnosticEvent>",
+      "result": "Updates",
+      "source": "account.reportSimBindDiagnostics#12573e2 events:Vector<InputSimBindDiagnosticEvent> = Updates;"
     },
     {
       "id": "d91a548",
@@ -21369,12 +21529,12 @@
       "source": "wallet.unstake#f46f432c flags:# withdraw_all:flags.0?true amount:long = wallet.StakingPrepared;"
     },
     {
-      "id": "7e76d7d3",
+      "id": "9be28f71",
       "kind": "functions",
       "name": "feed.getFeed",
-      "params": "flags:# offset_to_max_read:flags.3?true filter_id:int offset_position:flags.0?FeedPosition add_offset:int limit:int max_position:flags.1?FeedPosition min_position:flags.2?FeedPosition hash:long",
+      "params": "flags:# offset_to_max_read:flags.3?true filter_id:int settings:flags.4?FeedSourcesSettings offset_position:flags.0?FeedPosition add_offset:int limit:int max_position:flags.1?FeedPosition min_position:flags.2?FeedPosition hash:long",
       "result": "feed.FeedMessages",
-      "source": "feed.getFeed#7e76d7d3 flags:# offset_to_max_read:flags.3?true filter_id:int offset_position:flags.0?FeedPosition add_offset:int limit:int max_position:flags.1?FeedPosition min_position:flags.2?FeedPosition hash:long = feed.FeedMessages;"
+      "source": "feed.getFeed#9be28f71 flags:# offset_to_max_read:flags.3?true filter_id:int settings:flags.4?FeedSourcesSettings offset_position:flags.0?FeedPosition add_offset:int limit:int max_position:flags.1?FeedPosition min_position:flags.2?FeedPosition hash:long = feed.FeedMessages;"
     },
     {
       "id": "b436c1ff",
@@ -21431,6 +21591,62 @@
       "params": "flags:# for_you:flags.0?true",
       "result": "messages.SponsoredMessages",
       "source": "feed.getSponsoredMessages#87af16d4 flags:# for_you:flags.0?true = messages.SponsoredMessages;"
+    },
+    {
+      "id": "c840bdc7",
+      "kind": "functions",
+      "name": "feed.getSettings",
+      "params": "",
+      "result": "FeedSettings",
+      "source": "feed.getSettings#c840bdc7 = FeedSettings;"
+    },
+    {
+      "id": "fc22dbd8",
+      "kind": "functions",
+      "name": "feed.setSelectedTab",
+      "params": "open_added:Bool",
+      "result": "FeedSettings",
+      "source": "feed.setSelectedTab#fc22dbd8 open_added:Bool = FeedSettings;"
+    },
+    {
+      "id": "d09bf9b7",
+      "kind": "functions",
+      "name": "feed.setExpandedView",
+      "params": "expanded_view:Bool",
+      "result": "FeedSettings",
+      "source": "feed.setExpandedView#d09bf9b7 expanded_view:Bool = FeedSettings;"
+    },
+    {
+      "id": "de270467",
+      "kind": "functions",
+      "name": "feed.setForYouSettings",
+      "params": "flags:# translate_to_lang:flags.0?string do_not_translate_langs:flags.1?Vector<string>",
+      "result": "FeedSettings",
+      "source": "feed.setForYouSettings#de270467 flags:# translate_to_lang:flags.0?string do_not_translate_langs:flags.1?Vector<string> = FeedSettings;"
+    },
+    {
+      "id": "e6d7795e",
+      "kind": "functions",
+      "name": "feed.translatePosts",
+      "params": "posts:Vector<InputFeedPost> to_lang:string",
+      "result": "messages.TranslatedText",
+      "source": "feed.translatePosts#e6d7795e posts:Vector<InputFeedPost> to_lang:string = messages.TranslatedText;"
+    },
+    {
+      "id": "ed7bf82b",
+      "kind": "functions",
+      "name": "feed.getHiddenChannels",
+      "params": "flags:# query:flags.0?string offset:string limit:int",
+      "result": "feed.HiddenChannels",
+      "source": "feed.getHiddenChannels#ed7bf82b flags:# query:flags.0?string offset:string limit:int = feed.HiddenChannels;"
+    },
+    {
+      "id": "1e9646f1",
+      "kind": "functions",
+      "name": "feed.setChannelHidden",
+      "params": "channel:InputChannel hidden:Bool",
+      "result": "Bool",
+      "source": "feed.setChannelHidden#1e9646f1 channel:InputChannel hidden:Bool = Bool;"
     }
   ],
   "source": "https://raw.githubusercontent.com/telegramdesktop/tdesktop/dev/Telegram/SourceFiles/mtproto/scheme/api.tl"
