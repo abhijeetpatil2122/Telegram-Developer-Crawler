@@ -2436,9 +2436,9 @@
       "id": null,
       "kind": "constructors",
       "name": "gift",
-      "params": "id:int64 publisher_chat_id:int53 sticker:sticker star_count:int53 default_sell_star_count:int53 upgrade_star_count:int53 upgrade_variant_count:int32 has_colors:Bool is_for_birthday:Bool is_premium:Bool auction_info:giftAuction next_send_date:int32 user_limits:giftPurchaseLimits overall_limits:giftPurchaseLimits background:giftBackground first_send_date:int32 last_send_date:int32",
+      "params": "id:int64 publisher_chat_id:int53 sticker:sticker star_count:int53 default_sell_star_count:int53 upgrade_star_count:int53 upgrade_variant_count:int32 has_colors:Bool is_for_birthday:Bool is_premium:Bool is_new:Bool auction_info:giftAuction next_send_date:int32 user_limits:giftPurchaseLimits overall_limits:giftPurchaseLimits background:giftBackground first_send_date:int32 last_send_date:int32",
       "result": "Gift",
-      "source": "gift id:int64 publisher_chat_id:int53 sticker:sticker star_count:int53 default_sell_star_count:int53 upgrade_star_count:int53 upgrade_variant_count:int32 has_colors:Bool is_for_birthday:Bool is_premium:Bool auction_info:giftAuction next_send_date:int32 user_limits:giftPurchaseLimits overall_limits:giftPurchaseLimits background:giftBackground first_send_date:int32 last_send_date:int32 = Gift;"
+      "source": "gift id:int64 publisher_chat_id:int53 sticker:sticker star_count:int53 default_sell_star_count:int53 upgrade_star_count:int53 upgrade_variant_count:int32 has_colors:Bool is_for_birthday:Bool is_premium:Bool is_new:Bool auction_info:giftAuction next_send_date:int32 user_limits:giftPurchaseLimits overall_limits:giftPurchaseLimits background:giftBackground first_send_date:int32 last_send_date:int32 = Gift;"
     },
     {
       "id": null,
@@ -3507,6 +3507,22 @@
     {
       "id": null,
       "kind": "constructors",
+      "name": "tonWalletStakingInfo",
+      "params": "is_halted:Bool are_deposits_closed:Bool annual_rate:double staked_amount:int64 available_amount:int64 pending_amount:int64 round_close_date:int32",
+      "result": "TonWalletStakingInfo",
+      "source": "tonWalletStakingInfo is_halted:Bool are_deposits_closed:Bool annual_rate:double staked_amount:int64 available_amount:int64 pending_amount:int64 round_close_date:int32 = TonWalletStakingInfo;"
+    },
+    {
+      "id": null,
+      "kind": "constructors",
+      "name": "tonWalletStakingTransaction",
+      "params": "destination_address:string gram_amount:int64 body:bytes",
+      "result": "TonWalletStakingTransaction",
+      "source": "tonWalletStakingTransaction destination_address:string gram_amount:int64 body:bytes = TonWalletStakingTransaction;"
+    },
+    {
+      "id": null,
+      "kind": "constructors",
       "name": "inputTonWalletCardSticker",
       "params": "position:areaPosition nft_address:string",
       "result": "InputTonWalletCardSticker",
@@ -3639,6 +3655,30 @@
       "params": "nft:tonNft offer_address:string counterparty_address:string price:int64 refund_amount:int64",
       "result": "TonWalletTransactionType",
       "source": "tonWalletTransactionTypeTelegramGiftOfferExpiration nft:tonNft offer_address:string counterparty_address:string price:int64 refund_amount:int64 = TonWalletTransactionType;"
+    },
+    {
+      "id": null,
+      "kind": "constructors",
+      "name": "tonWalletTransactionTypeStakingDeposit",
+      "params": "amount:int64",
+      "result": "TonWalletTransactionType",
+      "source": "tonWalletTransactionTypeStakingDeposit amount:int64 = TonWalletTransactionType;"
+    },
+    {
+      "id": null,
+      "kind": "constructors",
+      "name": "tonWalletTransactionTypeStakingWithdrawal",
+      "params": "amount:int64",
+      "result": "TonWalletTransactionType",
+      "source": "tonWalletTransactionTypeStakingWithdrawal amount:int64 = TonWalletTransactionType;"
+    },
+    {
+      "id": null,
+      "kind": "constructors",
+      "name": "tonWalletTransactionTypeStakingWithdrawalRequest",
+      "params": "",
+      "result": "TonWalletTransactionType",
+      "source": "tonWalletTransactionTypeStakingWithdrawalRequest = TonWalletTransactionType;"
     },
     {
       "id": null,
@@ -4163,6 +4203,38 @@
     {
       "id": null,
       "kind": "constructors",
+      "name": "communityAdministrator",
+      "params": "user_id:int53 status:CommunityMemberStatus",
+      "result": "CommunityAdministrator",
+      "source": "communityAdministrator user_id:int53 status:CommunityMemberStatus = CommunityAdministrator;"
+    },
+    {
+      "id": null,
+      "kind": "constructors",
+      "name": "communityAdministrators",
+      "params": "administrators:vector<communityAdministrator>",
+      "result": "CommunityAdministrators",
+      "source": "communityAdministrators administrators:vector<communityAdministrator> = CommunityAdministrators;"
+    },
+    {
+      "id": null,
+      "kind": "constructors",
+      "name": "communityBannedMember",
+      "params": "member_id:MessageSender banned_by_user_id:int53 ban_date:int32",
+      "result": "CommunityBannedMember",
+      "source": "communityBannedMember member_id:MessageSender banned_by_user_id:int53 ban_date:int32 = CommunityBannedMember;"
+    },
+    {
+      "id": null,
+      "kind": "constructors",
+      "name": "communityBannedMembers",
+      "params": "total_count:int32 members:vector<communityBannedMember>",
+      "result": "CommunityBannedMembers",
+      "source": "communityBannedMembers total_count:int32 members:vector<communityBannedMember> = CommunityBannedMembers;"
+    },
+    {
+      "id": null,
+      "kind": "constructors",
       "name": "userRating",
       "params": "level:int32 is_maximum_level_reached:Bool rating:int53 current_level_rating:int53 next_level_rating:int53",
       "result": "UserRating",
@@ -4235,10 +4307,18 @@
     {
       "id": null,
       "kind": "constructors",
+      "name": "botProfileWidget",
+      "params": "html:string public_data:string chat_data:string is_bot_started:Bool can_send_queries:Bool can_send_background_queries:Bool",
+      "result": "BotProfileWidget",
+      "source": "botProfileWidget html:string public_data:string chat_data:string is_bot_started:Bool can_send_queries:Bool can_send_background_queries:Bool = BotProfileWidget;"
+    },
+    {
+      "id": null,
+      "kind": "constructors",
       "name": "botInfo",
-      "params": "short_description:string description:string photo:photo animation:animation manager_bot_user_id:int53 menu_button:botMenuButton commands:vector<botCommand> privacy_policy_url:string default_group_administrator_rights:chatAdministratorRights default_channel_administrator_rights:chatAdministratorRights affiliate_program:affiliateProgramInfo web_app_background_light_color:int32 web_app_background_dark_color:int32 web_app_header_light_color:int32 web_app_header_dark_color:int32 verification_parameters:botVerificationParameters can_get_revenue_statistics:Bool can_manage_emoji_status:Bool has_media_previews:Bool edit_commands_link:InternalLinkType edit_description_link:InternalLinkType edit_description_media_link:InternalLinkType edit_settings_link:InternalLinkType",
+      "params": "short_description:string description:string photo:photo animation:animation manager_bot_user_id:int53 menu_button:botMenuButton commands:vector<botCommand> privacy_policy_url:string default_group_administrator_rights:chatAdministratorRights default_channel_administrator_rights:chatAdministratorRights affiliate_program:affiliateProgramInfo web_app_background_light_color:int32 web_app_background_dark_color:int32 web_app_header_light_color:int32 web_app_header_dark_color:int32 verification_parameters:botVerificationParameters can_get_revenue_statistics:Bool can_manage_emoji_status:Bool has_media_previews:Bool profile_widget:botProfileWidget edit_commands_link:InternalLinkType edit_description_link:InternalLinkType edit_description_media_link:InternalLinkType edit_settings_link:InternalLinkType",
       "result": "BotInfo",
-      "source": "botInfo short_description:string description:string photo:photo animation:animation manager_bot_user_id:int53 menu_button:botMenuButton commands:vector<botCommand> privacy_policy_url:string default_group_administrator_rights:chatAdministratorRights default_channel_administrator_rights:chatAdministratorRights affiliate_program:affiliateProgramInfo web_app_background_light_color:int32 web_app_background_dark_color:int32 web_app_header_light_color:int32 web_app_header_dark_color:int32 verification_parameters:botVerificationParameters can_get_revenue_statistics:Bool can_manage_emoji_status:Bool has_media_previews:Bool edit_commands_link:InternalLinkType edit_description_link:InternalLinkType edit_description_media_link:InternalLinkType edit_settings_link:InternalLinkType = BotInfo;"
+      "source": "botInfo short_description:string description:string photo:photo animation:animation manager_bot_user_id:int53 menu_button:botMenuButton commands:vector<botCommand> privacy_policy_url:string default_group_administrator_rights:chatAdministratorRights default_channel_administrator_rights:chatAdministratorRights affiliate_program:affiliateProgramInfo web_app_background_light_color:int32 web_app_background_dark_color:int32 web_app_header_light_color:int32 web_app_header_dark_color:int32 verification_parameters:botVerificationParameters can_get_revenue_statistics:Bool can_manage_emoji_status:Bool has_media_previews:Bool profile_widget:botProfileWidget edit_commands_link:InternalLinkType edit_description_link:InternalLinkType edit_description_media_link:InternalLinkType edit_settings_link:InternalLinkType = BotInfo;"
     },
     {
       "id": null,
@@ -4652,9 +4732,9 @@
       "id": null,
       "kind": "constructors",
       "name": "supergroup",
-      "params": "id:int53 usernames:usernames date:int32 status:ChatMemberStatus member_count:int32 boost_level:int32 has_automatic_translation:Bool has_linked_chat:Bool has_location:Bool sign_messages:Bool show_message_sender:Bool join_to_send_messages:Bool join_by_request:Bool is_slow_mode_enabled:Bool is_channel:Bool is_broadcast_group:Bool is_forum:Bool is_direct_messages_group:Bool is_administered_direct_messages_group:Bool verification_status:verificationStatus has_direct_messages_group:Bool has_forum_tabs:Bool has_forum_sidebar:Bool restriction_info:restrictionInfo paid_message_star_count:int53 active_story_state:ActiveStoryState",
+      "params": "id:int53 usernames:usernames date:int32 status:ChatMemberStatus member_count:int32 boost_level:int32 has_automatic_translation:Bool has_linked_chat:Bool has_location:Bool sign_messages:Bool show_message_sender:Bool is_hidden_from_chat_lists:Bool join_to_send_messages:Bool join_by_request:Bool is_slow_mode_enabled:Bool is_channel:Bool is_broadcast_group:Bool is_forum:Bool is_direct_messages_group:Bool is_administered_direct_messages_group:Bool verification_status:verificationStatus has_direct_messages_group:Bool has_forum_tabs:Bool has_forum_sidebar:Bool restriction_info:restrictionInfo paid_message_star_count:int53 active_story_state:ActiveStoryState",
       "result": "Supergroup",
-      "source": "supergroup id:int53 usernames:usernames date:int32 status:ChatMemberStatus member_count:int32 boost_level:int32 has_automatic_translation:Bool has_linked_chat:Bool has_location:Bool sign_messages:Bool show_message_sender:Bool join_to_send_messages:Bool join_by_request:Bool is_slow_mode_enabled:Bool is_channel:Bool is_broadcast_group:Bool is_forum:Bool is_direct_messages_group:Bool is_administered_direct_messages_group:Bool verification_status:verificationStatus has_direct_messages_group:Bool has_forum_tabs:Bool has_forum_sidebar:Bool restriction_info:restrictionInfo paid_message_star_count:int53 active_story_state:ActiveStoryState = Supergroup;"
+      "source": "supergroup id:int53 usernames:usernames date:int32 status:ChatMemberStatus member_count:int32 boost_level:int32 has_automatic_translation:Bool has_linked_chat:Bool has_location:Bool sign_messages:Bool show_message_sender:Bool is_hidden_from_chat_lists:Bool join_to_send_messages:Bool join_by_request:Bool is_slow_mode_enabled:Bool is_channel:Bool is_broadcast_group:Bool is_forum:Bool is_direct_messages_group:Bool is_administered_direct_messages_group:Bool verification_status:verificationStatus has_direct_messages_group:Bool has_forum_tabs:Bool has_forum_sidebar:Bool restriction_info:restrictionInfo paid_message_star_count:int53 active_story_state:ActiveStoryState = Supergroup;"
     },
     {
       "id": null,
@@ -5211,6 +5291,134 @@
     {
       "id": null,
       "kind": "constructors",
+      "name": "newsfeedPosition",
+      "params": "date:int32 chat_id:int53 message_id:int53",
+      "result": "NewsfeedPosition",
+      "source": "newsfeedPosition date:int32 chat_id:int53 message_id:int53 = NewsfeedPosition;"
+    },
+    {
+      "id": null,
+      "kind": "constructors",
+      "name": "newsfeedItemMessage",
+      "params": "message:message recommendation_rank:int32",
+      "result": "NewsfeedItem",
+      "source": "newsfeedItemMessage message:message recommendation_rank:int32 = NewsfeedItem;"
+    },
+    {
+      "id": null,
+      "kind": "constructors",
+      "name": "newsfeedItemMessageAlbum",
+      "params": "messages:vector<message> first_recommendation_rank:int32",
+      "result": "NewsfeedItem",
+      "source": "newsfeedItemMessageAlbum messages:vector<message> first_recommendation_rank:int32 = NewsfeedItem;"
+    },
+    {
+      "id": null,
+      "kind": "constructors",
+      "name": "newsfeedItemInterestCategories",
+      "params": "",
+      "result": "NewsfeedItem",
+      "source": "newsfeedItemInterestCategories = NewsfeedItem;"
+    },
+    {
+      "id": null,
+      "kind": "constructors",
+      "name": "newsfeedRecommendations",
+      "params": "recommendation_id:int64 items:vector<NewsfeedItem>",
+      "result": "NewsfeedRecommendations",
+      "source": "newsfeedRecommendations recommendation_id:int64 items:vector<NewsfeedItem> = NewsfeedRecommendations;"
+    },
+    {
+      "id": null,
+      "kind": "constructors",
+      "name": "newsfeedRecommendation",
+      "params": "recommendation_id:int64 rank:int32",
+      "result": "NewsfeedRecommendation",
+      "source": "newsfeedRecommendation recommendation_id:int64 rank:int32 = NewsfeedRecommendation;"
+    },
+    {
+      "id": null,
+      "kind": "constructors",
+      "name": "newsfeedInterestCategory",
+      "params": "id:int32 title:string emoji:string custom_emoji_id:int64",
+      "result": "NewsfeedInterestCategory",
+      "source": "newsfeedInterestCategory id:int32 title:string emoji:string custom_emoji_id:int64 = NewsfeedInterestCategory;"
+    },
+    {
+      "id": null,
+      "kind": "constructors",
+      "name": "newsfeedInterestCategories",
+      "params": "categories:vector<newsfeedInterestCategory> selected_category_ids:vector<int32>",
+      "result": "NewsfeedInterestCategories",
+      "source": "newsfeedInterestCategories categories:vector<newsfeedInterestCategory> selected_category_ids:vector<int32> = NewsfeedInterestCategories;"
+    },
+    {
+      "id": null,
+      "kind": "constructors",
+      "name": "newsfeedActionShareMessage",
+      "params": "",
+      "result": "NewsfeedAction",
+      "source": "newsfeedActionShareMessage = NewsfeedAction;"
+    },
+    {
+      "id": null,
+      "kind": "constructors",
+      "name": "newsfeedActionCopyMessageLink",
+      "params": "",
+      "result": "NewsfeedAction",
+      "source": "newsfeedActionCopyMessageLink = NewsfeedAction;"
+    },
+    {
+      "id": null,
+      "kind": "constructors",
+      "name": "newsfeedActionOpenLink",
+      "params": "is_in_app:Bool",
+      "result": "NewsfeedAction",
+      "source": "newsfeedActionOpenLink is_in_app:Bool = NewsfeedAction;"
+    },
+    {
+      "id": null,
+      "kind": "constructors",
+      "name": "newsfeedActionOpenMedia",
+      "params": "file_type:FileType",
+      "result": "NewsfeedAction",
+      "source": "newsfeedActionOpenMedia file_type:FileType = NewsfeedAction;"
+    },
+    {
+      "id": null,
+      "kind": "constructors",
+      "name": "newsfeedActionHideChat",
+      "params": "",
+      "result": "NewsfeedAction",
+      "source": "newsfeedActionHideChat = NewsfeedAction;"
+    },
+    {
+      "id": null,
+      "kind": "constructors",
+      "name": "newsfeedActionOpenChat",
+      "params": "",
+      "result": "NewsfeedAction",
+      "source": "newsfeedActionOpenChat = NewsfeedAction;"
+    },
+    {
+      "id": null,
+      "kind": "constructors",
+      "name": "newsfeedActionOpenMessage",
+      "params": "",
+      "result": "NewsfeedAction",
+      "source": "newsfeedActionOpenMessage = NewsfeedAction;"
+    },
+    {
+      "id": null,
+      "kind": "constructors",
+      "name": "newsfeedActionOpenInstantView",
+      "params": "",
+      "result": "NewsfeedAction",
+      "source": "newsfeedActionOpenInstantView = NewsfeedAction;"
+    },
+    {
+      "id": null,
+      "kind": "constructors",
       "name": "businessMessage",
       "params": "message:message reply_to_message:message",
       "result": "BusinessMessage",
@@ -5307,6 +5515,22 @@
     {
       "id": null,
       "kind": "constructors",
+      "name": "messageSourceNewsfeed",
+      "params": "",
+      "result": "MessageSource",
+      "source": "messageSourceNewsfeed = MessageSource;"
+    },
+    {
+      "id": null,
+      "kind": "constructors",
+      "name": "messageSourceStory",
+      "params": "",
+      "result": "MessageSource",
+      "source": "messageSourceStory = MessageSource;"
+    },
+    {
+      "id": null,
+      "kind": "constructors",
       "name": "messageSourceOther",
       "params": "",
       "result": "MessageSource",
@@ -5335,6 +5559,14 @@
       "params": "messages:vector<sponsoredMessage> messages_between:int32",
       "result": "SponsoredMessages",
       "source": "sponsoredMessages messages:vector<sponsoredMessage> messages_between:int32 = SponsoredMessages;"
+    },
+    {
+      "id": null,
+      "kind": "constructors",
+      "name": "newsfeedSponsoredMessages",
+      "params": "messages:vector<sponsoredMessage> messages_before_first:int32 messages_between:int32",
+      "result": "NewsfeedSponsoredMessages",
+      "source": "newsfeedSponsoredMessages messages:vector<sponsoredMessage> messages_before_first:int32 messages_between:int32 = NewsfeedSponsoredMessages;"
     },
     {
       "id": null,
@@ -5708,9 +5940,9 @@
       "id": null,
       "kind": "constructors",
       "name": "chat",
-      "params": "id:int53 type:ChatType title:string photo:chatPhotoInfo accent_color_id:int32 background_custom_emoji_id:int64 upgraded_gift_colors:upgradedGiftColors profile_accent_color_id:int32 profile_background_custom_emoji_id:int64 permissions:chatPermissions last_message:message positions:vector<chatPosition> chat_lists:vector<ChatList> message_sender_id:MessageSender block_list:BlockList has_protected_content:Bool is_translatable:Bool is_marked_as_unread:Bool view_as_topics:Bool has_scheduled_messages:Bool has_welcome_messages:Bool can_be_deleted_only_for_self:Bool can_be_deleted_for_all_users:Bool can_be_reported:Bool default_disable_notification:Bool unread_count:int32 last_read_inbox_message_id:int53 last_read_outbox_message_id:int53 unread_mention_count:int32 unread_reaction_count:int32 unread_poll_vote_count:int32 notification_settings:chatNotificationSettings available_reactions:ChatAvailableReactions message_auto_delete_time:int32 emoji_status:emojiStatus background:chatBackground theme:ChatTheme action_bar:ChatActionBar business_bot_manage_bar:businessBotManageBar video_chat:videoChat pending_join_requests:chatJoinRequestsInfo reply_markup_message_id:int53 draft_message:draftMessage text_composition_parameters:textCompositionParameters client_data:string",
+      "params": "id:int53 type:ChatType title:string photo:chatPhotoInfo accent_color_id:int32 background_custom_emoji_id:int64 upgraded_gift_colors:upgradedGiftColors profile_accent_color_id:int32 profile_background_custom_emoji_id:int64 permissions:chatPermissions last_message:message positions:vector<chatPosition> chat_lists:vector<ChatList> message_sender_id:MessageSender block_list:BlockList has_protected_content:Bool is_translatable:Bool is_marked_as_unread:Bool is_marked_as_spam:Bool view_as_topics:Bool has_scheduled_messages:Bool has_welcome_messages:Bool can_be_deleted_only_for_self:Bool can_be_deleted_for_all_users:Bool can_be_reported:Bool default_disable_notification:Bool unread_count:int32 last_read_inbox_message_id:int53 last_read_outbox_message_id:int53 unread_mention_count:int32 unread_reaction_count:int32 unread_poll_vote_count:int32 notification_settings:chatNotificationSettings available_reactions:ChatAvailableReactions message_auto_delete_time:int32 emoji_status:emojiStatus background:chatBackground theme:ChatTheme action_bar:ChatActionBar business_bot_manage_bar:businessBotManageBar video_chat:videoChat pending_join_requests:chatJoinRequestsInfo reply_markup_message_id:int53 draft_message:draftMessage text_composition_parameters:textCompositionParameters client_data:string",
       "result": "Chat",
-      "source": "chat id:int53 type:ChatType title:string photo:chatPhotoInfo accent_color_id:int32 background_custom_emoji_id:int64 upgraded_gift_colors:upgradedGiftColors profile_accent_color_id:int32 profile_background_custom_emoji_id:int64 permissions:chatPermissions last_message:message positions:vector<chatPosition> chat_lists:vector<ChatList> message_sender_id:MessageSender block_list:BlockList has_protected_content:Bool is_translatable:Bool is_marked_as_unread:Bool view_as_topics:Bool has_scheduled_messages:Bool has_welcome_messages:Bool can_be_deleted_only_for_self:Bool can_be_deleted_for_all_users:Bool can_be_reported:Bool default_disable_notification:Bool unread_count:int32 last_read_inbox_message_id:int53 last_read_outbox_message_id:int53 unread_mention_count:int32 unread_reaction_count:int32 unread_poll_vote_count:int32 notification_settings:chatNotificationSettings available_reactions:ChatAvailableReactions message_auto_delete_time:int32 emoji_status:emojiStatus background:chatBackground theme:ChatTheme action_bar:ChatActionBar business_bot_manage_bar:businessBotManageBar video_chat:videoChat pending_join_requests:chatJoinRequestsInfo reply_markup_message_id:int53 draft_message:draftMessage text_composition_parameters:textCompositionParameters client_data:string = Chat;"
+      "source": "chat id:int53 type:ChatType title:string photo:chatPhotoInfo accent_color_id:int32 background_custom_emoji_id:int64 upgraded_gift_colors:upgradedGiftColors profile_accent_color_id:int32 profile_background_custom_emoji_id:int64 permissions:chatPermissions last_message:message positions:vector<chatPosition> chat_lists:vector<ChatList> message_sender_id:MessageSender block_list:BlockList has_protected_content:Bool is_translatable:Bool is_marked_as_unread:Bool is_marked_as_spam:Bool view_as_topics:Bool has_scheduled_messages:Bool has_welcome_messages:Bool can_be_deleted_only_for_self:Bool can_be_deleted_for_all_users:Bool can_be_reported:Bool default_disable_notification:Bool unread_count:int32 last_read_inbox_message_id:int53 last_read_outbox_message_id:int53 unread_mention_count:int32 unread_reaction_count:int32 unread_poll_vote_count:int32 notification_settings:chatNotificationSettings available_reactions:ChatAvailableReactions message_auto_delete_time:int32 emoji_status:emojiStatus background:chatBackground theme:ChatTheme action_bar:ChatActionBar business_bot_manage_bar:businessBotManageBar video_chat:videoChat pending_join_requests:chatJoinRequestsInfo reply_markup_message_id:int53 draft_message:draftMessage text_composition_parameters:textCompositionParameters client_data:string = Chat;"
     },
     {
       "id": null,
@@ -11199,6 +11431,14 @@
       "params": "id:int64 ip_address:string ipv6_address:string port:int32 type:CallServerType",
       "result": "CallServer",
       "source": "callServer id:int64 ip_address:string ipv6_address:string port:int32 type:CallServerType = CallServer;"
+    },
+    {
+      "id": null,
+      "kind": "constructors",
+      "name": "callPacketRecoveryModel",
+      "params": "version:int32 model:document",
+      "result": "CallPacketRecoveryModel",
+      "source": "callPacketRecoveryModel version:int32 model:document = CallPacketRecoveryModel;"
     },
     {
       "id": null,
@@ -17547,6 +17787,14 @@
     {
       "id": null,
       "kind": "constructors",
+      "name": "updateChatIsMarkedAsSpam",
+      "params": "chat_id:int53 is_marked_as_spam:Bool",
+      "result": "Update",
+      "source": "updateChatIsMarkedAsSpam chat_id:int53 is_marked_as_spam:Bool = Update;"
+    },
+    {
+      "id": null,
+      "kind": "constructors",
       "name": "updateChatViewAsTopics",
       "params": "chat_id:int53 view_as_topics:Bool",
       "result": "Update",
@@ -17583,6 +17831,14 @@
       "params": "chat_folders:vector<chatFolderInfo> main_chat_list_position:int32 are_tags_enabled:Bool",
       "result": "Update",
       "source": "updateChatFolders chat_folders:vector<chatFolderInfo> main_chat_list_position:int32 are_tags_enabled:Bool = Update;"
+    },
+    {
+      "id": null,
+      "kind": "constructors",
+      "name": "updateNewsfeedReadPosition",
+      "params": "chat_folder_id:int32 read_position:newsfeedPosition",
+      "result": "Update",
+      "source": "updateNewsfeedReadPosition chat_folder_id:int32 read_position:newsfeedPosition = Update;"
     },
     {
       "id": null,
@@ -18647,6 +18903,14 @@
       "params": "id:int64 sender_user_id:int53 query_type:WidgetQueryType data:bytes widget_id:int64 wallet_card:tonWalletCard",
       "result": "Update",
       "source": "updateNewWidgetCopyQuery id:int64 sender_user_id:int53 query_type:WidgetQueryType data:bytes widget_id:int64 wallet_card:tonWalletCard = Update;"
+    },
+    {
+      "id": null,
+      "kind": "constructors",
+      "name": "updateNewBotProfileWidgetQuery",
+      "params": "id:int64 sender_user_id:int53 query_type:WidgetQueryType data:bytes wallet_card:tonWalletCard",
+      "result": "Update",
+      "source": "updateNewBotProfileWidgetQuery id:int64 sender_user_id:int53 query_type:WidgetQueryType data:bytes wallet_card:tonWalletCard = Update;"
     },
     {
       "id": null,
@@ -19907,10 +20171,34 @@
     {
       "id": null,
       "kind": "functions",
+      "name": "setCommunityMemberAdministratorRights",
+      "params": "community_id:int53 user_id:int53 rights:communityAdministratorRights",
+      "result": "Ok",
+      "source": "setCommunityMemberAdministratorRights community_id:int53 user_id:int53 rights:communityAdministratorRights = Ok;"
+    },
+    {
+      "id": null,
+      "kind": "functions",
       "name": "getCommunityMemberChats",
       "params": "community_id:int53 member_id:MessageSender",
       "result": "CommunityMemberChats",
       "source": "getCommunityMemberChats community_id:int53 member_id:MessageSender = CommunityMemberChats;"
+    },
+    {
+      "id": null,
+      "kind": "functions",
+      "name": "getCommunityAdministrators",
+      "params": "community_id:int53",
+      "result": "CommunityAdministrators",
+      "source": "getCommunityAdministrators community_id:int53 = CommunityAdministrators;"
+    },
+    {
+      "id": null,
+      "kind": "functions",
+      "name": "getCommunityBannedMembers",
+      "params": "community_id:int53 query:string offset:int32 limit:int32",
+      "result": "CommunityBannedMembers",
+      "source": "getCommunityBannedMembers community_id:int53 query:string offset:int32 limit:int32 = CommunityBannedMembers;"
     },
     {
       "id": null,
@@ -19935,6 +20223,70 @@
       "params": "chat_id:int53 from_message_id:int53 offset:int32 limit:int32 only_local:Bool",
       "result": "Messages",
       "source": "getChatHistory chat_id:int53 from_message_id:int53 offset:int32 limit:int32 only_local:Bool = Messages;"
+    },
+    {
+      "id": null,
+      "kind": "functions",
+      "name": "getNewsfeed",
+      "params": "chat_folder_id:int32 from_position:newsfeedPosition from_read_position:Bool offset:int32 limit:int32",
+      "result": "Messages",
+      "source": "getNewsfeed chat_folder_id:int32 from_position:newsfeedPosition from_read_position:Bool offset:int32 limit:int32 = Messages;"
+    },
+    {
+      "id": null,
+      "kind": "functions",
+      "name": "readNewsfeed",
+      "params": "chat_folder_id:int32 position:newsfeedPosition",
+      "result": "Ok",
+      "source": "readNewsfeed chat_folder_id:int32 position:newsfeedPosition = Ok;"
+    },
+    {
+      "id": null,
+      "kind": "functions",
+      "name": "getRecommendedNewsfeed",
+      "params": "limit:int32 refresh:Bool",
+      "result": "NewsfeedRecommendations",
+      "source": "getRecommendedNewsfeed limit:int32 refresh:Bool = NewsfeedRecommendations;"
+    },
+    {
+      "id": null,
+      "kind": "functions",
+      "name": "searchRecommendedNewsfeed",
+      "params": "query:string limit:int32",
+      "result": "NewsfeedRecommendations",
+      "source": "searchRecommendedNewsfeed query:string limit:int32 = NewsfeedRecommendations;"
+    },
+    {
+      "id": null,
+      "kind": "functions",
+      "name": "getNewsfeedInterestCategories",
+      "params": "",
+      "result": "NewsfeedInterestCategories",
+      "source": "getNewsfeedInterestCategories = NewsfeedInterestCategories;"
+    },
+    {
+      "id": null,
+      "kind": "functions",
+      "name": "setNewsfeedInterestCategories",
+      "params": "category_ids:vector<int32>",
+      "result": "Ok",
+      "source": "setNewsfeedInterestCategories category_ids:vector<int32> = Ok;"
+    },
+    {
+      "id": null,
+      "kind": "functions",
+      "name": "setNewsfeedMessageInterest",
+      "params": "chat_id:int53 message_id:int53 is_interesting:Bool",
+      "result": "Ok",
+      "source": "setNewsfeedMessageInterest chat_id:int53 message_id:int53 is_interesting:Bool = Ok;"
+    },
+    {
+      "id": null,
+      "kind": "functions",
+      "name": "sendNewsfeedEvent",
+      "params": "chat_id:int53 message_id:int53 action:NewsfeedAction duration_ms:int32 source:MessageSource recommendation:newsfeedRecommendation",
+      "result": "Ok",
+      "source": "sendNewsfeedEvent chat_id:int53 message_id:int53 action:NewsfeedAction duration_ms:int32 source:MessageSource recommendation:newsfeedRecommendation = Ok;"
     },
     {
       "id": null,
@@ -20239,6 +20591,38 @@
       "params": "advertisement_unique_id:int53 option_id:bytes",
       "result": "ReportSponsoredResult",
       "source": "reportVideoMessageAdvertisement advertisement_unique_id:int53 option_id:bytes = ReportSponsoredResult;"
+    },
+    {
+      "id": null,
+      "kind": "functions",
+      "name": "getNewsfeedSponsoredMessages",
+      "params": "for_recommendations:Bool",
+      "result": "NewsfeedSponsoredMessages",
+      "source": "getNewsfeedSponsoredMessages for_recommendations:Bool = NewsfeedSponsoredMessages;"
+    },
+    {
+      "id": null,
+      "kind": "functions",
+      "name": "viewNewsfeedSponsoredMessage",
+      "params": "message_id:int53",
+      "result": "Ok",
+      "source": "viewNewsfeedSponsoredMessage message_id:int53 = Ok;"
+    },
+    {
+      "id": null,
+      "kind": "functions",
+      "name": "clickNewsfeedSponsoredMessage",
+      "params": "message_id:int53 is_media_click:Bool from_fullscreen:Bool",
+      "result": "Ok",
+      "source": "clickNewsfeedSponsoredMessage message_id:int53 is_media_click:Bool from_fullscreen:Bool = Ok;"
+    },
+    {
+      "id": null,
+      "kind": "functions",
+      "name": "reportNewsfeedSponsoredMessage",
+      "params": "message_id:int53 option_id:bytes",
+      "result": "ReportSponsoredResult",
+      "source": "reportNewsfeedSponsoredMessage message_id:int53 option_id:bytes = ReportSponsoredResult;"
     },
     {
       "id": null,
@@ -20703,6 +21087,22 @@
       "params": "widget_id:int64 public_data:string cache_time:int32",
       "result": "Ok",
       "source": "editWidgetData widget_id:int64 public_data:string cache_time:int32 = Ok;"
+    },
+    {
+      "id": null,
+      "kind": "functions",
+      "name": "editBotProfileWidgetData",
+      "params": "public_data:string cache_time:int32",
+      "result": "Ok",
+      "source": "editBotProfileWidgetData public_data:string cache_time:int32 = Ok;"
+    },
+    {
+      "id": null,
+      "kind": "functions",
+      "name": "editBotProfileWidgetChatData",
+      "params": "user_id:int53 chat_data:string",
+      "result": "Ok",
+      "source": "editBotProfileWidgetChatData user_id:int53 chat_data:string = Ok;"
     },
     {
       "id": null,
@@ -21819,6 +22219,22 @@
     {
       "id": null,
       "kind": "functions",
+      "name": "getBotProfileWidgetQueryAnswer",
+      "params": "bot_user_id:int53 query_type:WidgetQueryType data:bytes",
+      "result": "WidgetQueryAnswer",
+      "source": "getBotProfileWidgetQueryAnswer bot_user_id:int53 query_type:WidgetQueryType data:bytes = WidgetQueryAnswer;"
+    },
+    {
+      "id": null,
+      "kind": "functions",
+      "name": "getBotProfileWidgetPublicData",
+      "params": "bot_user_id:int53",
+      "result": "WidgetPublicData",
+      "source": "getBotProfileWidgetPublicData bot_user_id:int53 = WidgetPublicData;"
+    },
+    {
+      "id": null,
+      "kind": "functions",
       "name": "answerShippingQuery",
       "params": "shipping_query_id:int64 shipping_options:vector<shippingOption> error_message:string",
       "result": "Ok",
@@ -21956,9 +22372,9 @@
       "id": null,
       "kind": "functions",
       "name": "sendMessageViewMetrics",
-      "params": "chat_id:int53 message_id:int53 time_in_view_ms:int32 active_time_in_view_ms:int32 height_to_viewport_ratio_per_mille:int32 seen_range_ratio_per_mille:int32",
+      "params": "chat_id:int53 message_id:int53 time_in_view_ms:int32 active_time_in_view_ms:int32 height_to_viewport_ratio_per_mille:int32 seen_range_ratio_per_mille:int32 source:MessageSource recommendation:newsfeedRecommendation",
       "result": "Ok",
-      "source": "sendMessageViewMetrics chat_id:int53 message_id:int53 time_in_view_ms:int32 active_time_in_view_ms:int32 height_to_viewport_ratio_per_mille:int32 seen_range_ratio_per_mille:int32 = Ok;"
+      "source": "sendMessageViewMetrics chat_id:int53 message_id:int53 time_in_view_ms:int32 active_time_in_view_ms:int32 height_to_viewport_ratio_per_mille:int32 seen_range_ratio_per_mille:int32 source:MessageSource recommendation:newsfeedRecommendation = Ok;"
     },
     {
       "id": null,
@@ -22559,6 +22975,14 @@
       "params": "chat_id:int53",
       "result": "Ok",
       "source": "leaveChat chat_id:int53 = Ok;"
+    },
+    {
+      "id": null,
+      "kind": "functions",
+      "name": "toggleChatIsHiddenFromChatLists",
+      "params": "chat_id:int53 is_hidden_from_chat_lists:Bool",
+      "result": "ChatJoinResult",
+      "source": "toggleChatIsHiddenFromChatLists chat_id:int53 is_hidden_from_chat_lists:Bool = ChatJoinResult;"
     },
     {
       "id": null,
@@ -23591,6 +24015,14 @@
       "params": "call_id:InputCall log_file:InputFile",
       "result": "Ok",
       "source": "sendCallLog call_id:InputCall log_file:InputFile = Ok;"
+    },
+    {
+      "id": null,
+      "kind": "functions",
+      "name": "getCallPacketRecoveryModel",
+      "params": "version:int32",
+      "result": "CallPacketRecoveryModel",
+      "source": "getCallPacketRecoveryModel version:int32 = CallPacketRecoveryModel;"
     },
     {
       "id": null,
@@ -25876,9 +26308,9 @@
       "id": null,
       "kind": "functions",
       "name": "searchGiftsForResale",
-      "params": "gift_id:int64 order:GiftForResaleOrder for_crafting:Bool for_stars:Bool for_grams:Bool for_fragment:Bool attributes:vector<UpgradedGiftAttributeId> offset:string limit:int32",
+      "params": "gift_ids:vector<int64> query:string order:GiftForResaleOrder reverse_order:Bool for_crafting:Bool for_stars:Bool for_grams:Bool for_fragment:Bool attributes:vector<UpgradedGiftAttributeId> offset:string limit:int32",
       "result": "GiftsForResale",
-      "source": "searchGiftsForResale gift_id:int64 order:GiftForResaleOrder for_crafting:Bool for_stars:Bool for_grams:Bool for_fragment:Bool attributes:vector<UpgradedGiftAttributeId> offset:string limit:int32 = GiftsForResale;"
+      "source": "searchGiftsForResale gift_ids:vector<int64> query:string order:GiftForResaleOrder reverse_order:Bool for_crafting:Bool for_stars:Bool for_grams:Bool for_fragment:Bool attributes:vector<UpgradedGiftAttributeId> offset:string limit:int32 = GiftsForResale;"
     },
     {
       "id": null,
@@ -26291,6 +26723,14 @@
     {
       "id": null,
       "kind": "functions",
+      "name": "markChatAsNotSpam",
+      "params": "chat_id:int53",
+      "result": "Ok",
+      "source": "markChatAsNotSpam chat_id:int53 = Ok;"
+    },
+    {
+      "id": null,
+      "kind": "functions",
       "name": "reportChat",
       "params": "chat_id:int53 option_id:bytes message_ids:vector<int53> text:string",
       "result": "ReportChatResult",
@@ -26519,6 +26959,30 @@
       "params": "stickers:vector<inputTonWalletCardSticker> background_nft_address:string",
       "result": "TonWalletCard",
       "source": "setTonWalletCardStickers stickers:vector<inputTonWalletCardSticker> background_nft_address:string = TonWalletCard;"
+    },
+    {
+      "id": null,
+      "kind": "functions",
+      "name": "getTonWalletStakingInfo",
+      "params": "",
+      "result": "TonWalletStakingInfo",
+      "source": "getTonWalletStakingInfo = TonWalletStakingInfo;"
+    },
+    {
+      "id": null,
+      "kind": "functions",
+      "name": "getTonWalletStakeTransaction",
+      "params": "amount:int64 stake_all:Bool",
+      "result": "TonWalletStakingTransaction",
+      "source": "getTonWalletStakeTransaction amount:int64 stake_all:Bool = TonWalletStakingTransaction;"
+    },
+    {
+      "id": null,
+      "kind": "functions",
+      "name": "getTonWalletUnstakeTransaction",
+      "params": "amount:int64 withdraw_all:Bool",
+      "result": "TonWalletStakingTransaction",
+      "source": "getTonWalletUnstakeTransaction amount:int64 withdraw_all:Bool = TonWalletStakingTransaction;"
     },
     {
       "id": null,

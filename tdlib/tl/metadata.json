@@ -1,23 +1,23 @@
 {
   "counts": {
-    "constructors": 2359,
-    "functions": 1114,
-    "total": 3473
+    "constructors": 2392,
+    "functions": 1139,
+    "total": 3531
   },
   "safety": {
     "max_definition_removal_ratio": 0.1
   },
   "sha256": {
-    "json": "106deab49287add929ce188e00e5214f9992e0ecc7d704b53ad986659c1f55d1",
-    "tl": "98a05e07fd6599c55ca512032da77bfbf2c04179c6b61201110dc75f0c04e0d0"
+    "json": "2179cb4eb8cb615c1027ed0c077857fc865a3164279da8e49e3f47a012da70f7",
+    "tl": "1563baddd6c77ae67a0c92a43da5a6c4a9e383aaab1d3b20daaf4ca10cb907d8"
   },
   "source": "https://raw.githubusercontent.com/tdlib/td/master/td/generate/scheme/td_api.tl",
   "source_path": "td/generate/scheme/td_api.tl",
   "source_repository": "https://github.com/tdlib/td",
   "upstream": {
     "branch": "master",
-    "commit": "d18edaa2992e9caf2968d44b5fb8bec52ebd1e66",
-    "commit_url": "https://github.com/tdlib/td/commit/d18edaa2992e9caf2968d44b5fb8bec52ebd1e66",
-    "message": "Fix nullability docs"
+    "commit": "13dc0eb1222c037858df722cb0141ec436bb23b2",
+    "commit_url": "https://github.com/tdlib/td/commit/13dc0eb1222c037858df722cb0141ec436bb23b2",
+    "message": "Update version to 1.8.72."
   }
 }
