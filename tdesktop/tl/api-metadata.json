@@ -16,8 +16,8 @@
   "source_repository": "https://github.com/telegramdesktop/tdesktop",
   "upstream": {
     "branch": "dev",
-    "commit": "0dd1acb97c8657891ac95eaf5ca5797c1aec4629",
-    "commit_url": "https://github.com/telegramdesktop/tdesktop/commit/0dd1acb97c8657891ac95eaf5ca5797c1aec4629",
-    "message": "[ai] Run dependency and code-health checks on private/alpha"
+    "commit": "1044202c31df95c49a2773fddca6ddb8797b0048",
+    "commit_url": "https://github.com/telegramdesktop/tdesktop/commit/1044202c31df95c49a2773fddca6ddb8797b0048",
+    "message": "Version 7.5.2."
   }
 }
