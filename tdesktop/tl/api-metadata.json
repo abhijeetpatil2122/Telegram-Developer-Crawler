@@ -16,8 +16,8 @@
   "source_repository": "https://github.com/telegramdesktop/tdesktop",
   "upstream": {
     "branch": "dev",
-    "commit": "1044202c31df95c49a2773fddca6ddb8797b0048",
-    "commit_url": "https://github.com/telegramdesktop/tdesktop/commit/1044202c31df95c49a2773fddca6ddb8797b0048",
-    "message": "Version 7.5.2."
+    "commit": "0daf093773c00f0b6d499df536ec555edc17b67c",
+    "commit_url": "https://github.com/telegramdesktop/tdesktop/commit/0daf093773c00f0b6d499df536ec555edc17b67c",
+    "message": "Use the Qt fix for Bezier length recursion in SVG markers."
   }
 }
