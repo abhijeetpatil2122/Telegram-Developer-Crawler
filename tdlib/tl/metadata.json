@@ -9,15 +9,15 @@
   },
   "sha256": {
     "json": "2179cb4eb8cb615c1027ed0c077857fc865a3164279da8e49e3f47a012da70f7",
-    "tl": "1563baddd6c77ae67a0c92a43da5a6c4a9e383aaab1d3b20daaf4ca10cb907d8"
+    "tl": "0835151d7d8271f330e478c2959068a2a1154fa36f4c6cb166f1769b028dd100"
   },
   "source": "https://raw.githubusercontent.com/tdlib/td/master/td/generate/scheme/td_api.tl",
   "source_path": "td/generate/scheme/td_api.tl",
   "source_repository": "https://github.com/tdlib/td",
   "upstream": {
     "branch": "master",
-    "commit": "13dc0eb1222c037858df722cb0141ec436bb23b2",
-    "commit_url": "https://github.com/tdlib/td/commit/13dc0eb1222c037858df722cb0141ec436bb23b2",
-    "message": "Update version to 1.8.72."
+    "commit": "ba53e6aefe05047ca11c476bfad519c5d580e7d5",
+    "commit_url": "https://github.com/tdlib/td/commit/ba53e6aefe05047ca11c476bfad519c5d580e7d5",
+    "message": "Fix caching of communityFullInfo."
   }
 }
