@@ -16,8 +16,8 @@
   "source_repository": "https://github.com/telegramdesktop/tdesktop",
   "upstream": {
     "branch": "dev",
-    "commit": "c0d3442eeb16803438c82c1176d32a334b2cff3f",
-    "commit_url": "https://github.com/telegramdesktop/tdesktop/commit/c0d3442eeb16803438c82c1176d32a334b2cff3f",
-    "message": "Show WebM videos in the photo and video file filter"
+    "commit": "2ace1e894515be4cf8c9e9c69347346404effe42",
+    "commit_url": "https://github.com/telegramdesktop/tdesktop/commit/2ace1e894515be4cf8c9e9c69347346404effe42",
+    "message": "Version 7.5.3."
   }
 }

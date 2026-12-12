@@ -1,13 +1,13 @@
 {
   "android": {
     "package": "org.telegram.messenger.beta",
-    "version_code": 74259,
+    "version_code": 74309,
     "version_name": "13.4.7"
   },
   "artifact": {
     "filename": "beta.apk",
-    "sha256": "0c65036acacd28fc849d6e371e9e8a9d87a112a2fe2632fab06e2c021c970c61",
-    "size": 100478695
+    "sha256": "6efe9b5bb143e8fc4658d65dbca626ba13bf1b6efeb873120f5233710bcf72ad",
+    "size": 100668784
   },
   "channel": "beta",
   "extractor": {
