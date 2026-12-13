@@ -16,8 +16,8 @@
   "source_repository": "https://github.com/telegramdesktop/tdesktop",
   "upstream": {
     "branch": "dev",
-    "commit": "2ace1e894515be4cf8c9e9c69347346404effe42",
-    "commit_url": "https://github.com/telegramdesktop/tdesktop/commit/2ace1e894515be4cf8c9e9c69347346404effe42",
-    "message": "Version 7.5.3."
+    "commit": "dfb6feeb3d4fcfd7f956c89ab9b2519ae01eeea3",
+    "commit_url": "https://github.com/telegramdesktop/tdesktop/commit/dfb6feeb3d4fcfd7f956c89ab9b2519ae01eeea3",
+    "message": "Don't send stickers into chats where posting isn't allowed"
   }
 }
