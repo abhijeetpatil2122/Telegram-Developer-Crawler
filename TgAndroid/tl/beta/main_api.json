@@ -12642,7 +12642,7 @@
       "type": "Message"
     },
     {
-      "id": 1979759059,
+      "id": -117332866,
       "kind": "constructor",
       "name": "message",
       "params": [
@@ -24448,10 +24448,15 @@
       "type": "Update"
     },
     {
-      "id": 256790106,
+      "id": -1752011228,
       "kind": "constructor",
       "name": "updateChannelTooLong",
-      "params": [],
+      "params": [
+        {
+          "name": "last_message",
+          "type": "Message"
+        }
+      ],
       "source": "sources/org/telegram/tgnet/tl/TL_update.java",
       "type": "Update"
     },
@@ -26124,7 +26129,7 @@
       "type": "Update"
     },
     {
-      "id": 8703322,
+      "id": -272964338,
       "kind": "constructor",
       "name": "updateTranscribedAudio",
       "params": [
@@ -26137,7 +26142,40 @@
       "type": "Update"
     },
     {
-      "id": 1934372475,
+      "id": 8703322,
+      "kind": "constructor",
+      "name": "updateTranscribedAudio",
+      "params": [
+        {
+          "name": "flags",
+          "type": "#"
+        },
+        {
+          "name": "pending",
+          "type": "flags.0?true"
+        },
+        {
+          "name": "peer",
+          "type": "Peer"
+        },
+        {
+          "name": "msg_id",
+          "type": "int"
+        },
+        {
+          "name": "transcription_id",
+          "type": "long"
+        },
+        {
+          "name": "text",
+          "type": "string"
+        }
+      ],
+      "source": "core.telegram.org/schema/json",
+      "type": "Update"
+    },
+    {
+      "id": -913720527,
       "kind": "constructor",
       "name": "updateTranscribedAudioFile",
       "params": [],
@@ -28144,11 +28182,11 @@
     }
   ],
   "counts": {
-    "constructors": 1876,
-    "methods": 1184,
-    "total": 3060
+    "constructors": 1877,
+    "methods": 1186,
+    "total": 3063
   },
-  "layer": 237,
+  "layer": 238,
   "methods": [
     {
       "id": -202552205,
@@ -32995,6 +33033,14 @@
       "source": "sources/org/telegram/tgnet/tl/TL_feed.java"
     },
     {
+      "id": -795084361,
+      "kind": "method",
+      "name": "feed.setExpandedView",
+      "params": [],
+      "result": "FeedSettings",
+      "source": "sources/org/telegram/tgnet/tl/TL_feed.java"
+    },
+    {
       "id": -567868313,
       "kind": "method",
       "name": "feed.setForYouSettings",
@@ -35065,14 +35111,6 @@
       "source": "sources/org/telegram/tgnet/TLRPC.java"
     },
     {
-      "id": -1324947860,
-      "kind": "method",
-      "name": "messages.editMessage",
-      "params": [],
-      "result": "Updates",
-      "source": "sources/org/telegram/tgnet/TLRPC.java"
-    },
-    {
       "id": 1374175969,
       "kind": "method",
       "name": "messages.editMessage",
@@ -35128,6 +35166,14 @@
       ],
       "result": "Updates",
       "source": "core.telegram.org/schema/json"
+    },
+    {
+      "id": 1453575101,
+      "kind": "method",
+      "name": "messages.editMessage",
+      "params": [],
+      "result": "Updates",
+      "source": "sources/org/telegram/tgnet/TLRPC.java"
     },
     {
       "id": -165364706,
@@ -36860,6 +36906,103 @@
     },
     {
       "id": 53536639,
+      "kind": "method",
+      "name": "messages.sendMedia",
+      "params": [
+        {
+          "name": "flags",
+          "type": "#"
+        },
+        {
+          "name": "silent",
+          "type": "flags.5?true"
+        },
+        {
+          "name": "background",
+          "type": "flags.6?true"
+        },
+        {
+          "name": "clear_draft",
+          "type": "flags.7?true"
+        },
+        {
+          "name": "noforwards",
+          "type": "flags.14?true"
+        },
+        {
+          "name": "update_stickersets_order",
+          "type": "flags.15?true"
+        },
+        {
+          "name": "invert_media",
+          "type": "flags.16?true"
+        },
+        {
+          "name": "allow_paid_floodskip",
+          "type": "flags.19?true"
+        },
+        {
+          "name": "peer",
+          "type": "InputPeer"
+        },
+        {
+          "name": "reply_to",
+          "type": "flags.0?InputReplyTo"
+        },
+        {
+          "name": "media",
+          "type": "InputMedia"
+        },
+        {
+          "name": "message",
+          "type": "string"
+        },
+        {
+          "name": "random_id",
+          "type": "long"
+        },
+        {
+          "name": "reply_markup",
+          "type": "flags.2?ReplyMarkup"
+        },
+        {
+          "name": "entities",
+          "type": "flags.3?Vector<MessageEntity>"
+        },
+        {
+          "name": "schedule_date",
+          "type": "flags.10?int"
+        },
+        {
+          "name": "schedule_repeat_period",
+          "type": "flags.24?int"
+        },
+        {
+          "name": "send_as",
+          "type": "flags.13?InputPeer"
+        },
+        {
+          "name": "quick_reply_shortcut",
+          "type": "flags.17?InputQuickReplyShortcut"
+        },
+        {
+          "name": "effect",
+          "type": "flags.18?long"
+        },
+        {
+          "name": "allow_paid_stars",
+          "type": "flags.21?long"
+        },
+        {
+          "name": "suggested_post",
+          "type": "flags.22?SuggestedPost"
+        }
+      ],
+      "result": "Updates",
+      "source": "core.telegram.org/schema/json"
+    },
+    {
+      "id": 1471117002,
       "kind": "method",
       "name": "messages.sendMedia",
       "params": [],
@@ -41729,14 +41872,14 @@
     "max_definition_removal_ratio": 0.1
   },
   "sha256": {
-    "tl": "98736c87e1badbdc7e3ad194b00c94bed974c9f35b1d7581df1e8c9d20e2e16f"
+    "tl": "4a1a1c9b7ff1975130166cb607837c99c1b841afae8961a5b86891e538158f57"
   },
   "source": {
     "apk": "https://cdn4.telesco.pe/file/Telegram-Beta.apk",
-    "apk_sha256": "6efe9b5bb143e8fc4658d65dbca626ba13bf1b6efeb873120f5233710bcf72ad",
+    "apk_sha256": "66b82fd7c5b05686005fa9a58e86d6e6ac8ff7d233806d98ca0f064b449b7adf",
     "jadx": "https://github.com/skylot/jadx/releases/download/v1.5.6/jadx-1.5.6.zip",
     "package": "org.telegram.messenger.beta",
-    "version_code": 74309,
+    "version_code": 74369,
     "version_name": "13.4.7"
   }
 }
