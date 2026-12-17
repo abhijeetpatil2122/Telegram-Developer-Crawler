@@ -16,8 +16,8 @@
   "source_repository": "https://github.com/telegramdesktop/tdesktop",
   "upstream": {
     "branch": "dev",
-    "commit": "dfb6feeb3d4fcfd7f956c89ab9b2519ae01eeea3",
-    "commit_url": "https://github.com/telegramdesktop/tdesktop/commit/dfb6feeb3d4fcfd7f956c89ab9b2519ae01eeea3",
-    "message": "Don't send stickers into chats where posting isn't allowed"
+    "commit": "a963d09456f2ebe9990987e99c0821347fab9e33",
+    "commit_url": "https://github.com/telegramdesktop/tdesktop/commit/a963d09456f2ebe9990987e99c0821347fab9e33",
+    "message": "Update lib_ui for accessibility, menus and text spoilers."
   }
 }
