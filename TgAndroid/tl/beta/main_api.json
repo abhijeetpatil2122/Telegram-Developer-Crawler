@@ -783,6 +783,22 @@
       "type": "Albums"
     },
     {
+      "id": 1352137268,
+      "kind": "constructor",
+      "name": "assignUsernameResultAssigned",
+      "params": [],
+      "source": "sources/org/telegram/tgnet/tl/TL_fragment.java",
+      "type": "AssignUsernameResult"
+    },
+    {
+      "id": -150084943,
+      "kind": "constructor",
+      "name": "assignUsernameResultWallet",
+      "params": [],
+      "source": "sources/org/telegram/tgnet/tl/TL_fragment.java",
+      "type": "AssignUsernameResult"
+    },
+    {
       "id": -653423106,
       "kind": "constructor",
       "name": "attachMenuBot",
@@ -1824,7 +1840,7 @@
       "type": "BotInfo"
     },
     {
-      "id": 400266251,
+      "id": -1832358669,
       "kind": "constructor",
       "name": "botInlineMediaResult",
       "params": [
@@ -1842,6 +1858,47 @@
         }
       ],
       "source": "sources/org/telegram/tgnet/TLRPC.java",
+      "type": "BotInlineResult"
+    },
+    {
+      "id": 400266251,
+      "kind": "constructor",
+      "name": "botInlineMediaResult",
+      "params": [
+        {
+          "name": "flags",
+          "type": "#"
+        },
+        {
+          "name": "id",
+          "type": "string"
+        },
+        {
+          "name": "type",
+          "type": "string"
+        },
+        {
+          "name": "photo",
+          "type": "flags.0?Photo"
+        },
+        {
+          "name": "document",
+          "type": "flags.1?Document"
+        },
+        {
+          "name": "title",
+          "type": "flags.2?string"
+        },
+        {
+          "name": "description",
+          "type": "flags.3?string"
+        },
+        {
+          "name": "send_message",
+          "type": "BotInlineMessage"
+        }
+      ],
+      "source": "core.telegram.org/schema/json",
       "type": "BotInlineResult"
     },
     {
@@ -6126,11 +6183,65 @@
       "type": "DocumentAttribute"
     },
     {
+      "id": 884090137,
+      "kind": "constructor",
+      "name": "documentAttributeVideo",
+      "params": [
+        {
+          "name": "display_metadata",
+          "type": "videoMessageDisplayMetadata"
+        }
+      ],
+      "source": "sources/org/telegram/tgnet/TLRPC.java",
+      "type": "DocumentAttribute"
+    },
+    {
       "id": 1137015880,
       "kind": "constructor",
       "name": "documentAttributeVideo",
-      "params": [],
-      "source": "sources/org/telegram/tgnet/TLRPC.java",
+      "params": [
+        {
+          "name": "flags",
+          "type": "#"
+        },
+        {
+          "name": "round_message",
+          "type": "flags.0?true"
+        },
+        {
+          "name": "supports_streaming",
+          "type": "flags.1?true"
+        },
+        {
+          "name": "nosound",
+          "type": "flags.3?true"
+        },
+        {
+          "name": "duration",
+          "type": "double"
+        },
+        {
+          "name": "w",
+          "type": "int"
+        },
+        {
+          "name": "h",
+          "type": "int"
+        },
+        {
+          "name": "preload_prefix_size",
+          "type": "flags.2?int"
+        },
+        {
+          "name": "video_start_ts",
+          "type": "flags.4?double"
+        },
+        {
+          "name": "video_codec",
+          "type": "flags.5?string"
+        }
+      ],
+      "source": "core.telegram.org/schema/json",
       "type": "DocumentAttribute"
     },
     {
@@ -6258,7 +6369,7 @@
       "type": "DraftMessage"
     },
     {
-      "id": -811830693,
+      "id": 582672693,
       "kind": "constructor",
       "name": "editMessage",
       "params": [],
@@ -6575,7 +6686,7 @@
       "type": "EncryptedMessage"
     },
     {
-      "id": -584597783,
+      "id": -73705384,
       "kind": "constructor",
       "name": "ephemeralMessage",
       "params": [
@@ -21423,7 +21534,7 @@
       "type": "StarGift"
     },
     {
-      "id": -2027863662,
+      "id": -957108301,
       "kind": "constructor",
       "name": "starGiftUnique",
       "params": [
@@ -24448,19 +24559,6 @@
       "type": "Update"
     },
     {
-      "id": -1752011228,
-      "kind": "constructor",
-      "name": "updateChannelTooLong",
-      "params": [
-        {
-          "name": "last_message",
-          "type": "Message"
-        }
-      ],
-      "source": "sources/org/telegram/tgnet/tl/TL_update.java",
-      "type": "Update"
-    },
-    {
       "id": 277713951,
       "kind": "constructor",
       "name": "updateChannelTooLong",
@@ -24479,6 +24577,19 @@
         }
       ],
       "source": "core.telegram.org/schema/json",
+      "type": "Update"
+    },
+    {
+      "id": 1423884917,
+      "kind": "constructor",
+      "name": "updateChannelTooLong",
+      "params": [
+        {
+          "name": "last_message",
+          "type": "Message"
+        }
+      ],
+      "source": "sources/org/telegram/tgnet/tl/TL_update.java",
       "type": "Update"
     },
     {
@@ -27610,6 +27721,92 @@
       "type": "video"
     },
     {
+      "id": -350921608,
+      "kind": "constructor",
+      "name": "videoMessageShapeCircle",
+      "params": [],
+      "source": "sources/org/telegram/tgnet/tl/TL_videomessage.java",
+      "type": "VideoMessageShape"
+    },
+    {
+      "id": -613324265,
+      "kind": "constructor",
+      "name": "videoMessageShapeHeart",
+      "params": [],
+      "source": "sources/org/telegram/tgnet/tl/TL_videomessage.java",
+      "type": "VideoMessageShape"
+    },
+    {
+      "id": 1065266307,
+      "kind": "constructor",
+      "name": "videoMessageShapeHexagon",
+      "params": [],
+      "source": "sources/org/telegram/tgnet/tl/TL_videomessage.java",
+      "type": "VideoMessageShape"
+    },
+    {
+      "id": -405400550,
+      "kind": "constructor",
+      "name": "videoMessageShapeSquircle",
+      "params": [],
+      "source": "sources/org/telegram/tgnet/tl/TL_videomessage.java",
+      "type": "VideoMessageShape"
+    },
+    {
+      "id": 1444392330,
+      "kind": "constructor",
+      "name": "videoMessageTrackEventDataLayout",
+      "params": [],
+      "source": "sources/org/telegram/tgnet/tl/TL_videomessage.java",
+      "type": "VideoMessageTrackEventData"
+    },
+    {
+      "id": 606318265,
+      "kind": "constructor",
+      "name": "videoMessageTrackEventDataPipCorner",
+      "params": [],
+      "source": "sources/org/telegram/tgnet/tl/TL_videomessage.java",
+      "type": "VideoMessageTrackEventData"
+    },
+    {
+      "id": -789430660,
+      "kind": "constructor",
+      "name": "videoMessageTrackEventDataPipMove",
+      "params": [],
+      "source": "sources/org/telegram/tgnet/tl/TL_videomessage.java",
+      "type": "VideoMessageTrackEventData"
+    },
+    {
+      "id": 395493234,
+      "kind": "constructor",
+      "name": "videoMessageTrackEventDataShape",
+      "params": [
+        {
+          "name": "shape",
+          "type": "VideoMessageShape"
+        }
+      ],
+      "source": "sources/org/telegram/tgnet/tl/TL_videomessage.java",
+      "type": "VideoMessageTrackEventData"
+    },
+    {
+      "id": -324598041,
+      "kind": "constructor",
+      "name": "videoMessageTrackEventDataTrackMap",
+      "params": [
+        {
+          "name": "primary",
+          "type": "videoMessageMappedTrack"
+        },
+        {
+          "name": "secondary",
+          "type": "videoMessageMappedTrack"
+        }
+      ],
+      "source": "sources/org/telegram/tgnet/tl/TL_videomessage.java",
+      "type": "VideoMessageTrackEventData"
+    },
+    {
       "id": -567037804,
       "kind": "constructor",
       "name": "videoSize",
@@ -28182,11 +28379,11 @@
     }
   ],
   "counts": {
-    "constructors": 1877,
-    "methods": 1186,
-    "total": 3063
+    "constructors": 1890,
+    "methods": 1191,
+    "total": 3081
   },
-  "layer": 238,
+  "layer": 240,
   "methods": [
     {
       "id": -202552205,
@@ -30305,6 +30502,14 @@
       "source": "sources/org/telegram/tgnet/tl/TL_bots.java"
     },
     {
+      "id": 1657372132,
+      "kind": "method",
+      "name": "assignUsername",
+      "params": [],
+      "result": "AssignUsernameResult",
+      "source": "sources/org/telegram/tgnet/tl/TL_fragment.java"
+    },
+    {
       "id": -392909491,
       "kind": "method",
       "name": "auth.acceptLoginToken",
@@ -32271,6 +32476,27 @@
       "id": 774801204,
       "kind": "method",
       "name": "contacts.block",
+      "params": [
+        {
+          "name": "flags",
+          "type": "#"
+        },
+        {
+          "name": "my_stories_from",
+          "type": "flags.0?true"
+        },
+        {
+          "name": "id",
+          "type": "InputPeer"
+        }
+      ],
+      "result": "Bool",
+      "source": "core.telegram.org/schema/json"
+    },
+    {
+      "id": 1959740670,
+      "kind": "method",
+      "name": "contacts.block",
       "params": [],
       "result": "Bool",
       "source": "sources/org/telegram/tgnet/TLRPC.java"
@@ -33430,6 +33656,14 @@
       "source": "sources/org/telegram/tgnet/tl/TL_phone.java"
     },
     {
+      "id": -1230682608,
+      "kind": "method",
+      "name": "getMapIndex",
+      "params": [],
+      "result": "mapIndex",
+      "source": "sources/org/telegram/tgnet/tl/TL_map.java"
+    },
+    {
       "id": -589330937,
       "kind": "method",
       "name": "getMegagroupStats",
@@ -33899,6 +34133,14 @@
       "name": "getUniqueStarGiftValueInfo",
       "params": [],
       "result": "UniqueStarGiftValueInfo",
+      "source": "sources/org/telegram/tgnet/tl/TL_stars.java"
+    },
+    {
+      "id": -73466747,
+      "kind": "method",
+      "name": "getUnlistedStarGifts",
+      "params": [],
+      "result": "unlistedStarGifts",
       "source": "sources/org/telegram/tgnet/tl/TL_stars.java"
     },
     {
@@ -35095,7 +35337,7 @@
       "source": "core.telegram.org/schema/json"
     },
     {
-      "id": -1541162159,
+      "id": 865110846,
       "kind": "method",
       "name": "messages.editInlineBotMessage",
       "params": [],
@@ -37540,7 +37782,7 @@
       "source": "sources/org/telegram/tgnet/TLRPC.java"
     },
     {
-      "id": 441720836,
+      "id": 262611257,
       "kind": "method",
       "name": "messages.translateRichMessage",
       "params": [],
@@ -37549,6 +37791,39 @@
     },
     {
       "id": -1511079099,
+      "kind": "method",
+      "name": "messages.translateText",
+      "params": [
+        {
+          "name": "flags",
+          "type": "#"
+        },
+        {
+          "name": "peer",
+          "type": "flags.0?InputPeer"
+        },
+        {
+          "name": "id",
+          "type": "flags.0?Vector<int>"
+        },
+        {
+          "name": "text",
+          "type": "flags.1?Vector<TextWithEntities>"
+        },
+        {
+          "name": "to_lang",
+          "type": "string"
+        },
+        {
+          "name": "tone",
+          "type": "flags.2?string"
+        }
+      ],
+      "result": "messages.TranslatedText",
+      "source": "core.telegram.org/schema/json"
+    },
+    {
+      "id": -164244753,
       "kind": "method",
       "name": "messages.translateText",
       "params": [],
@@ -40160,7 +40435,7 @@
       "source": "sources/org/telegram/tgnet/tl/TL_phone.java"
     },
     {
-      "id": -1165140171,
+      "id": -204290989,
       "kind": "method",
       "name": "sendMessage",
       "params": [],
@@ -40232,7 +40507,7 @@
       "source": "sources/org/telegram/tgnet/tl/TL_account.java"
     },
     {
-      "id": 282013987,
+      "id": -1193502914,
       "kind": "method",
       "name": "setBotInfo",
       "params": [],
@@ -41872,14 +42147,14 @@
     "max_definition_removal_ratio": 0.1
   },
   "sha256": {
-    "tl": "4a1a1c9b7ff1975130166cb607837c99c1b841afae8961a5b86891e538158f57"
+    "tl": "69d3b210116df3b8602f8c8c7ddf5b82734c9bafdb7d0475899f065ae23db21f"
   },
   "source": {
     "apk": "https://cdn4.telesco.pe/file/Telegram-Beta.apk",
-    "apk_sha256": "66b82fd7c5b05686005fa9a58e86d6e6ac8ff7d233806d98ca0f064b449b7adf",
+    "apk_sha256": "33fd98a726e561664237fd68b43f18485cab4ddbadbe2f9f511058d9694d00c9",
     "jadx": "https://github.com/skylot/jadx/releases/download/v1.5.6/jadx-1.5.6.zip",
     "package": "org.telegram.messenger.beta",
-    "version_code": 74369,
+    "version_code": 74389,
     "version_name": "13.4.7"
   }
 }

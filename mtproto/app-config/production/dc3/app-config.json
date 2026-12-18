@@ -13,14 +13,6 @@
       },
       {
         "_": "JsonObjectValue",
-        "key": "sim_bind_diagnostics",
-        "value": {
-          "_": "JsonBool",
-          "value": false
-        }
-      },
-      {
-        "_": "JsonObjectValue",
         "key": "emojies_animated_zoom",
         "value": {
           "_": "JsonNumber",
@@ -1017,7 +1009,7 @@
         "key": "upload_premium_speedup_notify_period",
         "value": {
           "_": "JsonNumber",
-          "value": 3600.0
+          "value": 30.0
         }
       },
       {
@@ -1479,7 +1471,7 @@
         "key": "ton_usd_rate",
         "value": {
           "_": "JsonNumber",
-          "value": 0.7364403351038331
+          "value": 0.7465084309342995
         }
       },
       {
