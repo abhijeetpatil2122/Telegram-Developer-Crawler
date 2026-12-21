@@ -16,8 +16,8 @@
   "source_repository": "https://github.com/telegramdesktop/tdesktop",
   "upstream": {
     "branch": "dev",
-    "commit": "00e0d90e6e80591aa371cc667f3fe1f580e6374e",
-    "commit_url": "https://github.com/telegramdesktop/tdesktop/commit/00e0d90e6e80591aa371cc667f3fe1f580e6374e",
-    "message": "Reset text spoiler color cache after app deactivation idle"
+    "commit": "b85b8f67eb783b261249ad6b5619dcb7a9ee9c2f",
+    "commit_url": "https://github.com/telegramdesktop/tdesktop/commit/b85b8f67eb783b261249ad6b5619dcb7a9ee9c2f",
+    "message": "Bring export test fixtures up to date with the API."
   }
 }
