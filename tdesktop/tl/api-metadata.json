@@ -16,8 +16,8 @@
   "source_repository": "https://github.com/telegramdesktop/tdesktop",
   "upstream": {
     "branch": "dev",
-    "commit": "b85b8f67eb783b261249ad6b5619dcb7a9ee9c2f",
-    "commit_url": "https://github.com/telegramdesktop/tdesktop/commit/b85b8f67eb783b261249ad6b5619dcb7a9ee9c2f",
-    "message": "Bring export test fixtures up to date with the API."
+    "commit": "84e9aba253d77a0db5bef6a09279dc71c17ae337",
+    "commit_url": "https://github.com/telegramdesktop/tdesktop/commit/84e9aba253d77a0db5bef6a09279dc71c17ae337",
+    "message": "Record in the new chat view only in a shown composer"
   }
 }

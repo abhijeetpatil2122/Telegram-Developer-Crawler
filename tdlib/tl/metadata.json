@@ -16,8 +16,8 @@
   "source_repository": "https://github.com/tdlib/td",
   "upstream": {
     "branch": "master",
-    "commit": "ba53e6aefe05047ca11c476bfad519c5d580e7d5",
-    "commit_url": "https://github.com/tdlib/td/commit/ba53e6aefe05047ca11c476bfad519c5d580e7d5",
-    "message": "Fix caching of communityFullInfo."
+    "commit": "efc8bd090f5e26358dab9019714202c79ce5723e",
+    "commit_url": "https://github.com/tdlib/td/commit/efc8bd090f5e26358dab9019714202c79ce5723e",
+    "message": "Fix URL of text-only links in legacy Markdown parsing."
   }
 }
