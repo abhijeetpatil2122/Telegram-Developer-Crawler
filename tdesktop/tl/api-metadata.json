@@ -16,8 +16,8 @@
   "source_repository": "https://github.com/telegramdesktop/tdesktop",
   "upstream": {
     "branch": "dev",
-    "commit": "84e9aba253d77a0db5bef6a09279dc71c17ae337",
-    "commit_url": "https://github.com/telegramdesktop/tdesktop/commit/84e9aba253d77a0db5bef6a09279dc71c17ae337",
-    "message": "Record in the new chat view only in a shown composer"
+    "commit": "be80088b699f1e9e3f1a1c1f9cc7302d97978441",
+    "commit_url": "https://github.com/telegramdesktop/tdesktop/commit/be80088b699f1e9e3f1a1c1f9cc7302d97978441",
+    "message": "Version 7.5.4."
   }
 }
