@@ -2693,19 +2693,6 @@
       "type": "ButtonType"
     },
     {
-      "id": -1898953807,
-      "kind": "constructor",
-      "name": "card",
-      "params": [
-        {
-          "name": "bg_nft_item",
-          "type": "nftItem"
-        }
-      ],
-      "source": "sources/org/telegram/tgnet/tl/TL_wallet.java",
-      "type": "card"
-    },
-    {
       "id": 1462101002,
       "kind": "constructor",
       "name": "cdnConfig",
@@ -9547,6 +9534,22 @@
       "type": "KeyboardButton"
     },
     {
+      "id": -1054690856,
+      "kind": "constructor",
+      "name": "inputMaskID",
+      "params": [],
+      "source": "sources/org/telegram/tgnet/tl/TL_masks.java",
+      "type": "InputMask"
+    },
+    {
+      "id": -880843755,
+      "kind": "constructor",
+      "name": "inputMaskSlug",
+      "params": [],
+      "source": "sources/org/telegram/tgnet/tl/TL_masks.java",
+      "type": "InputMask"
+    },
+    {
       "id": 577893055,
       "kind": "constructor",
       "name": "inputMediaAreaChannelPost",
@@ -12395,6 +12398,22 @@
       ],
       "source": "core.telegram.org/schema/json",
       "type": "MaskCoords"
+    },
+    {
+      "id": -1734910724,
+      "kind": "constructor",
+      "name": "masks",
+      "params": [],
+      "source": "sources/org/telegram/tgnet/tl/TL_masks.java",
+      "type": "InstalledMasks"
+    },
+    {
+      "id": -766243574,
+      "kind": "constructor",
+      "name": "masksNotModified",
+      "params": [],
+      "source": "sources/org/telegram/tgnet/tl/TL_masks.java",
+      "type": "InstalledMasks"
     },
     {
       "id": 1996756655,
@@ -19302,6 +19321,22 @@
       "type": "ProfileTab"
     },
     {
+      "id": -2027776014,
+      "kind": "constructor",
+      "name": "providers",
+      "params": [],
+      "source": "sources/org/telegram/tgnet/tl/TL_agent.java",
+      "type": "Providers"
+    },
+    {
+      "id": 1140283053,
+      "kind": "constructor",
+      "name": "providersNotModified",
+      "params": [],
+      "source": "sources/org/telegram/tgnet/tl/TL_agent.java",
+      "type": "Providers"
+    },
+    {
       "id": 32685898,
       "kind": "constructor",
       "name": "publicForwardMessage",
@@ -23891,6 +23926,19 @@
       "type": "True"
     },
     {
+      "id": -1164453001,
+      "kind": "constructor",
+      "name": "updateAgentSettings",
+      "params": [
+        {
+          "name": "settings",
+          "type": "settings"
+        }
+      ],
+      "source": "sources/org/telegram/tgnet/tl/TL_agent.java",
+      "type": "Update"
+    },
+    {
       "id": -1945136645,
       "kind": "constructor",
       "name": "updateAiComposeTones",
@@ -25354,6 +25402,14 @@
       "id": 1216408986,
       "kind": "constructor",
       "name": "updateManagedBot",
+      "params": [],
+      "source": "sources/org/telegram/tgnet/tl/TL_update.java",
+      "type": "Update"
+    },
+    {
+      "id": -1809079651,
+      "kind": "constructor",
+      "name": "updateMasks",
       "params": [],
       "source": "sources/org/telegram/tgnet/tl/TL_update.java",
       "type": "Update"
@@ -28445,11 +28501,11 @@
     }
   ],
   "counts": {
-    "constructors": 1900,
+    "constructors": 1907,
     "methods": 793,
-    "total": 2693
+    "total": 2700
   },
-  "layer": 239,
+  "layer": 240,
   "methods": [
     {
       "id": -202552205,
@@ -44417,14 +44473,14 @@
     "max_definition_removal_ratio": 0.1
   },
   "sha256": {
-    "tl": "fb493f12d6e71f964432b211a0b468389364f9d2d8202162e3266f73c32f64b7"
+    "tl": "0ec8da0350fd16930a8269be4bbed54946fded5a7f6e52ce0d3d85dbf362fd22"
   },
   "source": {
     "apk": "https://cdn4.telesco.pe/file/Telegram-Beta.apk",
-    "apk_sha256": "225050c45ab1814afb7d758ed3c0cc08f91e807da64f551eba94c388241f8061",
+    "apk_sha256": "0cae51e29cef25148107452c3ce0f0e2b0fade3568dcc846676640aa9bded850",
     "jadx": "https://github.com/skylot/jadx/releases/download/v1.5.6/jadx-1.5.6.zip",
     "package": "org.telegram.messenger.beta",
-    "version_code": 74819,
+    "version_code": 74829,
     "version_name": "13.5.0"
   }
 }
