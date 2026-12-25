@@ -1,23 +1,23 @@
 {
   "counts": {
-    "constructors": 2392,
-    "functions": 1139,
-    "total": 3531
+    "constructors": 2402,
+    "functions": 1147,
+    "total": 3549
   },
   "safety": {
     "max_definition_removal_ratio": 0.1
   },
   "sha256": {
-    "json": "2179cb4eb8cb615c1027ed0c077857fc865a3164279da8e49e3f47a012da70f7",
-    "tl": "0835151d7d8271f330e478c2959068a2a1154fa36f4c6cb166f1769b028dd100"
+    "json": "e2c4d81dd40645aecffdcb80617c74cfcf6eaf6bf886db3f5e98c8440f8630fc",
+    "tl": "cc08309fecddef09a36f28d7c63698470688403c937a92d97bf2e276b27ac522"
   },
   "source": "https://raw.githubusercontent.com/tdlib/td/master/td/generate/scheme/td_api.tl",
   "source_path": "td/generate/scheme/td_api.tl",
   "source_repository": "https://github.com/tdlib/td",
   "upstream": {
     "branch": "master",
-    "commit": "efc8bd090f5e26358dab9019714202c79ce5723e",
-    "commit_url": "https://github.com/tdlib/td/commit/efc8bd090f5e26358dab9019714202c79ce5723e",
-    "message": "Fix URL of text-only links in legacy Markdown parsing."
+    "commit": "61f2c63ee8aa0020f00d1d937b3eefb47a466767",
+    "commit_url": "https://github.com/tdlib/td/commit/61f2c63ee8aa0020f00d1d937b3eefb47a466767",
+    "message": "Update version to 1.8.73."
   }
 }

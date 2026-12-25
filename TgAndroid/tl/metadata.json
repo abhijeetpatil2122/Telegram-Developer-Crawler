@@ -2,16 +2,16 @@
   "channels": {
     "beta": {
       "counts": {
-        "constructors": 1907,
+        "constructors": 1904,
         "methods": 793,
-        "total": 2700
+        "total": 2697
       },
       "e2e_json": "beta/e2e.json",
       "e2e_tl": "beta/e2e.tl",
-      "layer": 240,
+      "layer": 239,
       "main_api_json": "beta/main_api.json",
       "main_api_tl": "beta/main_api.tl",
-      "sha256": "0ec8da0350fd16930a8269be4bbed54946fded5a7f6e52ce0d3d85dbf362fd22"
+      "sha256": "d7b9a221633f8d9e8204750cfaf21b01ed69f637b92977eb3787e2dfce426438"
     },
     "stable": {
       "counts": {

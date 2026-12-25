@@ -267,6 +267,14 @@
     {
       "id": null,
       "kind": "constructors",
+      "name": "formattedTexts",
+      "params": "texts:vector<formattedText>",
+      "result": "FormattedTexts",
+      "source": "formattedTexts texts:vector<formattedText> = FormattedTexts;"
+    },
+    {
+      "id": null,
+      "kind": "constructors",
       "name": "richMessage",
       "params": "blocks:vector<PageBlock> is_rtl:Bool is_full:Bool",
       "result": "RichMessage",
@@ -2900,9 +2908,9 @@
       "id": null,
       "kind": "constructors",
       "name": "starTransactionTypeBotPaidMediaSale",
-      "params": "user_id:int53 media:vector<PaidMedia> payload:string affiliate:affiliateInfo",
+      "params": "user_id:int53 media:vector<PaidMedia> payload:bytes affiliate:affiliateInfo",
       "result": "StarTransactionType",
-      "source": "starTransactionTypeBotPaidMediaSale user_id:int53 media:vector<PaidMedia> payload:string affiliate:affiliateInfo = StarTransactionType;"
+      "source": "starTransactionTypeBotPaidMediaSale user_id:int53 media:vector<PaidMedia> payload:bytes affiliate:affiliateInfo = StarTransactionType;"
     },
     {
       "id": null,
@@ -3508,9 +3516,9 @@
       "id": null,
       "kind": "constructors",
       "name": "tonWalletStakingInfo",
-      "params": "is_halted:Bool are_deposits_closed:Bool annual_rate:double staked_amount:int64 available_amount:int64 pending_amount:int64 round_close_date:int32",
+      "params": "is_halted:Bool are_deposits_closed:Bool annual_rate:double staked_amount:int64 available_amount:int64 pending_amount:int64 round_close_date:int32 expected_daily_profit_amount:int64 expected_monthly_profit_amount:int64 total_profit_amount:int64",
       "result": "TonWalletStakingInfo",
-      "source": "tonWalletStakingInfo is_halted:Bool are_deposits_closed:Bool annual_rate:double staked_amount:int64 available_amount:int64 pending_amount:int64 round_close_date:int32 = TonWalletStakingInfo;"
+      "source": "tonWalletStakingInfo is_halted:Bool are_deposits_closed:Bool annual_rate:double staked_amount:int64 available_amount:int64 pending_amount:int64 round_close_date:int32 expected_daily_profit_amount:int64 expected_monthly_profit_amount:int64 total_profit_amount:int64 = TonWalletStakingInfo;"
     },
     {
       "id": null,
@@ -5219,6 +5227,14 @@
     {
       "id": null,
       "kind": "constructors",
+      "name": "messageFullId",
+      "params": "chat_id:int53 message_id:int53",
+      "result": "MessageFullId",
+      "source": "messageFullId chat_id:int53 message_id:int53 = MessageFullId;"
+    },
+    {
+      "id": null,
+      "kind": "constructors",
       "name": "messages",
       "params": "total_count:int32 messages:vector<message>",
       "result": "Messages",
@@ -5355,6 +5371,30 @@
     {
       "id": null,
       "kind": "constructors",
+      "name": "newsfeedSettings",
+      "params": "exclude_archived_chats:Bool chat_folder_ids:vector<int32> is_recommended_newsfeed_selected:Bool use_expanded_view:Bool recommended_newsfeed_translation_language_code:string recommended_newsfeed_do_not_translate_language_codes:vector<string>",
+      "result": "NewsfeedSettings",
+      "source": "newsfeedSettings exclude_archived_chats:Bool chat_folder_ids:vector<int32> is_recommended_newsfeed_selected:Bool use_expanded_view:Bool recommended_newsfeed_translation_language_code:string recommended_newsfeed_do_not_translate_language_codes:vector<string> = NewsfeedSettings;"
+    },
+    {
+      "id": null,
+      "kind": "constructors",
+      "name": "newsfeedHiddenChat",
+      "params": "chat_id:int53 hide_date:int32",
+      "result": "NewsfeedHiddenChat",
+      "source": "newsfeedHiddenChat chat_id:int53 hide_date:int32 = NewsfeedHiddenChat;"
+    },
+    {
+      "id": null,
+      "kind": "constructors",
+      "name": "newsfeedHiddenChats",
+      "params": "total_count:int32 chats:vector<newsfeedHiddenChat> next_offset:string",
+      "result": "NewsfeedHiddenChats",
+      "source": "newsfeedHiddenChats total_count:int32 chats:vector<newsfeedHiddenChat> next_offset:string = NewsfeedHiddenChats;"
+    },
+    {
+      "id": null,
+      "kind": "constructors",
       "name": "newsfeedActionShareMessage",
       "params": "",
       "result": "NewsfeedAction",
@@ -5383,14 +5423,6 @@
       "params": "file_type:FileType",
       "result": "NewsfeedAction",
       "source": "newsfeedActionOpenMedia file_type:FileType = NewsfeedAction;"
-    },
-    {
-      "id": null,
-      "kind": "constructors",
-      "name": "newsfeedActionHideChat",
-      "params": "",
-      "result": "NewsfeedAction",
-      "source": "newsfeedActionHideChat = NewsfeedAction;"
     },
     {
       "id": null,
@@ -8356,9 +8388,9 @@
       "id": null,
       "kind": "constructors",
       "name": "encryptedPassportElement",
-      "params": "type:PassportElementType data:bytes front_side:datedFile reverse_side:datedFile selfie:datedFile translation:vector<datedFile> files:vector<datedFile> value:string hash:string",
+      "params": "type:PassportElementType data:bytes front_side:datedFile reverse_side:datedFile selfie:datedFile translation:vector<datedFile> files:vector<datedFile> value:string hash:bytes",
       "result": "EncryptedPassportElement",
-      "source": "encryptedPassportElement type:PassportElementType data:bytes front_side:datedFile reverse_side:datedFile selfie:datedFile translation:vector<datedFile> files:vector<datedFile> value:string hash:string = EncryptedPassportElement;"
+      "source": "encryptedPassportElement type:PassportElementType data:bytes front_side:datedFile reverse_side:datedFile selfie:datedFile translation:vector<datedFile> files:vector<datedFile> value:string hash:bytes = EncryptedPassportElement;"
     },
     {
       "id": null,
@@ -11964,9 +11996,9 @@
       "id": null,
       "kind": "constructors",
       "name": "speechRecognitionModels",
-      "params": "models:vector<speechRecognitionModel> language_detection_model:document voice_activity_detection_model:document",
+      "params": "models:vector<speechRecognitionModel> language_detection_model:document voice_activity_detection_model:document paragraph_splitting_model:document",
       "result": "SpeechRecognitionModels",
-      "source": "speechRecognitionModels models:vector<speechRecognitionModel> language_detection_model:document voice_activity_detection_model:document = SpeechRecognitionModels;"
+      "source": "speechRecognitionModels models:vector<speechRecognitionModel> language_detection_model:document voice_activity_detection_model:document paragraph_splitting_model:document = SpeechRecognitionModels;"
     },
     {
       "id": null,
@@ -15243,6 +15275,38 @@
     {
       "id": null,
       "kind": "constructors",
+      "name": "simBindingState",
+      "params": "is_required:Bool is_bound:Bool is_current_session_primary:Bool is_weak:Bool expiration_date:int32 is_restricted:Bool",
+      "result": "SimBindingState",
+      "source": "simBindingState is_required:Bool is_bound:Bool is_current_session_primary:Bool is_weak:Bool expiration_date:int32 is_restricted:Bool = SimBindingState;"
+    },
+    {
+      "id": null,
+      "kind": "constructors",
+      "name": "simInfo",
+      "params": "subscription_id:int32 is_ambiguous:Bool carrier:string ios_token:string",
+      "result": "SimInfo",
+      "source": "simInfo subscription_id:int32 is_ambiguous:Bool carrier:string ios_token:string = SimInfo;"
+    },
+    {
+      "id": null,
+      "kind": "constructors",
+      "name": "simBindingDiagnosticSubscription",
+      "params": "subscription_id:int32 slot_index:int32 sim_state:int32 home_mobile_network_code:string",
+      "result": "SimBindingDiagnosticSubscription",
+      "source": "simBindingDiagnosticSubscription subscription_id:int32 slot_index:int32 sim_state:int32 home_mobile_network_code:string = SimBindingDiagnosticSubscription;"
+    },
+    {
+      "id": null,
+      "kind": "constructors",
+      "name": "simBindingDiagnosticEvent",
+      "params": "id:string correlation_id:string trigger:string network_type:string date:int32 subscriptions:vector<simBindingDiagnosticSubscription> active_subscription_count:int32 background_duration:int32 check_duration:int32 reason:string interface_event:string local_bound_subscription_id:int32 code_entry_type:string sms_retriever_result:string sms_retriever_error:string cached_state_age:int32 last_server_outcome:string is_sim_present:Bool is_sim_changed:Bool sim_info:simInfo",
+      "result": "SimBindingDiagnosticEvent",
+      "source": "simBindingDiagnosticEvent id:string correlation_id:string trigger:string network_type:string date:int32 subscriptions:vector<simBindingDiagnosticSubscription> active_subscription_count:int32 background_duration:int32 check_duration:int32 reason:string interface_event:string local_bound_subscription_id:int32 code_entry_type:string sms_retriever_result:string sms_retriever_error:string cached_state_age:int32 last_server_outcome:string is_sim_present:Bool is_sim_changed:Bool sim_info:simInfo = SimBindingDiagnosticEvent;"
+    },
+    {
+      "id": null,
+      "kind": "constructors",
       "name": "unconfirmedSession",
       "params": "type:SessionType date:int32 device_model:string location:string",
       "result": "UnconfirmedSession",
@@ -17836,9 +17900,17 @@
       "id": null,
       "kind": "constructors",
       "name": "updateNewsfeedReadPosition",
-      "params": "chat_folder_id:int32 read_position:newsfeedPosition",
+      "params": "read_position:newsfeedPosition",
       "result": "Update",
-      "source": "updateNewsfeedReadPosition chat_folder_id:int32 read_position:newsfeedPosition = Update;"
+      "source": "updateNewsfeedReadPosition read_position:newsfeedPosition = Update;"
+    },
+    {
+      "id": null,
+      "kind": "constructors",
+      "name": "updateNewsfeedSettings",
+      "params": "settings:newsfeedSettings",
+      "result": "Update",
+      "source": "updateNewsfeedSettings settings:newsfeedSettings = Update;"
     },
     {
       "id": null,
@@ -18571,6 +18643,14 @@
     {
       "id": null,
       "kind": "constructors",
+      "name": "updateSimBindingState",
+      "params": "state:simBindingState",
+      "result": "Update",
+      "source": "updateSimBindingState state:simBindingState = Update;"
+    },
+    {
+      "id": null,
+      "kind": "constructors",
       "name": "updateAttachmentMenuBots",
       "params": "bots:vector<attachmentMenuBot>",
       "result": "Update",
@@ -18916,9 +18996,9 @@
       "id": null,
       "kind": "constructors",
       "name": "updateNewShippingQuery",
-      "params": "id:int64 sender_user_id:int53 invoice_payload:string shipping_address:address",
+      "params": "id:int64 sender_user_id:int53 invoice_payload:bytes shipping_address:address",
       "result": "Update",
-      "source": "updateNewShippingQuery id:int64 sender_user_id:int53 invoice_payload:string shipping_address:address = Update;"
+      "source": "updateNewShippingQuery id:int64 sender_user_id:int53 invoice_payload:bytes shipping_address:address = Update;"
     },
     {
       "id": null,
@@ -20228,17 +20308,17 @@
       "id": null,
       "kind": "functions",
       "name": "getNewsfeed",
-      "params": "chat_folder_id:int32 from_position:newsfeedPosition from_read_position:Bool offset:int32 limit:int32",
+      "params": "from_position:newsfeedPosition from_read_position:Bool offset:int32 limit:int32",
       "result": "Messages",
-      "source": "getNewsfeed chat_folder_id:int32 from_position:newsfeedPosition from_read_position:Bool offset:int32 limit:int32 = Messages;"
+      "source": "getNewsfeed from_position:newsfeedPosition from_read_position:Bool offset:int32 limit:int32 = Messages;"
     },
     {
       "id": null,
       "kind": "functions",
       "name": "readNewsfeed",
-      "params": "chat_folder_id:int32 position:newsfeedPosition",
+      "params": "position:newsfeedPosition",
       "result": "Ok",
-      "source": "readNewsfeed chat_folder_id:int32 position:newsfeedPosition = Ok;"
+      "source": "readNewsfeed position:newsfeedPosition = Ok;"
     },
     {
       "id": null,
@@ -20271,6 +20351,62 @@
       "params": "category_ids:vector<int32>",
       "result": "Ok",
       "source": "setNewsfeedInterestCategories category_ids:vector<int32> = Ok;"
+    },
+    {
+      "id": null,
+      "kind": "functions",
+      "name": "setNewsfeedSources",
+      "params": "exclude_archived_chats:Bool chat_folder_ids:vector<int32>",
+      "result": "Ok",
+      "source": "setNewsfeedSources exclude_archived_chats:Bool chat_folder_ids:vector<int32> = Ok;"
+    },
+    {
+      "id": null,
+      "kind": "functions",
+      "name": "setNewsfeedRecommendedTabSelected",
+      "params": "is_selected:Bool",
+      "result": "Ok",
+      "source": "setNewsfeedRecommendedTabSelected is_selected:Bool = Ok;"
+    },
+    {
+      "id": null,
+      "kind": "functions",
+      "name": "setNewsfeedExpandedView",
+      "params": "use_expanded_view:Bool",
+      "result": "Ok",
+      "source": "setNewsfeedExpandedView use_expanded_view:Bool = Ok;"
+    },
+    {
+      "id": null,
+      "kind": "functions",
+      "name": "setRecommendedNewsfeedTranslationSettings",
+      "params": "language_code:string do_not_translate_language_codes:vector<string>",
+      "result": "Ok",
+      "source": "setRecommendedNewsfeedTranslationSettings language_code:string do_not_translate_language_codes:vector<string> = Ok;"
+    },
+    {
+      "id": null,
+      "kind": "functions",
+      "name": "getNewsfeedHiddenChats",
+      "params": "query:string offset:string limit:int32",
+      "result": "NewsfeedHiddenChats",
+      "source": "getNewsfeedHiddenChats query:string offset:string limit:int32 = NewsfeedHiddenChats;"
+    },
+    {
+      "id": null,
+      "kind": "functions",
+      "name": "setNewsfeedChatIsHidden",
+      "params": "chat_id:int53 is_hidden:Bool",
+      "result": "Ok",
+      "source": "setNewsfeedChatIsHidden chat_id:int53 is_hidden:Bool = Ok;"
+    },
+    {
+      "id": null,
+      "kind": "functions",
+      "name": "translateNewsfeedMessages",
+      "params": "message_full_ids:vector<messageFullId> to_language_code:string",
+      "result": "FormattedTexts",
+      "source": "translateNewsfeedMessages message_full_ids:vector<messageFullId> to_language_code:string = FormattedTexts;"
     },
     {
       "id": null,
@@ -25231,6 +25367,14 @@
       "params": "code:string",
       "result": "Ok",
       "source": "checkPhoneNumberCode code:string = Ok;"
+    },
+    {
+      "id": null,
+      "kind": "functions",
+      "name": "reportSimBindingDiagnostics",
+      "params": "events:vector<simBindingDiagnosticEvent>",
+      "result": "Ok",
+      "source": "reportSimBindingDiagnostics events:vector<simBindingDiagnosticEvent> = Ok;"
     },
     {
       "id": null,
