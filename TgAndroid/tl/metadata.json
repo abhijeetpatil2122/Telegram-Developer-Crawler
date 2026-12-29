@@ -8,10 +8,10 @@
       },
       "e2e_json": "beta/e2e.json",
       "e2e_tl": "beta/e2e.tl",
-      "layer": 239,
+      "layer": 240,
       "main_api_json": "beta/main_api.json",
       "main_api_tl": "beta/main_api.tl",
-      "sha256": "4c8e9b8998107f2c5fccfebe5139bfae074e763773f72e8ee50ac3acadb603e1"
+      "sha256": "088ce7925b562697583550e62ee8ce5e3620a6c03129e51282119622ce3829e2"
     },
     "stable": {
       "counts": {

@@ -3177,19 +3177,6 @@
       "type": "ButtonType"
     },
     {
-      "id": -1898953807,
-      "kind": "constructor",
-      "name": "card",
-      "params": [
-        {
-          "name": "bg_nft_item",
-          "type": "nftItem"
-        }
-      ],
-      "source": "sources/org/telegram/tgnet/tl/TL_wallet.java",
-      "type": "card"
-    },
-    {
       "id": 1462101002,
       "kind": "constructor",
       "name": "cdnConfig",
@@ -3650,7 +3637,7 @@
       "name": "channelAdminLogEventActionChangeTheme",
       "params": [],
       "source": "sources/org/telegram/tgnet/TLRPC.java",
-      "type": "esb"
+      "type": "mub"
     },
     {
       "id": -421545947,
@@ -6735,7 +6722,7 @@
       "params": [
         {
           "name": "action",
-          "type": "tnc"
+          "type": "lqc"
         }
       ],
       "source": "sources/org/telegram/tgnet/TLRPC.java",
@@ -7193,7 +7180,7 @@
       "kind": "constructor",
       "name": "documentAttributeAnimated",
       "params": [],
-      "source": "sources/org/telegram/tgnet/TLRPC.java",
+      "source": "core.telegram.org/schema/json",
       "type": "DocumentAttribute"
     },
     {
@@ -7202,7 +7189,7 @@
       "name": "documentAttributeAudio",
       "params": [],
       "source": "sources/org/telegram/tgnet/TLRPC.java",
-      "type": "DocumentAttribute"
+      "type": "u0c"
     },
     {
       "id": -48981863,
@@ -7210,19 +7197,40 @@
       "name": "documentAttributeCustomEmoji",
       "params": [
         {
+          "name": "flags",
+          "type": "#"
+        },
+        {
+          "name": "free",
+          "type": "flags.0?true"
+        },
+        {
+          "name": "text_color",
+          "type": "flags.1?true"
+        },
+        {
+          "name": "alt",
+          "type": "string"
+        },
+        {
           "name": "stickerset",
-          "type": "x7c"
+          "type": "InputStickerSet"
         }
       ],
-      "source": "sources/org/telegram/tgnet/TLRPC.java",
+      "source": "core.telegram.org/schema/json",
       "type": "DocumentAttribute"
     },
     {
       "id": 358154344,
       "kind": "constructor",
       "name": "documentAttributeFilename",
-      "params": [],
-      "source": "sources/org/telegram/tgnet/TLRPC.java",
+      "params": [
+        {
+          "name": "file_name",
+          "type": "string"
+        }
+      ],
+      "source": "core.telegram.org/schema/json",
       "type": "DocumentAttribute"
     },
     {
@@ -7230,15 +7238,24 @@
       "kind": "constructor",
       "name": "documentAttributeHasStickers",
       "params": [],
-      "source": "sources/org/telegram/tgnet/TLRPC.java",
+      "source": "core.telegram.org/schema/json",
       "type": "DocumentAttribute"
     },
     {
       "id": 1815593308,
       "kind": "constructor",
       "name": "documentAttributeImageSize",
-      "params": [],
-      "source": "sources/org/telegram/tgnet/TLRPC.java",
+      "params": [
+        {
+          "name": "w",
+          "type": "int"
+        },
+        {
+          "name": "h",
+          "type": "int"
+        }
+      ],
+      "source": "core.telegram.org/schema/json",
       "type": "DocumentAttribute"
     },
     {
@@ -7247,28 +7264,27 @@
       "name": "documentAttributeSticker",
       "params": [
         {
+          "name": "flags",
+          "type": "#"
+        },
+        {
+          "name": "mask",
+          "type": "flags.1?true"
+        },
+        {
+          "name": "alt",
+          "type": "string"
+        },
+        {
           "name": "stickerset",
-          "type": "x7c"
+          "type": "InputStickerSet"
         },
         {
           "name": "mask_coords",
-          "type": "TLObject"
+          "type": "flags.0?MaskCoords"
         }
       ],
-      "source": "sources/org/telegram/tgnet/TLRPC.java",
-      "type": "DocumentAttribute"
-    },
-    {
-      "id": 884090137,
-      "kind": "constructor",
-      "name": "documentAttributeVideo",
-      "params": [
-        {
-          "name": "display_metadata",
-          "type": "TLObject"
-        }
-      ],
-      "source": "sources/org/telegram/tgnet/TLRPC.java",
+      "source": "core.telegram.org/schema/json",
       "type": "DocumentAttribute"
     },
     {
@@ -7408,7 +7424,7 @@
       "name": "editMessage",
       "params": [],
       "source": "sources/org/telegram/tgnet/tl/TL_ephemeral.java",
-      "type": "cxd"
+      "type": "xzd"
     },
     {
       "id": -1764723459,
@@ -7901,7 +7917,7 @@
       "name": "exportednopaidmessagestoken.legacy",
       "params": [],
       "source": "sources/org/telegram/tgnet/TLRPC.java",
-      "type": "e0c"
+      "type": "v2c"
     },
     {
       "id": -1197736753,
@@ -8038,11 +8054,11 @@
       "params": [
         {
           "name": "notify_settings",
-          "type": "hic"
+          "type": "zkc"
         },
         {
           "name": "draft",
-          "type": "myb"
+          "type": "d1c"
         }
       ],
       "source": "sources/org/telegram/tgnet/TLRPC.java",
@@ -8628,7 +8644,7 @@
       "name": "groupcall.layer201_2",
       "params": [],
       "source": "sources/org/telegram/tgnet/TLRPC.java",
-      "type": "j1c"
+      "type": "a4c"
     },
     {
       "id": -585598930,
@@ -11360,7 +11376,7 @@
         },
         {
           "name": "invoice",
-          "type": "u9c"
+          "type": "lcc"
         },
         {
           "name": "extend_media",
@@ -11401,7 +11417,7 @@
       "params": [
         {
           "name": "poll",
-          "type": "ojc"
+          "type": "gmc"
         },
         {
           "name": "attached_media",
@@ -11679,7 +11695,7 @@
       "name": "inputMessagesFilterPhotoVideoDocuments",
       "params": [],
       "source": "sources/org/telegram/tgnet/TLRPC.java",
-      "type": "agc"
+      "type": "sic"
     },
     {
       "id": -1777752804,
@@ -14698,7 +14714,7 @@
       "name": "mediaAreaWeather2",
       "params": [],
       "source": "sources/org/telegram/tgnet/tl/TL_stories.java",
-      "type": "uac"
+      "type": "mdc"
     },
     {
       "id": 1132918857,
@@ -14706,7 +14722,7 @@
       "name": "mediaAreaWeatherOld",
       "params": [],
       "source": "sources/org/telegram/tgnet/tl/TL_stories.java",
-      "type": "uac"
+      "type": "mdc"
     },
     {
       "id": -1779470549,
@@ -14924,7 +14940,7 @@
       "params": [
         {
           "name": "fwd_from",
-          "type": "hfc"
+          "type": "zhc"
         },
         {
           "name": "reply_to",
@@ -14940,7 +14956,7 @@
         },
         {
           "name": "reactions",
-          "type": "qfc"
+          "type": "iic"
         }
       ],
       "source": "sources/org/telegram/tgnet/TLRPC.java",
@@ -14965,7 +14981,7 @@
       "name": "messageActionAttachMenuBotAllowed",
       "params": [],
       "source": "sources/org/telegram/tgnet/TLRPC.java",
-      "type": "ibc"
+      "type": "aec"
     },
     {
       "id": -872240531,
@@ -15214,7 +15230,7 @@
       "name": "messageActionCreatedBroadcastList",
       "params": [],
       "source": "sources/org/telegram/tgnet/TLRPC.java",
-      "type": "ibc"
+      "type": "aec"
     },
     {
       "id": -85549226,
@@ -15546,7 +15562,7 @@
       "name": "messageActionLoginUnknownLocation",
       "params": [],
       "source": "sources/org/telegram/tgnet/TLRPC.java",
-      "type": "ibc"
+      "type": "aec"
     },
     {
       "id": 375414334,
@@ -15808,7 +15824,7 @@
       "name": "messageActionPhoneNumberRequest",
       "params": [],
       "source": "sources/org/telegram/tgnet/TLRPC.java",
-      "type": "ibc"
+      "type": "aec"
     },
     {
       "id": -1799538451,
@@ -16015,11 +16031,11 @@
       "params": [
         {
           "name": "wallpaper",
-          "type": "s1d"
+          "type": "m4d"
         }
       ],
       "source": "sources/org/telegram/tgnet/TLRPC.java",
-      "type": "ibc"
+      "type": "aec"
     },
     {
       "id": -366202413,
@@ -16360,7 +16376,7 @@
       "name": "messageActionTTLChange",
       "params": [],
       "source": "sources/org/telegram/tgnet/TLRPC.java",
-      "type": "ibc"
+      "type": "aec"
     },
     {
       "id": -940721021,
@@ -16456,7 +16472,7 @@
       "name": "messageActionUserJoined",
       "params": [],
       "source": "sources/org/telegram/tgnet/TLRPC.java",
-      "type": "ibc"
+      "type": "aec"
     },
     {
       "id": 1431655761,
@@ -16469,7 +16485,7 @@
         }
       ],
       "source": "sources/org/telegram/tgnet/TLRPC.java",
-      "type": "ibc"
+      "type": "aec"
     },
     {
       "id": -1262252875,
@@ -16520,7 +16536,7 @@
         }
       ],
       "source": "sources/org/telegram/tgnet/TLRPC.java",
-      "type": "ibc"
+      "type": "aec"
     },
     {
       "id": 1981704948,
@@ -16895,7 +16911,7 @@
       "params": [
         {
           "name": "geo",
-          "type": "t0c"
+          "type": "k3c"
         }
       ],
       "source": "sources/org/telegram/tgnet/TLRPC.java",
@@ -16908,7 +16924,7 @@
       "params": [
         {
           "name": "geo",
-          "type": "t0c"
+          "type": "k3c"
         }
       ],
       "source": "sources/org/telegram/tgnet/TLRPC.java",
@@ -16937,7 +16953,7 @@
       "params": [
         {
           "name": "webPhoto",
-          "type": "f2d"
+          "type": "z4d"
         }
       ],
       "source": "sources/org/telegram/tgnet/TLRPC.java",
@@ -16975,11 +16991,11 @@
       "params": [
         {
           "name": "poll",
-          "type": "ojc"
+          "type": "gmc"
         },
         {
           "name": "results",
-          "type": "rjc"
+          "type": "jmc"
         },
         {
           "name": "attached_media",
@@ -17030,7 +17046,7 @@
       "params": [
         {
           "name": "geo",
-          "type": "t0c"
+          "type": "k3c"
         }
       ],
       "source": "sources/org/telegram/tgnet/TLRPC.java",
@@ -17051,7 +17067,7 @@
       "params": [
         {
           "name": "webpage",
-          "type": "j2d"
+          "type": "d5d"
         }
       ],
       "source": "sources/org/telegram/tgnet/TLRPC.java",
@@ -17221,7 +17237,7 @@
       "name": "messageReactionsOld",
       "params": [],
       "source": "sources/org/telegram/tgnet/TLRPC.java",
-      "type": "rfc"
+      "type": "jic"
     },
     {
       "id": 1269016922,
@@ -17304,7 +17320,7 @@
       "params": [
         {
           "name": "reply_from",
-          "type": "hfc"
+          "type": "zhc"
         },
         {
           "name": "reply_media",
@@ -17419,11 +17435,11 @@
         },
         {
           "name": "action",
-          "type": "ibc"
+          "type": "aec"
         },
         {
           "name": "reactions",
-          "type": "qfc"
+          "type": "iic"
         }
       ],
       "source": "sources/org/telegram/tgnet/TLRPC.java",
@@ -17478,7 +17494,7 @@
       "params": [
         {
           "name": "reply_from",
-          "type": "hfc"
+          "type": "zhc"
         }
       ],
       "source": "sources/org/telegram/tgnet/TLRPC.java",
@@ -19729,7 +19745,7 @@
       "params": [
         {
           "name": "channel",
-          "type": "tub"
+          "type": "bxb"
         }
       ],
       "source": "sources/org/telegram/tgnet/tl/TL_iv.java",
@@ -19941,7 +19957,7 @@
       "params": [
         {
           "name": "geo",
-          "type": "t0c"
+          "type": "k3c"
         }
       ],
       "source": "sources/org/telegram/tgnet/tl/TL_iv.java",
@@ -22586,7 +22602,7 @@
       "name": "poll.toDelete",
       "params": [],
       "source": "sources/org/telegram/tgnet/TLRPC.java",
-      "type": "vjc"
+      "type": "nmc"
     },
     {
       "id": 1266514026,
@@ -24076,7 +24092,7 @@
         }
       ],
       "source": "sources/org/telegram/tgnet/tl/TL_stars.java",
-      "type": "emc"
+      "type": "woc"
     },
     {
       "id": 1040931690,
@@ -26200,12 +26216,173 @@
       "name": "starsTransaction",
       "params": [
         {
+          "name": "flags",
+          "type": "#"
+        },
+        {
+          "name": "refund",
+          "type": "flags.3?true"
+        },
+        {
+          "name": "pending",
+          "type": "flags.4?true"
+        },
+        {
+          "name": "failed",
+          "type": "flags.6?true"
+        },
+        {
+          "name": "gift",
+          "type": "flags.10?true"
+        },
+        {
+          "name": "reaction",
+          "type": "flags.11?true"
+        },
+        {
+          "name": "stargift_upgrade",
+          "type": "flags.18?true"
+        },
+        {
+          "name": "business_transfer",
+          "type": "flags.21?true"
+        },
+        {
+          "name": "stargift_resale",
+          "type": "flags.22?true"
+        },
+        {
+          "name": "posts_search",
+          "type": "flags.24?true"
+        },
+        {
+          "name": "stargift_prepaid_upgrade",
+          "type": "flags.25?true"
+        },
+        {
+          "name": "stargift_drop_original_details",
+          "type": "flags.26?true"
+        },
+        {
+          "name": "phonegroup_message",
+          "type": "flags.27?true"
+        },
+        {
+          "name": "stargift_auction_bid",
+          "type": "flags.28?true"
+        },
+        {
+          "name": "offer",
+          "type": "flags.29?true"
+        },
+        {
+          "name": "id",
+          "type": "string"
+        },
+        {
+          "name": "amount",
+          "type": "StarsAmount"
+        },
+        {
+          "name": "date",
+          "type": "int"
+        },
+        {
+          "name": "peer",
+          "type": "StarsTransactionPeer"
+        },
+        {
+          "name": "title",
+          "type": "flags.0?string"
+        },
+        {
+          "name": "description",
+          "type": "flags.1?string"
+        },
+        {
+          "name": "photo",
+          "type": "flags.2?WebDocument"
+        },
+        {
+          "name": "transaction_date",
+          "type": "flags.5?int"
+        },
+        {
+          "name": "transaction_url",
+          "type": "flags.5?string"
+        },
+        {
+          "name": "bot_payload",
+          "type": "flags.7?bytes"
+        },
+        {
+          "name": "msg_id",
+          "type": "flags.8?int"
+        },
+        {
+          "name": "extended_media",
+          "type": "flags.9?Vector<MessageMedia>"
+        },
+        {
+          "name": "subscription_period",
+          "type": "flags.12?int"
+        },
+        {
+          "name": "giveaway_post_id",
+          "type": "flags.13?int"
+        },
+        {
+          "name": "stargift",
+          "type": "flags.14?StarGift"
+        },
+        {
+          "name": "floodskip_number",
+          "type": "flags.15?int"
+        },
+        {
+          "name": "starref_commission_permille",
+          "type": "flags.16?int"
+        },
+        {
+          "name": "starref_peer",
+          "type": "flags.17?Peer"
+        },
+        {
+          "name": "starref_amount",
+          "type": "flags.17?StarsAmount"
+        },
+        {
+          "name": "paid_messages",
+          "type": "flags.19?int"
+        },
+        {
+          "name": "premium_gift_months",
+          "type": "flags.20?int"
+        },
+        {
+          "name": "ads_proceeds_from_date",
+          "type": "flags.23?int"
+        },
+        {
+          "name": "ads_proceeds_to_date",
+          "type": "flags.23?int"
+        }
+      ],
+      "source": "core.telegram.org/schema/json",
+      "type": "StarsTransaction"
+    },
+    {
+      "id": 1093423351,
+      "kind": "constructor",
+      "name": "starsTransaction",
+      "params": [
+        {
           "name": "amount",
           "type": "StarsAmount"
         },
         {
           "name": "photo",
-          "type": "f2d"
+          "type": "z4d"
         },
         {
           "name": "stargift",
@@ -26299,7 +26476,7 @@
         },
         {
           "name": "photo",
-          "type": "f2d"
+          "type": "z4d"
         },
         {
           "name": "stargift",
@@ -27311,6 +27488,111 @@
     },
     {
       "id": 379894076,
+      "kind": "constructor",
+      "name": "storyItem",
+      "params": [
+        {
+          "name": "flags",
+          "type": "#"
+        },
+        {
+          "name": "pinned",
+          "type": "flags.5?true"
+        },
+        {
+          "name": "public",
+          "type": "flags.7?true"
+        },
+        {
+          "name": "close_friends",
+          "type": "flags.8?true"
+        },
+        {
+          "name": "min",
+          "type": "flags.9?true"
+        },
+        {
+          "name": "noforwards",
+          "type": "flags.10?true"
+        },
+        {
+          "name": "edited",
+          "type": "flags.11?true"
+        },
+        {
+          "name": "contacts",
+          "type": "flags.12?true"
+        },
+        {
+          "name": "selected_contacts",
+          "type": "flags.13?true"
+        },
+        {
+          "name": "out",
+          "type": "flags.16?true"
+        },
+        {
+          "name": "id",
+          "type": "int"
+        },
+        {
+          "name": "date",
+          "type": "int"
+        },
+        {
+          "name": "from_id",
+          "type": "flags.18?Peer"
+        },
+        {
+          "name": "fwd_from",
+          "type": "flags.17?StoryFwdHeader"
+        },
+        {
+          "name": "expire_date",
+          "type": "int"
+        },
+        {
+          "name": "caption",
+          "type": "flags.0?string"
+        },
+        {
+          "name": "entities",
+          "type": "flags.1?Vector<MessageEntity>"
+        },
+        {
+          "name": "media",
+          "type": "MessageMedia"
+        },
+        {
+          "name": "media_areas",
+          "type": "flags.14?Vector<MediaArea>"
+        },
+        {
+          "name": "privacy",
+          "type": "flags.2?Vector<PrivacyRule>"
+        },
+        {
+          "name": "views",
+          "type": "flags.3?StoryViews"
+        },
+        {
+          "name": "sent_reaction",
+          "type": "flags.15?Reaction"
+        },
+        {
+          "name": "albums",
+          "type": "flags.19?Vector<int>"
+        },
+        {
+          "name": "music",
+          "type": "flags.20?Document"
+        }
+      ],
+      "source": "core.telegram.org/schema/json",
+      "type": "StoryItem"
+    },
+    {
+      "id": 1403123953,
       "kind": "constructor",
       "name": "storyItem",
       "params": [
@@ -32645,7 +32927,7 @@
       "name": "userStatusHidden",
       "params": [],
       "source": "sources/org/telegram/tgnet/TLRPC.java",
-      "type": "n0d"
+      "type": "h3d"
     },
     {
       "id": 1703516023,
@@ -32874,7 +33156,7 @@
       "params": [
         {
           "name": "stickerset",
-          "type": "x7c"
+          "type": "oac"
         }
       ],
       "source": "sources/org/telegram/tgnet/TLRPC.java",
@@ -33389,7 +33671,7 @@
       "params": [
         {
           "name": "settings",
-          "type": "hsc"
+          "type": "avc"
         }
       ],
       "source": "sources/org/telegram/tgnet/TLRPC.java",
@@ -33477,7 +33759,7 @@
       "name": "webPageUrlPending",
       "params": [],
       "source": "sources/org/telegram/tgnet/TLRPC.java",
-      "type": "j2d"
+      "type": "d5d"
     },
     {
       "id": 211046684,
@@ -33531,7 +33813,7 @@
     "methods": 783,
     "total": 2500
   },
-  "layer": 239,
+  "layer": 240,
   "methods": [
     {
       "id": -202552205,
@@ -49419,14 +49701,14 @@
     "max_definition_removal_ratio": 0.1
   },
   "sha256": {
-    "tl": "4c8e9b8998107f2c5fccfebe5139bfae074e763773f72e8ee50ac3acadb603e1"
+    "tl": "088ce7925b562697583550e62ee8ce5e3620a6c03129e51282119622ce3829e2"
   },
   "source": {
     "apk": "https://cdn4.telesco.pe/file/Telegram-Beta.apk",
-    "apk_sha256": "0f8ac513f638aa48f30477fbd5241c709843ddb30b27b27c44e170a4ecb93a28",
+    "apk_sha256": "3f7598efd6cdd9c45ac55da60db9ca1c1fb5ff2f09a356fed76cf8134b6f9f2a",
     "jadx": "https://github.com/skylot/jadx/releases/download/v1.5.6/jadx-1.5.6.zip",
     "package": "org.telegram.messenger.beta",
-    "version_code": 74939,
+    "version_code": 74969,
     "version_name": "13.5.0"
   }
 }
