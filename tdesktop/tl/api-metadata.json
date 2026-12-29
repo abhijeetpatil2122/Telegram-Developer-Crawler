@@ -1,23 +1,23 @@
 {
   "counts": {
-    "constructors": 1793,
-    "functions": 913,
-    "total": 2706
+    "constructors": 1832,
+    "functions": 926,
+    "total": 2758
   },
   "safety": {
     "max_definition_removal_ratio": 0.1
   },
   "sha256": {
-    "json": "8b9065bacb94bef7588fd9e0d98f8b295b958e2488208b46fd90f86116d542b6",
-    "tl": "01f2341921350612fecfcab8d0b243b1095ee7d0446f623f68c757a80826e8e2"
+    "json": "690fc21a7360c09c932497ee75df7d852c8f79768e8b483fbf5a1267d62885a4",
+    "tl": "fe220a912ce4d9b1c133598ceb8066f438fc3d4c7cc9773db5e5f74f6c181fec"
   },
   "source": "https://raw.githubusercontent.com/telegramdesktop/tdesktop/dev/Telegram/SourceFiles/mtproto/scheme/api.tl",
   "source_path": "Telegram/SourceFiles/mtproto/scheme/api.tl",
   "source_repository": "https://github.com/telegramdesktop/tdesktop",
   "upstream": {
     "branch": "dev",
-    "commit": "ee5819bf3913f9e61cb4135c07bb37f58798711e",
-    "commit_url": "https://github.com/telegramdesktop/tdesktop/commit/ee5819bf3913f9e61cb4135c07bb37f58798711e",
-    "message": "Added progress for date-filtered full exports."
+    "commit": "9c7a5c6e2981217889822d18931b10a25316fadd",
+    "commit_url": "https://github.com/telegramdesktop/tdesktop/commit/9c7a5c6e2981217889822d18931b10a25316fadd",
+    "message": "Version 7.6."
   }
 }
