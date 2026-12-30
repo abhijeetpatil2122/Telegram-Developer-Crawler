@@ -16,8 +16,8 @@
   "source_repository": "https://github.com/telegramdesktop/tdesktop",
   "upstream": {
     "branch": "dev",
-    "commit": "9c7a5c6e2981217889822d18931b10a25316fadd",
-    "commit_url": "https://github.com/telegramdesktop/tdesktop/commit/9c7a5c6e2981217889822d18931b10a25316fadd",
-    "message": "Version 7.6."
+    "commit": "4398b72408407b914130104d55fa8634a2f0ce9e",
+    "commit_url": "https://github.com/telegramdesktop/tdesktop/commit/4398b72408407b914130104d55fa8634a2f0ce9e",
+    "message": "Fix build for Windows Store."
   }
 }
