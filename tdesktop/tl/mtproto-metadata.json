@@ -16,8 +16,8 @@
   "source_repository": "https://github.com/telegramdesktop/tdesktop",
   "upstream": {
     "branch": "dev",
-    "commit": "4398b72408407b914130104d55fa8634a2f0ce9e",
-    "commit_url": "https://github.com/telegramdesktop/tdesktop/commit/4398b72408407b914130104d55fa8634a2f0ce9e",
-    "message": "Fix build for Windows Store."
+    "commit": "2955f0e9e3a079d3a89d0793d8c99cfd9746e921",
+    "commit_url": "https://github.com/telegramdesktop/tdesktop/commit/2955f0e9e3a079d3a89d0793d8c99cfd9746e921",
+    "message": "Keep lastToast per window for sticker and limit toasts"
   }
 }
