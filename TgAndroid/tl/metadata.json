@@ -15,16 +15,16 @@
     },
     "stable": {
       "counts": {
-        "constructors": 1876,
-        "methods": 1184,
-        "total": 3060
+        "constructors": 1717,
+        "methods": 783,
+        "total": 2500
       },
       "e2e_json": "stable/e2e.json",
       "e2e_tl": "stable/e2e.tl",
-      "layer": 237,
+      "layer": 239,
       "main_api_json": "stable/main_api.json",
       "main_api_tl": "stable/main_api.tl",
-      "sha256": "69fa1e32ae76e97e69d4bdeb16c91e6650fbc2811d1fd1db26b6d8c94ebf19a0"
+      "sha256": "314e199bfe99bebb955786033a6275a313321848dd69d9e1ded39321507c4784"
     }
   },
   "safety": {
