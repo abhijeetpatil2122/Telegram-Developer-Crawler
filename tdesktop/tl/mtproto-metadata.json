@@ -16,8 +16,8 @@
   "source_repository": "https://github.com/telegramdesktop/tdesktop",
   "upstream": {
     "branch": "dev",
-    "commit": "2955f0e9e3a079d3a89d0793d8c99cfd9746e921",
-    "commit_url": "https://github.com/telegramdesktop/tdesktop/commit/2955f0e9e3a079d3a89d0793d8c99cfd9746e921",
-    "message": "Keep lastToast per window for sticker and limit toasts"
+    "commit": "14326b8001b151a25c039e74d2c7459047642f12",
+    "commit_url": "https://github.com/telegramdesktop/tdesktop/commit/14326b8001b151a25c039e74d2c7459047642f12",
+    "message": "Beta version 7.6.1."
   }
 }
