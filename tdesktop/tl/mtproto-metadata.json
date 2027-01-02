@@ -16,8 +16,8 @@
   "source_repository": "https://github.com/telegramdesktop/tdesktop",
   "upstream": {
     "branch": "dev",
-    "commit": "d2fa4013e672a12e54f0c9dfec7a8bc5e98f10c4",
-    "commit_url": "https://github.com/telegramdesktop/tdesktop/commit/d2fa4013e672a12e54f0c9dfec7a8bc5e98f10c4",
-    "message": "Parse platform labels in changelog release headings"
+    "commit": "d5e2099cac6c522f072c7071d094092db9669ecc",
+    "commit_url": "https://github.com/telegramdesktop/tdesktop/commit/d5e2099cac6c522f072c7071d094092db9669ecc",
+    "message": "Update lib_ui and adapt OpenGL and string view callers"
   }
 }
