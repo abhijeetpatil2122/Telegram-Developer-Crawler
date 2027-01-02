@@ -16,8 +16,8 @@
   "source_repository": "https://github.com/tdlib/td",
   "upstream": {
     "branch": "master",
-    "commit": "ee3379b451a1abcbaec374481991b5edcb3e412f",
-    "commit_url": "https://github.com/tdlib/td/commit/ee3379b451a1abcbaec374481991b5edcb3e412f",
-    "message": "Check UTF-8 validness of HTML attribute values."
+    "commit": "6552583d19aa88d4d623e964d942b0a6e60ba02b",
+    "commit_url": "https://github.com/tdlib/td/commit/6552583d19aa88d4d623e964d942b0a6e60ba02b",
+    "message": "Use relative __FILE__ paths. (#3850)"
   }
 }
