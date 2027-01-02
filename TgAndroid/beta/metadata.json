@@ -1,13 +1,13 @@
 {
   "android": {
     "package": "org.telegram.messenger.beta",
-    "version_code": 74989,
+    "version_code": 75009,
     "version_name": "13.5.0"
   },
   "artifact": {
     "filename": "beta.apk",
-    "sha256": "70f2a37b856d7cb6e6544b474173005a12e576782774b92d5432101cec6bd912",
-    "size": 102030278
+    "sha256": "4f3bdeb41126f8bf1d2dbca219a7871fb128e716d8c8b2b3264c89ae14fd8c0b",
+    "size": 102394950
   },
   "channel": "beta",
   "extractor": {
@@ -24,9 +24,9 @@
   "source_url": "https://telegram.org/dl/android/apk-public-beta",
   "tl_extraction": {
     "counts": {
-      "constructors": 1652,
+      "constructors": 1591,
       "methods": 783,
-      "total": 2435
+      "total": 2374
     },
     "e2e_json": "e2e.json",
     "e2e_tl": "e2e.tl",
@@ -34,7 +34,7 @@
     "layer": 240,
     "main_api_json": "main_api.json",
     "main_api_tl": "main_api.tl",
-    "sha256": "30701ef75a2f0d706adedbd4abd85d7df178e61dd1de08601f92f55f22c4731e",
+    "sha256": "99ea9531fc8ebece8e012af870e05321774a38988aaeaf0b46b543bd64a7293f",
     "stage": "5B",
     "target_package": "org.telegram.tgnet"
   }

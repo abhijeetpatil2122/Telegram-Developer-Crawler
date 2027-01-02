@@ -3128,59 +3128,6 @@
       "type": "BusinessWorkHours"
     },
     {
-      "id": -908226327,
-      "kind": "constructor",
-      "name": "buttonTypeDefault",
-      "params": [],
-      "source": "sources/org/telegram/tgnet/tl/TL_keyboard.java",
-      "type": "ButtonType"
-    },
-    {
-      "id": -1678843584,
-      "kind": "constructor",
-      "name": "buttonTypeRequestGeoLocation",
-      "params": [],
-      "source": "sources/org/telegram/tgnet/tl/TL_keyboard.java",
-      "type": "ButtonType"
-    },
-    {
-      "id": 1331208759,
-      "kind": "constructor",
-      "name": "buttonTypeRequestPeer",
-      "params": [
-        {
-          "name": "peer_type",
-          "type": "RequestPeerType"
-        }
-      ],
-      "source": "sources/org/telegram/tgnet/tl/TL_keyboard.java",
-      "type": "ButtonType"
-    },
-    {
-      "id": -549636359,
-      "kind": "constructor",
-      "name": "buttonTypeRequestPhone",
-      "params": [],
-      "source": "sources/org/telegram/tgnet/tl/TL_keyboard.java",
-      "type": "ButtonType"
-    },
-    {
-      "id": -1429209212,
-      "kind": "constructor",
-      "name": "buttonTypeRequestPoll",
-      "params": [],
-      "source": "sources/org/telegram/tgnet/tl/TL_keyboard.java",
-      "type": "ButtonType"
-    },
-    {
-      "id": -1072014982,
-      "kind": "constructor",
-      "name": "buttonTypeSimpleWebView",
-      "params": [],
-      "source": "sources/org/telegram/tgnet/tl/TL_keyboard.java",
-      "type": "ButtonType"
-    },
-    {
       "id": 1462101002,
       "kind": "constructor",
       "name": "cdnConfig",
@@ -3641,7 +3588,7 @@
       "name": "channelAdminLogEventActionChangeTheme",
       "params": [],
       "source": "sources/org/telegram/tgnet/TLRPC.java",
-      "type": "tnb"
+      "type": "sib"
     },
     {
       "id": -421545947,
@@ -4731,12 +4678,7 @@
       "id": -705647215,
       "kind": "constructor",
       "name": "channelParticipantBanned",
-      "params": [
-        {
-          "name": "banned_rights",
-          "type": "chatBannedRights"
-        }
-      ],
+      "params": [],
       "source": "sources/org/telegram/tgnet/TLRPC.java",
       "type": "ChannelParticipant"
     },
@@ -6341,30 +6283,6 @@
       "type": "ContactBirthday"
     },
     {
-      "id": -721239344,
-      "kind": "constructor",
-      "name": "contactLinkContact",
-      "params": [],
-      "source": "sources/org/telegram/tgnet/TLRPC.java",
-      "type": "ContactLink"
-    },
-    {
-      "id": -17968211,
-      "kind": "constructor",
-      "name": "contactLinkNone",
-      "params": [],
-      "source": "sources/org/telegram/tgnet/TLRPC.java",
-      "type": "ContactLink"
-    },
-    {
-      "id": 1599050311,
-      "kind": "constructor",
-      "name": "contactLinkUnknown",
-      "params": [],
-      "source": "sources/org/telegram/tgnet/TLRPC.java",
-      "type": "ContactLink"
-    },
-    {
       "id": 383348795,
       "kind": "constructor",
       "name": "contactStatus",
@@ -6675,226 +6593,6 @@
       ],
       "source": "core.telegram.org/schema/json",
       "type": "DcOption"
-    },
-    {
-      "id": -1848883596,
-      "kind": "constructor",
-      "name": "decryptedMessage",
-      "params": [
-        {
-          "name": "media",
-          "type": "DecryptedMessageMedia"
-        }
-      ],
-      "source": "sources/org/telegram/tgnet/TLRPC.java",
-      "type": "DecryptedMessage"
-    },
-    {
-      "id": -586814357,
-      "kind": "constructor",
-      "name": "decryptedMessageActionAbortKey",
-      "params": [],
-      "source": "sources/org/telegram/tgnet/TLRPC.java",
-      "type": "DecryptedMessageAction"
-    },
-    {
-      "id": 1877046107,
-      "kind": "constructor",
-      "name": "decryptedMessageActionAcceptKey",
-      "params": [],
-      "source": "sources/org/telegram/tgnet/TLRPC.java",
-      "type": "DecryptedMessageAction"
-    },
-    {
-      "id": -332526693,
-      "kind": "constructor",
-      "name": "decryptedMessageActionCommitKey",
-      "params": [],
-      "source": "sources/org/telegram/tgnet/TLRPC.java",
-      "type": "DecryptedMessageAction"
-    },
-    {
-      "id": 1700872964,
-      "kind": "constructor",
-      "name": "decryptedMessageActionDeleteMessages",
-      "params": [],
-      "source": "sources/org/telegram/tgnet/TLRPC.java",
-      "type": "DecryptedMessageAction"
-    },
-    {
-      "id": 1729750108,
-      "kind": "constructor",
-      "name": "decryptedMessageActionFlushHistory",
-      "params": [],
-      "source": "sources/org/telegram/tgnet/TLRPC.java",
-      "type": "DecryptedMessageAction"
-    },
-    {
-      "id": -1473258141,
-      "kind": "constructor",
-      "name": "decryptedMessageActionNoop",
-      "params": [],
-      "source": "sources/org/telegram/tgnet/TLRPC.java",
-      "type": "DecryptedMessageAction"
-    },
-    {
-      "id": -217806717,
-      "kind": "constructor",
-      "name": "decryptedMessageActionNotifyLayer",
-      "params": [],
-      "source": "sources/org/telegram/tgnet/TLRPC.java",
-      "type": "DecryptedMessageAction"
-    },
-    {
-      "id": 206520510,
-      "kind": "constructor",
-      "name": "decryptedMessageActionReadMessages",
-      "params": [],
-      "source": "sources/org/telegram/tgnet/TLRPC.java",
-      "type": "DecryptedMessageAction"
-    },
-    {
-      "id": -204906213,
-      "kind": "constructor",
-      "name": "decryptedMessageActionRequestKey",
-      "params": [],
-      "source": "sources/org/telegram/tgnet/TLRPC.java",
-      "type": "DecryptedMessageAction"
-    },
-    {
-      "id": 1360072880,
-      "kind": "constructor",
-      "name": "decryptedMessageActionResend",
-      "params": [],
-      "source": "sources/org/telegram/tgnet/TLRPC.java",
-      "type": "DecryptedMessageAction"
-    },
-    {
-      "id": -1967000459,
-      "kind": "constructor",
-      "name": "decryptedMessageActionScreenshotMessages",
-      "params": [],
-      "source": "sources/org/telegram/tgnet/TLRPC.java",
-      "type": "DecryptedMessageAction"
-    },
-    {
-      "id": -1586283796,
-      "kind": "constructor",
-      "name": "decryptedMessageActionSetMessageTTL",
-      "params": [],
-      "source": "sources/org/telegram/tgnet/TLRPC.java",
-      "type": "DecryptedMessageAction"
-    },
-    {
-      "id": -860719551,
-      "kind": "constructor",
-      "name": "decryptedMessageActionTyping",
-      "params": [
-        {
-          "name": "action",
-          "type": "uuc"
-        }
-      ],
-      "source": "sources/org/telegram/tgnet/TLRPC.java",
-      "type": "DecryptedMessageAction"
-    },
-    {
-      "id": 1474341323,
-      "kind": "constructor",
-      "name": "decryptedMessageMediaAudio",
-      "params": [],
-      "source": "sources/org/telegram/tgnet/TLRPC.java",
-      "type": "DecryptedMessageMedia"
-    },
-    {
-      "id": 1485441687,
-      "kind": "constructor",
-      "name": "decryptedMessageMediaContact",
-      "params": [],
-      "source": "sources/org/telegram/tgnet/TLRPC.java",
-      "type": "DecryptedMessageMedia"
-    },
-    {
-      "id": 1790809986,
-      "kind": "constructor",
-      "name": "decryptedMessageMediaDocument",
-      "params": [],
-      "source": "sources/org/telegram/tgnet/TLRPC.java",
-      "type": "DecryptedMessageMedia"
-    },
-    {
-      "id": 144661578,
-      "kind": "constructor",
-      "name": "decryptedMessageMediaEmpty",
-      "params": [],
-      "source": "sources/org/telegram/tgnet/TLRPC.java",
-      "type": "DecryptedMessageMedia"
-    },
-    {
-      "id": -90853155,
-      "kind": "constructor",
-      "name": "decryptedMessageMediaExternalDocument",
-      "params": [
-        {
-          "name": "thumb",
-          "type": "PhotoSize"
-        }
-      ],
-      "source": "sources/org/telegram/tgnet/TLRPC.java",
-      "type": "DecryptedMessageMedia"
-    },
-    {
-      "id": 893913689,
-      "kind": "constructor",
-      "name": "decryptedMessageMediaGeoPoint",
-      "params": [],
-      "source": "sources/org/telegram/tgnet/TLRPC.java",
-      "type": "DecryptedMessageMedia"
-    },
-    {
-      "id": -235238024,
-      "kind": "constructor",
-      "name": "decryptedMessageMediaPhoto",
-      "params": [],
-      "source": "sources/org/telegram/tgnet/TLRPC.java",
-      "type": "DecryptedMessageMedia"
-    },
-    {
-      "id": -1978796689,
-      "kind": "constructor",
-      "name": "decryptedMessageMediaVenue",
-      "params": [],
-      "source": "sources/org/telegram/tgnet/TLRPC.java",
-      "type": "DecryptedMessageMedia"
-    },
-    {
-      "id": -1760785394,
-      "kind": "constructor",
-      "name": "decryptedMessageMediaVideo",
-      "params": [],
-      "source": "sources/org/telegram/tgnet/TLRPC.java",
-      "type": "DecryptedMessageMedia"
-    },
-    {
-      "id": -452652584,
-      "kind": "constructor",
-      "name": "decryptedMessageMediaWebPage",
-      "params": [],
-      "source": "sources/org/telegram/tgnet/TLRPC.java",
-      "type": "DecryptedMessageMedia"
-    },
-    {
-      "id": 1930838368,
-      "kind": "constructor",
-      "name": "decryptedMessageService",
-      "params": [
-        {
-          "name": "action",
-          "type": "DecryptedMessageAction"
-        }
-      ],
-      "source": "sources/org/telegram/tgnet/TLRPC.java",
-      "type": "DecryptedMessage"
     },
     {
       "id": 1135897376,
@@ -7241,8 +6939,53 @@
       "id": -1881881384,
       "kind": "constructor",
       "name": "document",
-      "params": [],
-      "source": "sources/org/telegram/tgnet/TLRPC.java",
+      "params": [
+        {
+          "name": "flags",
+          "type": "#"
+        },
+        {
+          "name": "id",
+          "type": "long"
+        },
+        {
+          "name": "access_hash",
+          "type": "long"
+        },
+        {
+          "name": "file_reference",
+          "type": "bytes"
+        },
+        {
+          "name": "date",
+          "type": "int"
+        },
+        {
+          "name": "mime_type",
+          "type": "string"
+        },
+        {
+          "name": "size",
+          "type": "long"
+        },
+        {
+          "name": "thumbs",
+          "type": "flags.0?Vector<PhotoSize>"
+        },
+        {
+          "name": "video_thumbs",
+          "type": "flags.1?Vector<VideoSize>"
+        },
+        {
+          "name": "dc_id",
+          "type": "int"
+        },
+        {
+          "name": "attributes",
+          "type": "Vector<DocumentAttribute>"
+        }
+      ],
+      "source": "core.telegram.org/schema/json",
       "type": "Document"
     },
     {
@@ -7257,9 +7000,34 @@
       "id": -1739392570,
       "kind": "constructor",
       "name": "documentAttributeAudio",
-      "params": [],
-      "source": "sources/org/telegram/tgnet/TLRPC.java",
-      "type": "jvb"
+      "params": [
+        {
+          "name": "flags",
+          "type": "#"
+        },
+        {
+          "name": "voice",
+          "type": "flags.10?true"
+        },
+        {
+          "name": "duration",
+          "type": "int"
+        },
+        {
+          "name": "title",
+          "type": "flags.0?string"
+        },
+        {
+          "name": "performer",
+          "type": "flags.1?string"
+        },
+        {
+          "name": "waveform",
+          "type": "flags.2?bytes"
+        }
+      ],
+      "source": "core.telegram.org/schema/json",
+      "type": "DocumentAttribute"
     },
     {
       "id": -48981863,
@@ -7410,8 +7178,13 @@
       "id": 922273905,
       "kind": "constructor",
       "name": "documentEmpty",
-      "params": [],
-      "source": "sources/org/telegram/tgnet/TLRPC.java",
+      "params": [
+        {
+          "name": "id",
+          "type": "long"
+        }
+      ],
+      "source": "core.telegram.org/schema/json",
       "type": "Document"
     },
     {
@@ -7420,7 +7193,7 @@
       "name": "documentEncrypted",
       "params": [],
       "source": "sources/org/telegram/tgnet/TLRPC.java",
-      "type": "Document"
+      "type": "dsb"
     },
     {
       "id": -1763006997,
@@ -7494,7 +7267,7 @@
       "name": "editMessage",
       "params": [],
       "source": "sources/org/telegram/tgnet/tl/TL_ephemeral.java",
-      "type": "y8e"
+      "type": "d9e"
     },
     {
       "id": -1764723459,
@@ -7823,40 +7596,141 @@
       "id": 1643173063,
       "kind": "constructor",
       "name": "encryptedChat",
-      "params": [],
-      "source": "sources/org/telegram/tgnet/TLRPC.java",
+      "params": [
+        {
+          "name": "id",
+          "type": "int"
+        },
+        {
+          "name": "access_hash",
+          "type": "long"
+        },
+        {
+          "name": "date",
+          "type": "int"
+        },
+        {
+          "name": "admin_id",
+          "type": "long"
+        },
+        {
+          "name": "participant_id",
+          "type": "long"
+        },
+        {
+          "name": "g_a_or_b",
+          "type": "bytes"
+        },
+        {
+          "name": "key_fingerprint",
+          "type": "long"
+        }
+      ],
+      "source": "core.telegram.org/schema/json",
       "type": "EncryptedChat"
     },
     {
       "id": 505183301,
       "kind": "constructor",
       "name": "encryptedChatDiscarded",
-      "params": [],
-      "source": "sources/org/telegram/tgnet/TLRPC.java",
+      "params": [
+        {
+          "name": "flags",
+          "type": "#"
+        },
+        {
+          "name": "history_deleted",
+          "type": "flags.0?true"
+        },
+        {
+          "name": "id",
+          "type": "int"
+        }
+      ],
+      "source": "core.telegram.org/schema/json",
       "type": "EncryptedChat"
     },
     {
       "id": -1417756512,
       "kind": "constructor",
       "name": "encryptedChatEmpty",
-      "params": [],
-      "source": "sources/org/telegram/tgnet/TLRPC.java",
+      "params": [
+        {
+          "name": "id",
+          "type": "int"
+        }
+      ],
+      "source": "core.telegram.org/schema/json",
       "type": "EncryptedChat"
     },
     {
       "id": 1223809356,
       "kind": "constructor",
       "name": "encryptedChatRequested",
-      "params": [],
-      "source": "sources/org/telegram/tgnet/TLRPC.java",
+      "params": [
+        {
+          "name": "flags",
+          "type": "#"
+        },
+        {
+          "name": "folder_id",
+          "type": "flags.0?int"
+        },
+        {
+          "name": "id",
+          "type": "int"
+        },
+        {
+          "name": "access_hash",
+          "type": "long"
+        },
+        {
+          "name": "date",
+          "type": "int"
+        },
+        {
+          "name": "admin_id",
+          "type": "long"
+        },
+        {
+          "name": "participant_id",
+          "type": "long"
+        },
+        {
+          "name": "g_a",
+          "type": "bytes"
+        }
+      ],
+      "source": "core.telegram.org/schema/json",
       "type": "EncryptedChat"
     },
     {
       "id": 1722964307,
       "kind": "constructor",
       "name": "encryptedChatWaiting",
-      "params": [],
-      "source": "sources/org/telegram/tgnet/TLRPC.java",
+      "params": [
+        {
+          "name": "id",
+          "type": "int"
+        },
+        {
+          "name": "access_hash",
+          "type": "long"
+        },
+        {
+          "name": "date",
+          "type": "int"
+        },
+        {
+          "name": "admin_id",
+          "type": "long"
+        },
+        {
+          "name": "participant_id",
+          "type": "long"
+        }
+      ],
+      "source": "core.telegram.org/schema/json",
       "type": "EncryptedChat"
     },
     {
@@ -8038,14 +7912,6 @@
       ],
       "source": "core.telegram.org/schema/json",
       "type": "ExportedStoryLink"
-    },
-    {
-      "id": -1635682142,
-      "kind": "constructor",
-      "name": "exportednopaidmessagestoken.legacy",
-      "params": [],
-      "source": "sources/org/telegram/tgnet/TLRPC.java",
-      "type": "sxb"
     },
     {
       "id": -1197736753,
@@ -8861,7 +8727,7 @@
       "name": "groupcall.layer201_2",
       "params": [],
       "source": "sources/org/telegram/tgnet/TLRPC.java",
-      "type": "dzb"
+      "type": "vwb"
     },
     {
       "id": -585598930,
@@ -9533,86 +9399,6 @@
       ],
       "source": "core.telegram.org/schema/json",
       "type": "InlineBotWebView"
-    },
-    {
-      "id": 1220204453,
-      "kind": "constructor",
-      "name": "inlineButtonTypeBuy",
-      "params": [],
-      "source": "sources/org/telegram/tgnet/tl/TL_keyboard.java",
-      "type": "InlineButtonType"
-    },
-    {
-      "id": 693484600,
-      "kind": "constructor",
-      "name": "inlineButtonTypeCallback",
-      "params": [],
-      "source": "sources/org/telegram/tgnet/tl/TL_keyboard.java",
-      "type": "InlineButtonType"
-    },
-    {
-      "id": -1273154958,
-      "kind": "constructor",
-      "name": "inlineButtonTypeCopy",
-      "params": [],
-      "source": "sources/org/telegram/tgnet/tl/TL_keyboard.java",
-      "type": "InlineButtonType"
-    },
-    {
-      "id": -1539808867,
-      "kind": "constructor",
-      "name": "inlineButtonTypeDisabled",
-      "params": [],
-      "source": "sources/org/telegram/tgnet/tl/TL_keyboard.java",
-      "type": "InlineButtonType"
-    },
-    {
-      "id": 1557360797,
-      "kind": "constructor",
-      "name": "inlineButtonTypeGame",
-      "params": [],
-      "source": "sources/org/telegram/tgnet/tl/TL_keyboard.java",
-      "type": "InlineButtonType"
-    },
-    {
-      "id": -1820901387,
-      "kind": "constructor",
-      "name": "inlineButtonTypeSwitchInline",
-      "params": [],
-      "source": "sources/org/telegram/tgnet/tl/TL_keyboard.java",
-      "type": "InlineButtonType"
-    },
-    {
-      "id": -324732716,
-      "kind": "constructor",
-      "name": "inlineButtonTypeUrl",
-      "params": [],
-      "source": "sources/org/telegram/tgnet/tl/TL_keyboard.java",
-      "type": "InlineButtonType"
-    },
-    {
-      "id": -1076875870,
-      "kind": "constructor",
-      "name": "inlineButtonTypeUrlAuth",
-      "params": [],
-      "source": "sources/org/telegram/tgnet/tl/TL_keyboard.java",
-      "type": "InlineButtonType"
-    },
-    {
-      "id": 1067663311,
-      "kind": "constructor",
-      "name": "inlineButtonTypeUserProfile",
-      "params": [],
-      "source": "sources/org/telegram/tgnet/tl/TL_keyboard.java",
-      "type": "InlineButtonType"
-    },
-    {
-      "id": 1003140532,
-      "kind": "constructor",
-      "name": "inlineButtonTypeWebView",
-      "params": [],
-      "source": "sources/org/telegram/tgnet/tl/TL_keyboard.java",
-      "type": "InlineButtonType"
     },
     {
       "id": 238759180,
@@ -10393,19 +10179,6 @@
       "type": "InputBusinessRecipients"
     },
     {
-      "id": 1071802622,
-      "kind": "constructor",
-      "name": "inputButtonTypeRequestPeer",
-      "params": [
-        {
-          "name": "peer_type",
-          "type": "RequestPeerType"
-        }
-      ],
-      "source": "sources/org/telegram/tgnet/tl/TL_keyboard.java",
-      "type": "ButtonType"
-    },
-    {
       "id": -212145112,
       "kind": "constructor",
       "name": "inputChannel",
@@ -11069,22 +10842,6 @@
       ],
       "source": "core.telegram.org/schema/json",
       "type": "InputFileLocation"
-    },
-    {
-      "id": -1721647948,
-      "kind": "constructor",
-      "name": "inputInlineButtonTypeUrlAuth",
-      "params": [],
-      "source": "sources/org/telegram/tgnet/tl/TL_keyboard.java",
-      "type": "InlineButtonType"
-    },
-    {
-      "id": 1408487002,
-      "kind": "constructor",
-      "name": "inputInlineButtonTypeUserProfile",
-      "params": [],
-      "source": "sources/org/telegram/tgnet/tl/TL_keyboard.java",
-      "type": "InlineButtonType"
     },
     {
       "id": -191267262,
@@ -12270,14 +12027,6 @@
       "params": [],
       "source": "core.telegram.org/schema/json",
       "type": "MessagesFilter"
-    },
-    {
-      "id": -648121413,
-      "kind": "constructor",
-      "name": "inputMessagesFilterPhotoVideoDocuments",
-      "params": [],
-      "source": "sources/org/telegram/tgnet/TLRPC.java",
-      "type": "qic"
     },
     {
       "id": -1777752804,
@@ -14417,19 +14166,6 @@
       "type": "JSONValue"
     },
     {
-      "id": 795322159,
-      "kind": "constructor",
-      "name": "keyboardButton",
-      "params": [
-        {
-          "name": "type",
-          "type": "ButtonType"
-        }
-      ],
-      "source": "sources/org/telegram/tgnet/tl/TL_keyboard.java",
-      "type": "KeyboardButton"
-    },
-    {
       "id": 2098662655,
       "kind": "constructor",
       "name": "keyboardButton",
@@ -14853,40 +14589,6 @@
       ],
       "source": "core.telegram.org/schema/json",
       "type": "KeyboardButton"
-    },
-    {
-      "id": 297902882,
-      "kind": "constructor",
-      "name": "keyboardInlineButton",
-      "params": [
-        {
-          "name": "type",
-          "type": "InlineButtonType"
-        }
-      ],
-      "source": "sources/org/telegram/tgnet/tl/TL_keyboard.java",
-      "type": "KeyboardInlineButton"
-    },
-    {
-      "id": 423758582,
-      "kind": "constructor",
-      "name": "keyboardInlineButtonRow",
-      "params": [],
-      "source": "sources/org/telegram/tgnet/tl/TL_keyboard.java",
-      "type": "KeyboardInlineButtonRow"
-    },
-    {
-      "id": -1675883435,
-      "kind": "constructor",
-      "name": "keyboardinlinebutton.legacy",
-      "params": [
-        {
-          "name": "type",
-          "type": "InlineButtonType"
-        }
-      ],
-      "source": "sources/org/telegram/tgnet/tl/TL_keyboard.java",
-      "type": "keyboardInlineButton"
     },
     {
       "id": -886477832,
@@ -15506,12 +15208,12 @@
       "name": "message.secret",
       "params": [
         {
-          "name": "mfcVarTLdeserialize",
-          "type": "mfc"
+          "name": "fecVarTLdeserialize",
+          "type": "fec"
         }
       ],
       "source": "sources/org/telegram/tgnet/TLRPC.java",
-      "type": "thc"
+      "type": "lgc"
     },
     {
       "id": -872240531,
@@ -15760,7 +15462,7 @@
       "name": "messageActionCreatedBroadcastList",
       "params": [],
       "source": "sources/org/telegram/tgnet/TLRPC.java",
-      "type": "gac"
+      "type": "b9c"
     },
     {
       "id": -85549226,
@@ -16092,7 +15794,7 @@
       "name": "messageActionLoginUnknownLocation",
       "params": [],
       "source": "sources/org/telegram/tgnet/TLRPC.java",
-      "type": "gac"
+      "type": "b9c"
     },
     {
       "id": 375414334,
@@ -16347,14 +16049,6 @@
       ],
       "source": "core.telegram.org/schema/json",
       "type": "MessageAction"
-    },
-    {
-      "id": 29007925,
-      "kind": "constructor",
-      "name": "messageActionPhoneNumberRequest",
-      "params": [],
-      "source": "sources/org/telegram/tgnet/TLRPC.java",
-      "type": "gac"
     },
     {
       "id": -1799538451,
@@ -16893,7 +16587,7 @@
       "name": "messageActionTTLChange",
       "params": [],
       "source": "sources/org/telegram/tgnet/TLRPC.java",
-      "type": "gac"
+      "type": "b9c"
     },
     {
       "id": -940721021,
@@ -16989,7 +16683,7 @@
       "name": "messageActionUserJoined",
       "params": [],
       "source": "sources/org/telegram/tgnet/TLRPC.java",
-      "type": "gac"
+      "type": "b9c"
     },
     {
       "id": 1431655761,
@@ -16998,11 +16692,11 @@
       "params": [
         {
           "name": "newUserPhoto",
-          "type": "q9d"
+          "type": "u9d"
         }
       ],
       "source": "sources/org/telegram/tgnet/TLRPC.java",
-      "type": "gac"
+      "type": "b9c"
     },
     {
       "id": -1262252875,
@@ -17059,14 +16753,9 @@
       "id": 1431655927,
       "kind": "constructor",
       "name": "messageEncryptedAction",
-      "params": [
-        {
-          "name": "encryptedAction",
-          "type": "DecryptedMessageAction"
-        }
-      ],
+      "params": [],
       "source": "sources/org/telegram/tgnet/TLRPC.java",
-      "type": "gac"
+      "type": "b9c"
     },
     {
       "id": 1981704948,
@@ -17927,9 +17616,54 @@
       "id": -156940077,
       "kind": "constructor",
       "name": "messageMediaInvoice",
-      "params": [],
-      "source": "sources/org/telegram/tgnet/TLRPC.java",
-      "type": "mfc"
+      "params": [
+        {
+          "name": "flags",
+          "type": "#"
+        },
+        {
+          "name": "shipping_address_requested",
+          "type": "flags.1?true"
+        },
+        {
+          "name": "test",
+          "type": "flags.3?true"
+        },
+        {
+          "name": "title",
+          "type": "string"
+        },
+        {
+          "name": "description",
+          "type": "string"
+        },
+        {
+          "name": "photo",
+          "type": "flags.0?WebDocument"
+        },
+        {
+          "name": "receipt_msg_id",
+          "type": "flags.2?int"
+        },
+        {
+          "name": "currency",
+          "type": "string"
+        },
+        {
+          "name": "total_amount",
+          "type": "long"
+        },
+        {
+          "name": "start_param",
+          "type": "string"
+        },
+        {
+          "name": "extended_media",
+          "type": "flags.4?MessageExtendedMedia"
+        }
+      ],
+      "source": "core.telegram.org/schema/json",
+      "type": "MessageMedia"
     },
     {
       "id": -1467669359,
@@ -18581,34 +18315,17 @@
       "type": "MessageViews"
     },
     {
-      "id": -608307692,
-      "kind": "constructor",
-      "name": "messagemediadocument.layer197_2",
-      "params": [
-        {
-          "name": "document",
-          "type": "Document"
-        },
-        {
-          "name": "video_cover",
-          "type": "Photo"
-        }
-      ],
-      "source": "sources/org/telegram/tgnet/TLRPC.java",
-      "type": "rfc"
-    },
-    {
       "id": 1029445267,
       "kind": "constructor",
       "name": "messagereplyheader.layer165_2",
       "params": [
         {
           "name": "reply_from",
-          "type": "jfc"
+          "type": "cec"
         }
       ],
       "source": "sources/org/telegram/tgnet/TLRPC.java",
-      "type": "jhc"
+      "type": "bgc"
     },
     {
       "id": -275956116,
@@ -23621,8 +23338,25 @@
       "id": 35527382,
       "kind": "constructor",
       "name": "photoCachedSize",
-      "params": [],
-      "source": "sources/org/telegram/tgnet/TLRPC.java",
+      "params": [
+        {
+          "name": "type",
+          "type": "string"
+        },
+        {
+          "name": "w",
+          "type": "int"
+        },
+        {
+          "name": "h",
+          "type": "int"
+        },
+        {
+          "name": "bytes",
+          "type": "bytes"
+        }
+      ],
+      "source": "core.telegram.org/schema/json",
       "type": "PhotoSize"
     },
     {
@@ -23637,40 +23371,97 @@
       "id": -668906175,
       "kind": "constructor",
       "name": "photoPathSize",
-      "params": [],
-      "source": "sources/org/telegram/tgnet/TLRPC.java",
+      "params": [
+        {
+          "name": "type",
+          "type": "string"
+        },
+        {
+          "name": "bytes",
+          "type": "bytes"
+        }
+      ],
+      "source": "core.telegram.org/schema/json",
       "type": "PhotoSize"
     },
     {
       "id": 1976012384,
       "kind": "constructor",
       "name": "photoSize",
-      "params": [],
-      "source": "sources/org/telegram/tgnet/TLRPC.java",
+      "params": [
+        {
+          "name": "type",
+          "type": "string"
+        },
+        {
+          "name": "w",
+          "type": "int"
+        },
+        {
+          "name": "h",
+          "type": "int"
+        },
+        {
+          "name": "size",
+          "type": "int"
+        }
+      ],
+      "source": "core.telegram.org/schema/json",
       "type": "PhotoSize"
     },
     {
       "id": 236446268,
       "kind": "constructor",
       "name": "photoSizeEmpty",
-      "params": [],
-      "source": "sources/org/telegram/tgnet/TLRPC.java",
+      "params": [
+        {
+          "name": "type",
+          "type": "string"
+        }
+      ],
+      "source": "core.telegram.org/schema/json",
       "type": "PhotoSize"
     },
     {
       "id": -96535659,
       "kind": "constructor",
       "name": "photoSizeProgressive",
-      "params": [],
-      "source": "sources/org/telegram/tgnet/TLRPC.java",
+      "params": [
+        {
+          "name": "type",
+          "type": "string"
+        },
+        {
+          "name": "w",
+          "type": "int"
+        },
+        {
+          "name": "h",
+          "type": "int"
+        },
+        {
+          "name": "sizes",
+          "type": "Vector<int>"
+        }
+      ],
+      "source": "core.telegram.org/schema/json",
       "type": "PhotoSize"
     },
     {
       "id": -525288402,
       "kind": "constructor",
       "name": "photoStrippedSize",
-      "params": [],
-      "source": "sources/org/telegram/tgnet/TLRPC.java",
+      "params": [
+        {
+          "name": "type",
+          "type": "string"
+        },
+        {
+          "name": "bytes",
+          "type": "bytes"
+        }
+      ],
+      "source": "core.telegram.org/schema/json",
       "type": "PhotoSize"
     },
     {
@@ -23808,14 +23599,6 @@
       ],
       "source": "core.telegram.org/schema/json",
       "type": "Poll"
-    },
-    {
-      "id": -1351325818,
-      "kind": "constructor",
-      "name": "poll.toDelete",
-      "params": [],
-      "source": "sources/org/telegram/tgnet/TLRPC.java",
-      "type": "hpc"
     },
     {
       "id": 1266514026,
@@ -24871,14 +24654,6 @@
       "type": "RecentStory"
     },
     {
-      "id": -1297000592,
-      "kind": "constructor",
-      "name": "replyInlineMarkup",
-      "params": [],
-      "source": "sources/org/telegram/tgnet/TLRPC.java",
-      "type": "ReplyMarkup"
-    },
-    {
       "id": 1218642516,
       "kind": "constructor",
       "name": "replyInlineMarkup",
@@ -24895,24 +24670,79 @@
       "id": -2035021048,
       "kind": "constructor",
       "name": "replyKeyboardForceReply",
-      "params": [],
-      "source": "sources/org/telegram/tgnet/TLRPC.java",
+      "params": [
+        {
+          "name": "flags",
+          "type": "#"
+        },
+        {
+          "name": "single_use",
+          "type": "flags.1?true"
+        },
+        {
+          "name": "selective",
+          "type": "flags.2?true"
+        },
+        {
+          "name": "placeholder",
+          "type": "flags.3?string"
+        }
+      ],
+      "source": "core.telegram.org/schema/json",
       "type": "ReplyMarkup"
     },
     {
       "id": -1606526075,
       "kind": "constructor",
       "name": "replyKeyboardHide",
-      "params": [],
-      "source": "sources/org/telegram/tgnet/TLRPC.java",
+      "params": [
+        {
+          "name": "flags",
+          "type": "#"
+        },
+        {
+          "name": "selective",
+          "type": "flags.2?true"
+        }
+      ],
+      "source": "core.telegram.org/schema/json",
       "type": "ReplyMarkup"
     },
     {
       "id": -2049074735,
       "kind": "constructor",
       "name": "replyKeyboardMarkup",
-      "params": [],
-      "source": "sources/org/telegram/tgnet/TLRPC.java",
+      "params": [
+        {
+          "name": "flags",
+          "type": "#"
+        },
+        {
+          "name": "resize",
+          "type": "flags.0?true"
+        },
+        {
+          "name": "single_use",
+          "type": "flags.1?true"
+        },
+        {
+          "name": "selective",
+          "type": "flags.2?true"
+        },
+        {
+          "name": "persistent",
+          "type": "flags.4?true"
+        },
+        {
+          "name": "rows",
+          "type": "Vector<KeyboardButtonRow>"
+        },
+        {
+          "name": "placeholder",
+          "type": "flags.3?string"
+        }
+      ],
+      "source": "core.telegram.org/schema/json",
       "type": "ReplyMarkup"
     },
     {
@@ -24965,32 +24795,112 @@
       "id": 865857388,
       "kind": "constructor",
       "name": "requestPeerTypeBroadcast",
-      "params": [],
-      "source": "sources/org/telegram/tgnet/TLRPC.java",
+      "params": [
+        {
+          "name": "flags",
+          "type": "#"
+        },
+        {
+          "name": "creator",
+          "type": "flags.0?true"
+        },
+        {
+          "name": "has_username",
+          "type": "flags.3?Bool"
+        },
+        {
+          "name": "user_admin_rights",
+          "type": "flags.1?ChatAdminRights"
+        },
+        {
+          "name": "bot_admin_rights",
+          "type": "flags.2?ChatAdminRights"
+        }
+      ],
+      "source": "core.telegram.org/schema/json",
       "type": "RequestPeerType"
     },
     {
       "id": -906990053,
       "kind": "constructor",
       "name": "requestPeerTypeChat",
-      "params": [],
-      "source": "sources/org/telegram/tgnet/TLRPC.java",
+      "params": [
+        {
+          "name": "flags",
+          "type": "#"
+        },
+        {
+          "name": "creator",
+          "type": "flags.0?true"
+        },
+        {
+          "name": "bot_participant",
+          "type": "flags.5?true"
+        },
+        {
+          "name": "has_username",
+          "type": "flags.3?Bool"
+        },
+        {
+          "name": "forum",
+          "type": "flags.4?Bool"
+        },
+        {
+          "name": "user_admin_rights",
+          "type": "flags.1?ChatAdminRights"
+        },
+        {
+          "name": "bot_admin_rights",
+          "type": "flags.2?ChatAdminRights"
+        }
+      ],
+      "source": "core.telegram.org/schema/json",
       "type": "RequestPeerType"
     },
     {
       "id": 1048699000,
       "kind": "constructor",
       "name": "requestPeerTypeCreateBot",
-      "params": [],
-      "source": "sources/org/telegram/tgnet/TLRPC.java",
+      "params": [
+        {
+          "name": "flags",
+          "type": "#"
+        },
+        {
+          "name": "bot_managed",
+          "type": "flags.0?true"
+        },
+        {
+          "name": "suggested_name",
+          "type": "flags.1?string"
+        },
+        {
+          "name": "suggested_username",
+          "type": "flags.2?string"
+        }
+      ],
+      "source": "core.telegram.org/schema/json",
       "type": "RequestPeerType"
     },
     {
       "id": 1597737472,
       "kind": "constructor",
       "name": "requestPeerTypeUser",
-      "params": [],
-      "source": "sources/org/telegram/tgnet/TLRPC.java",
+      "params": [
+        {
+          "name": "flags",
+          "type": "#"
+        },
+        {
+          "name": "bot",
+          "type": "flags.0?Bool"
+        },
+        {
+          "name": "premium",
+          "type": "flags.1?Bool"
+        }
+      ],
+      "source": "core.telegram.org/schema/json",
       "type": "RequestPeerType"
     },
     {
@@ -25309,23 +25219,6 @@
       ],
       "source": "core.telegram.org/schema/json",
       "type": "SavedStarGift"
-    },
-    {
-      "id": 949728281,
-      "kind": "constructor",
-      "name": "savedstargift.layer221_2",
-      "params": [
-        {
-          "name": "gift",
-          "type": "fwc"
-        },
-        {
-          "name": "message",
-          "type": "textWithEntities"
-        }
-      ],
-      "source": "sources/org/telegram/tgnet/tl/TL_stars.java",
-      "type": "ftc"
     },
     {
       "id": 1040931690,
@@ -27783,19 +27676,6 @@
       "type": "StarsTransactionPeer"
     },
     {
-      "id": -321582812,
-      "kind": "constructor",
-      "name": "starstransaction.layer199_2",
-      "params": [
-        {
-          "name": "stargift",
-          "type": "fwc"
-        }
-      ],
-      "source": "sources/org/telegram/tgnet/tl/TL_stars.java",
-      "type": "uyc"
-    },
-    {
       "id": 963421692,
       "kind": "constructor",
       "name": "stats.broadcastStats",
@@ -29252,27 +29132,6 @@
       ],
       "source": "core.telegram.org/schema/json",
       "type": "RichText"
-    },
-    {
-      "id": -1345872682,
-      "kind": "constructor",
-      "name": "textButton",
-      "params": [
-        {
-          "name": "text",
-          "type": "urc"
-        },
-        {
-          "name": "type",
-          "type": "InlineButtonType"
-        },
-        {
-          "name": "style",
-          "type": "TLObject"
-        }
-      ],
-      "source": "sources/org/telegram/tgnet/tl/TL_iv.java",
-      "type": "urc"
     },
     {
       "id": 2120376535,
@@ -34248,14 +34107,6 @@
       "type": "UserStatus"
     },
     {
-      "id": -813865807,
-      "kind": "constructor",
-      "name": "userStatusHidden",
-      "params": [],
-      "source": "sources/org/telegram/tgnet/TLRPC.java",
-      "type": "t9d"
-    },
-    {
       "id": 1703516023,
       "kind": "constructor",
       "name": "userStatusLastMonth",
@@ -34450,12 +34301,7 @@
       "id": 1431655763,
       "kind": "constructor",
       "name": "videoEncrypted",
-      "params": [
-        {
-          "name": "thumb",
-          "type": "PhotoSize"
-        }
-      ],
+      "params": [],
       "source": "sources/org/telegram/tgnet/TLRPC.java",
       "type": "video"
     },
@@ -35045,7 +34891,7 @@
       "name": "webPageUrlPending",
       "params": [],
       "source": "sources/org/telegram/tgnet/TLRPC.java",
-      "type": "tcd"
+      "type": "xcd"
     },
     {
       "id": 211046684,
@@ -35095,9 +34941,9 @@
     }
   ],
   "counts": {
-    "constructors": 1652,
+    "constructors": 1591,
     "methods": 783,
-    "total": 2435
+    "total": 2374
   },
   "layer": 240,
   "methods": [
@@ -50987,14 +50833,14 @@
     "max_definition_removal_ratio": 0.1
   },
   "sha256": {
-    "tl": "30701ef75a2f0d706adedbd4abd85d7df178e61dd1de08601f92f55f22c4731e"
+    "tl": "99ea9531fc8ebece8e012af870e05321774a38988aaeaf0b46b543bd64a7293f"
   },
   "source": {
     "apk": "https://cdn4.telesco.pe/file/Telegram-Beta.apk",
-    "apk_sha256": "70f2a37b856d7cb6e6544b474173005a12e576782774b92d5432101cec6bd912",
+    "apk_sha256": "4f3bdeb41126f8bf1d2dbca219a7871fb128e716d8c8b2b3264c89ae14fd8c0b",
     "jadx": "https://github.com/skylot/jadx/releases/download/v1.5.6/jadx-1.5.6.zip",
     "package": "org.telegram.messenger.beta",
-    "version_code": 74989,
+    "version_code": 75009,
     "version_name": "13.5.0"
   }
 }

@@ -16,8 +16,8 @@
   "source_repository": "https://github.com/telegramdesktop/tdesktop",
   "upstream": {
     "branch": "dev",
-    "commit": "d5e2099cac6c522f072c7071d094092db9669ecc",
-    "commit_url": "https://github.com/telegramdesktop/tdesktop/commit/d5e2099cac6c522f072c7071d094092db9669ecc",
-    "message": "Update lib_ui and adapt OpenGL and string view callers"
+    "commit": "5c07051231c15c222013d4cf26953d3ac2a1ed2e",
+    "commit_url": "https://github.com/telegramdesktop/tdesktop/commit/5c07051231c15c222013d4cf26953d3ac2a1ed2e",
+    "message": "Show characters a label drops in a text to be signed"
   }
 }
